@@ -1,3 +1,7 @@
 Response to "The Door Problem"
 
-1.
+1. To show that creating an asset or feature in a videogame can be infinitely more complicated than it appears, and a game developer's job isn't just creating visual/audio assets, but ensuring their functionality in every potential game state and at all times considering the perspective and behaviors of the player(s).
+
+2. I would definitely hate being a producer (as depicted here); it seems like an inherently anti-consumer, morally bankrupt role that reduces the enjoyment of any game. In fact, all of the corporate positions (as depicted here) are extremely unappealing. I think the best job for me (i.e. one I would love to be good at) is the AI programmer. There's only so much that can be accomplished by cutting edge graphics and sound design; I think innovative AI programming is the most effective way for new games to distinguish themselves and be considered amazing.
+
+3. I was surprised that the composer had time to write a theme song for a door.
