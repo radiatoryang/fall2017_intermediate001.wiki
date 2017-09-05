@@ -22,7 +22,7 @@ HOMEWORK GOES BELOW HERE
 ***
 
 # WEEK 1 HOMEWORK, due Sept 12
-### PREP: download and install Maya 2017 [free student edition](https://www.autodesk.com/education/free-software/maya) before class on Tuesday
+### PREP: download and install Maya 2018 [free student edition](https://www.autodesk.com/education/free-software/maya) before class on Tuesday
 ### HANDOUT: complete Intro to Code handouts 2 and 3
 - we will go over this next week in-class, but it is NOT for a grade... it is to review code + gauge your comfort level with code
 - you can do this with a classmate, but make sure you understand each other's answers, don't just copy responses
