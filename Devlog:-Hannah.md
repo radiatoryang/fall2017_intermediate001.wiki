@@ -1,0 +1,11 @@
+## "The Door Problem" by Liz England
+Sept. 7, 2017
+
+#### What's the main point of this post?
+The point of this post is to show that being a part of the game industry is not as simple as just being a programmer or being an artist. There are many roles that people must take to create a game. Even with the most mundane of tasks, like Liz England's "The Door Problem" where the objective is to create a door for a game, several steps must be taken and several people must be present and doing their jobs, jobs that include but are not limited to concept artists and AI programmers. 
+
+#### Which job sounds the best or worst?
+Personally, I would prefer being a concept artist or a character artist since that's what I've been doing for most of my life; drawing, I mean. I wouldn't mind being the project manager or producer either. I enjoy organizing things and studying human reactions, which is a must in being a producer, who needs to gauge demographic reactions and also be aware of monetary issues.
+
+#### Did any of the jobs surprise you?
+There were a few jobs that were listed that I wasn't aware of, but the one that caught my attention was the tools programmer. Having a person or people make all the other jobs easier is a magnificent idea. It shortens development time, which gives more time for bug-checking, and it gets the game out faster.
