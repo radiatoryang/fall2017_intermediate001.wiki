@@ -33,7 +33,7 @@ HOMEWORK GOES BELOW HERE
 ### IN UNITY: re-create any place in NYC with a door (your apartment, including the door? the front of the Empire State Building? etc) using 3D primitives 
 - place at least ~150 objects (cubes, cylinders, spheres, etc.) AND/OR spend at least 2-3 hours on building the scene (hint: remember to use Ctrl+D / Cmd+D to Duplicate objects!)
 - add fog (check the bottom of the ["Lighting" tab in Unity](http://docs.unity3d.com/Manual/GlobalIllumination.html) )
-- make a custom skybox [video tutorial HERE](https://www.youtube.com/watch?v=QT-6u6NLaus)
+- make a custom "procedural skybox" [watch the 1st part of the video tutorial HERE](https://www.youtube.com/watch?v=QT-6u6NLaus)
 - add custom music (school-appropriate) [video tutorial HERE](https://www.youtube.com/watch?v=OvM5kW8PdGo)
 - import a custom font (www.dafont.com) (http://docs.unity3d.com/Manual/class-Font.html)
 - add a text label (what is this place?) using 3D Text / "Text Mesh"
