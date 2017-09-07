@@ -1,8 +1,8 @@
-## "The Door Problem" by Liz England
+### "The Door Problem" by Liz England
 Sept. 7, 2017
 
 #### What's the main point of this post?
-The point of this post is to show that being a part of the game industry is not as simple as just being a programmer or being an artist. There are many roles that people must take to create a game. Even with the most mundane of tasks, like Liz England's "The Door Problem" where the objective is to create a door for a game, several steps must be taken and several people must be present and doing their jobs, jobs that include but are not limited to concept artists and AI programmers. 
+The point of this post is to show that being a part of the game industry is not as simple as just being a programmer or being an artist. There are many roles that people must take in order to create a game. Even with the most mundane of tasks, like Liz England's "The Door Problem" where the objective is to create a door for a game, several steps must be taken and several people must be present and doing their jobs, jobs that include but are not limited to concept artists and AI programmers. The title of "artist" or even "an artist for games" is a broad category. The same can be said for programmers. For artists, you have concept artists and character designers. These two are probably the most well known, but then you also have sound designers, writers, animators, effect artists and art directors. For programmers, there are the obvious gameplay programmer and AI programmer, and then there are the lesser known UI programmers and tools programmers, who have just as much impact in the making of a game as every other programmer.
 
 #### Which job sounds the best or worst?
 Personally, I would prefer being a concept artist or a character artist since that's what I've been doing for most of my life; drawing, I mean. I wouldn't mind being the project manager or producer either. I enjoy organizing things and studying human reactions, which is a must in being a producer, who needs to gauge demographic reactions and also be aware of monetary issues.
