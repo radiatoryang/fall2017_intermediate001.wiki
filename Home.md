@@ -39,10 +39,11 @@ HOMEWORK GOES BELOW HERE
 - add a text label (what is this place?) using 3D Text / "Text Mesh"
 - static camera ONLY! no player controllers or input allowed!
 - build out to WebGL, upload to itch.io
+- examples: https://je1067.itch.io/apartment-exercise / https://beckett-m.itch.io/nyc-location
 
 ***
 paste links to your WebGL player on itch.io below here!
 ***
 
-- (example) Robert: https://radiatoryang.itch.io/shapeshit
+- (just write your name, and paste the itch URL... e.g.) Robert: https://radiatoryang.itch.io/shapeshit
 
