@@ -52,3 +52,5 @@ Ian: https://ifo208.itch.io/int-dev-project-1?secret=2I9wyXpccR3WSKyzR0ARxZgaDw0
 Jay: https://jayliu.itch.io/intermediate-week1-dynamictower
 
 Oscar: https://fujiwaraphoenix.itch.io/intermediate-game-dev-wk1-location?secret=bh7kdrsutWQVCG0I528E1qr54
+
+Cyrus: https://cmr648.itch.io/flatiron-assignment-910?secret=2wuUOZYCfmx4vZVUQ8B6ogmpAcw
