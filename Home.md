@@ -50,3 +50,5 @@ paste links to your WebGL player on itch.io below here!
 Ian: https://ifo208.itch.io/int-dev-project-1?secret=2I9wyXpccR3WSKyzR0ARxZgaDw0
 
 Jay: https://jayliu.itch.io/intermediate-week1-dynamictower
+
+Oscar: https://fujiwaraphoenix.itch.io/intermediate-game-dev-wk1-location?secret=bh7kdrsutWQVCG0I528E1qr54
