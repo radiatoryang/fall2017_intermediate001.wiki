@@ -1,0 +1,7 @@
+
+
+1. I find the term "designer" to be extremely vague in regards to game development. Is the designer the person credited with "making" the game? Is the designer in charge of the visual side or mechanical side? Even after finding a quick definition on google, I still find it fairly confusing. This post was written to provide an example of a situation that might help the reader to better understand the role of the game designer. In one line, the author essentially summed it up: "I wrote a doc explaining what we need doors to do". That's what designers do. They tell the other team members how something should be formatted into the game.
+
+2. To be honest, I'm still unsure as to what exactly a designer does. In my naivete, I would answer this question by saying: "I want to be the designer! I want to be the creative director! I want to be the person who tells everybody what the game should look like, be like, and feel like!". But, unfortunately, "Game God" is not a real job. So, to answer the question, If I'm not working solo, until I get a good grasp on the "true definition of what a game designer's role is", I don't quite know which job best suits me. 
+
+3. I was surprised by the "Art Director" role. I initially thought that the artists would crawl back to their cave and rip each other apart until they decided on an art direction. It sounds as if the art director determines how the game should look. Nothing gets by without his saying so. Of the three criteria (looks like, is like, feels like), this role, at least, fulfills one.
