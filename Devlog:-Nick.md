@@ -1,3 +1,5 @@
+##9/12: My Apartment in Unity 3D
+Bask in the glory that is my apartment: https://neon-android.itch.io/my-apartment
 
 ## 9/10: "The Door Problem"
 By presenting such a long list of roles that exist in game development, Liz England shows that there are, well, many roles in game development. England mentions upwards of 35, but what’s equally impressive is that England can come up with over 30 different questions a game designer alone needs to answer, and all of these about a single object in a game, in this case doors. One could probably ask the same number of questions about windows, stairs, rocks, cardboard boxes, trees, people, animals, vehicles, and so forth. And who’s to say that the other people on England’s list aren’t trying to answer their own lists of 30-plus questions about the same these objects?  
