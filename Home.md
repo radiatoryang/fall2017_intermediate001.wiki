@@ -58,3 +58,5 @@ Cyrus: https://cmr648.itch.io/flatiron-assignment-910?secret=2wuUOZYCfmx4vZVUQ8B
 Hannah: https://hw1435.itch.io/university-hall
 
 Michael: https://michaelmg.itch.io/my-room
+
+Erin: https://eerin.itch.io/game-dev-1
