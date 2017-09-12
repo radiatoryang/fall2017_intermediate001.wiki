@@ -59,7 +59,7 @@ Hannah: https://hw1435.itch.io/university-hall
 
 Michael: https://michaelmg.itch.io/my-room
 
-Erin: https://eerin.itch.io/game-dev-1
+Erin: https://eerin.itch.io/game-dev-1?secret=MRe5fVd2NX2pGd8uDYpBFCKHqZg
 
 Chit: https://chit.itch.io/myroom
 
