@@ -72,3 +72,5 @@ Kelsey: https://cheneke2425.itch.io/dormroom?secret=2ty5moT7ESCXTrZj8dG33FEajuo
 Ben: https://benfried.itch.io/cotton-club-assignment
 
 Caitlin: https://cat-efalls.itch.io/come-back-with-a-warrant
+
+Charlie:https://hebitsukaimetal.itch.io/my-room?secret=Wz7n4EcxNckbmy3g6HRR6pz2pfo
