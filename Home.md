@@ -56,3 +56,5 @@ Oscar: https://fujiwaraphoenix.itch.io/intermediate-game-dev-wk1-location?secret
 Cyrus: https://cmr648.itch.io/flatiron-assignment-910?secret=2wuUOZYCfmx4vZVUQ8B6ogmpAcw
 
 Hannah: https://hw1435.itch.io/university-hall
+
+Michael: https://michaelmg.itch.io/my-room?secret=rudDd6jhjF0xZtlIk8oPy7HT7WE
