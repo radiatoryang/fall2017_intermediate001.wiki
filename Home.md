@@ -66,3 +66,5 @@ Chit: https://chit.itch.io/myroom
 Keanan: https://kcp320.itch.io/little-italys-duomo
 
 Koken: https://koken.itch.io/nyc-spot
+
+Kelsey: https://cheneke2425.itch.io/dormroom?secret=2ty5moT7ESCXTrZj8dG33FEajuo
