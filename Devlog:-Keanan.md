@@ -8,3 +8,5 @@ Concept Artist or Environment Artist sound the best to me because they require v
 
 Did any of the jobs surprise you?
 The character artist description was just interesting in the context of the door. My preconception of a character artist is a concept/environment artist who works on characters, which often can define the soul of a game. To give them such a disinterested quote makes sense considering it's a "door problem", but I believe character design to be more than just adding different hats to a character. Consider the doorknob from _Alice in Wonderland_, that's what happens when a character artist gets a hold of the "door problem".
+
+"A person is 100 doors"
