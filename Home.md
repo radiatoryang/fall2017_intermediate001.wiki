@@ -55,15 +55,15 @@ UPDATE:
 	if player holds D, rotate this transform to the right
 	// TODO: I wouldn't bother with jumping, but if you have to, look on the Unity manual page for more on that
         // apply gravity
-        call cc.Move( downwards )
-</pre></code>
+        call cc.Move( downwards )</pre></code>
 #### 3. write a hint script
 hint system that measures the player distance or position, and offers appropriate on-screen text clues, for example:
          <pre>if ( Vector3.Distance(player.position, palmTree.position) > 10f ) { uiText.text = "go West until the palm tree!"; }
          else if ( player.position.z < -30f ) { uiText.text = "you went too far south!"; }</pre>
 #### 4. write a treasure script
 lets us press [SPACE] near the treasure to win, with text that says "press [SPACE] to pick up treasure"... and then text changes to "you win!" after we pick up the treasure
-    - if you need to review how to use Text UI in Unity, [here's a video tutorial](https://www.youtube.com/watch?v=wlY5sRewfVQ) (or, you can parent a 3D Text Mesh to your camera, and that's kind of the same thing)
+
+if you need to review how to use Text UI in Unity, [here's a video tutorial](https://www.youtube.com/watch?v=wlY5sRewfVQ) (or, you can parent a 3D Text Mesh to your camera, and that's kind of the same thing)
 #### 5. art pass your prototype
 when you are done prototyping with cubes/spheres, do an "art pass" and spend 1-2 hours in Maya to model some assets
     - player model (could be a pirate ship? a person hunting for treasure? a UFO looking for cows to abduct?)
