@@ -35,8 +35,8 @@ HOMEWORK GOES BELOW HERE
 - short game about exploring a space, finding 4 landmarks / clues, culminating in a "treasure" or goal
 - camera perspective can be 2.5D "top down" / or a "third person" mode, up to you? also, you can write camera code, OR you can just parent the camera to your player object, it's up to you
 
-2. prototype the world in the Unity editor... roughly place landmarks / obstacles / game objects, for now just use cubes
-3. code, test, and integrate the following systems:
+### prototype the world in the Unity editor
+roughly place landmarks / obstacles / game objects, for now just use cubes
 
 ### player controller
 - make a player controller that can move around with WASD / ArrowKeys, using [CharacterController](https://docs.unity3d.com/Manual/class-CharacterController.html) (hint: in the sample movement code from lecture, change transform.Translate() calls to [CharacterController.Move()](https://docs.unity3d.com/ScriptReference/CharacterController.Move.html) )... if you're totally lost, translate the pseudo-code below into C#:
@@ -60,7 +60,8 @@ hint system that measures the player distance or position, and offers appropriat
 ### treasure script
 lets us press [SPACE] near the treasure to win, with text that says "press [SPACE] to pick up treasure"... and then text changes to "you win!" after we pick up the treasure
     - if you need to review how to use Text UI in Unity, [here's a video tutorial](https://www.youtube.com/watch?v=wlY5sRewfVQ) (or, you can parent a 3D Text Mesh to your camera, and that's kind of the same thing)
-4. when you are done prototyping with cubes/spheres, do an "art pass" and model these assets in Maya + integrate in-game
+### art pass
+when you are done prototyping with cubes/spheres, do an "art pass" and model these assets in Maya + integrate in-game
     - player model (could be a pirate ship? a person hunting for treasure? a UFO looking for cows to abduct?)
     - 4+ unique landmark models (a shipwreck? a duck-shaped rock? a palm tree? a giant floating apple? be as weird as you want, just as long as it's not too simple and not too complex and you made it yourself in Maya)
     - the treasure object
