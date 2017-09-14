@@ -53,7 +53,7 @@ UPDATE:
 	if player holds S, call cc.Move( this transform's negative forward direction )
 	if player holds A, rotate this transform to the left
 	if player holds D, rotate this transform to the right
-	// TODO: I wouldn't bother with jumping, but if you have to, look on the Unity manual page for more on that
+	// TODO: I wouldn't bother with jumping, but if you have to, look on the CharacterController.Move() manual page for more on that
         // apply gravity
         call cc.Move( downwards )</pre></code>
 #### 3. write a hint script
