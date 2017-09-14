@@ -29,7 +29,7 @@ HOMEWORK GOES BELOW HERE
 - (2) in the 10PRINT code, what does the "10" do?
 - (3) in the 10PRINT code, what does the "1" in "RND(1)" do?
 
-## complete the vector math handout (it doesn't count for a grade, etc) and we'll go over it in class on Tuesday
+## complete the vector math handout and we'll go over it in class on Tuesday
 
 ## develop: a 2-3 minute "treasure hunt" game
 - short game about exploring a space, finding landmarks / clues, culminating in a "treasure" or goal
