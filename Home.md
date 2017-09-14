@@ -21,6 +21,49 @@ Class Slack: https://fall2017intermediate1.slack.com
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 2 HOMEWORK, due Sept 19
+
+## devlog 02: read 10PRINT ch. 10 "Introduction" (free PDF available at: http://10print.org/)
+- write 50-100 words in response to:
+- (1) what the heck is "platform studies"?
+- (2) in the 10PRINT code, what does the "10" do?
+- (3) in the 10PRINT code, what does the "1" in "RND(1)" do?
+
+## complete the vector math handout (it doesn't count for a grade, etc) and we'll go over it in class on Tuesday
+
+## develop: a 2-3 minute "treasure hunt" game
+- short game about exploring a space, finding landmarks / clues, culminating in a "treasure" or goal
+- camera perspective can be 2.5D "top down" / or a "third person" mode, up to you? also, you can write camera code, OR you can just parent the camera to your player object, it's up to you
+
+1. take 1-2 minutes to briefly sketch the entire game world... a little bit of planning will save you a lot of time
+2. prototype the world in the Unity editor... roughly place landmarks / obstacles / game objects, for now just use cubes
+3. code, test, and integrate the following systems:
+    - a player controller that can move around with WASD / ArrowKeys, using Character Controller (hint: in the code from class, change transform.Translate to CharacterController.Move)
+    - a hint system that measures the distance / player position, and offers appropriate on-screen text clues, for example:
+         <pre>if ( Vector3.Distance(player.position, palmTree.position) > 10f ) { uiText.text = "go West until the palm tree!"; }
+         else if ( player.position.z < -30f ) { uiText.text = "you went too far south!"; }</pre>
+    - a treasure script that lets us press [SPACE] near the treasure to win, with text that says "press [SPACE] to pick up treasure"... and then text changes to "you win!" after we pick up the treasure
+4. when you are done prototyping with cubes/spheres, do an "art pass" and model these assets in Maya + integrate in-game
+    - player model (could be a pirate ship? a person hunting for treasure? a UFO looking for cows to abduct?)
+    - 4+ unique landmark models (a shipwreck? a duck-shaped rock? a palm tree? a giant floating apple? be as weird as you want, just as long as it's not too simple and not too complex and you made it yourself in Maya)
+    - the treasure object
+- NOTE: when you replace art assets in-game, just parent the Maya models to your prototype objects, and turn off the placeholder renderer... e.g. if you had a capsule character controller, then just parent your new Maya model onto the player object, then turn off the capsule's mesh renderer... there, done! **do NOT remake the entire object from scratch!**
+
+***
+add links to your treasure hunt WebGL players below here
+***
+
+
+
+
+
+
+
+
+
+***
+***
+
 # WEEK 1 HOMEWORK, due Sept 12
 ### PREP: download and install Maya 2018 [free student edition](https://www.autodesk.com/education/free-software/maya) before class on Tuesday
 ### HANDOUT: complete Intro to Code handouts 2 and 3
