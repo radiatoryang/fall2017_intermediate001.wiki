@@ -36,7 +36,7 @@ HOMEWORK GOES BELOW HERE
 - camera perspective can be 2.5D "top down" / or a "third person" mode, up to you? also, you can write camera code, OR you can just parent the camera to your player object, it's up to you
 
 #### 1. prototype the world in the Unity editor
-roughly place landmarks / obstacles / game objects, for now just use cubes
+add a big floor plane; roughly place landmarks / obstacles / game objects, for now just use cubes as placeholders for all this
 
 #### 2. prototype a capsule player controller
 make a player object that we can control with WASD and/or Arrow Keys.... you choose the complexity:
