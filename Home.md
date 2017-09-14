@@ -38,11 +38,12 @@ HOMEWORK GOES BELOW HERE
 1. take 1-2 minutes to briefly sketch the entire game world... a little bit of planning will save you a lot of time
 2. prototype the world in the Unity editor... roughly place landmarks / obstacles / game objects, for now just use cubes
 3. code, test, and integrate the following systems:
-    - a player controller that can move around with WASD / ArrowKeys, using Character Controller (hint: in the code from class, change transform.Translate to CharacterController.Move)
-    - a hint system that measures the distance / player position, and offers appropriate on-screen text clues, for example:
+    - a player controller that can move around with WASD / ArrowKeys, using [CharacterController](https://docs.unity3d.com/Manual/class-CharacterController.html) (hint: in the sample movement code from lecture, change transform.Translate to [CharacterController.Move()](https://docs.unity3d.com/ScriptReference/CharacterController.Move.html) )
+    - a hint script that measures the distance / player position, and offers appropriate on-screen text clues, for example:
          <pre>if ( Vector3.Distance(player.position, palmTree.position) > 10f ) { uiText.text = "go West until the palm tree!"; }
          else if ( player.position.z < -30f ) { uiText.text = "you went too far south!"; }</pre>
     - a treasure script that lets us press [SPACE] near the treasure to win, with text that says "press [SPACE] to pick up treasure"... and then text changes to "you win!" after we pick up the treasure
+    - if you need to review how to use Text UI in Unity, [here's a video tutorial](https://www.youtube.com/watch?v=wlY5sRewfVQ) (or, you can parent a 3D Text Mesh to your camera, and that's kind of the same thing)
 4. when you are done prototyping with cubes/spheres, do an "art pass" and model these assets in Maya + integrate in-game
     - player model (could be a pirate ship? a person hunting for treasure? a UFO looking for cows to abduct?)
     - 4+ unique landmark models (a shipwreck? a duck-shaped rock? a palm tree? a giant floating apple? be as weird as you want, just as long as it's not too simple and not too complex and you made it yourself in Maya)
