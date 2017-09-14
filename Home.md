@@ -66,8 +66,12 @@ make a player object that we can control with WASD and/or Arrow Keys.... you cho
       call cc.Move( downwards )
 #### 3. write a hint script
 hint system that measures the player distance or position, and offers appropriate on-screen text clues, for example:
-         <pre>if ( Vector3.Distance(player.position, palmTree.position) > 10f ) { uiText.text = "go West until the palm tree!"; }
-         else if ( player.position.z < -30f ) { uiText.text = "you went too far south!"; }</pre>
+
+     if ( Vector3.Distance(player.position, palmTree.position) > 10f ) { 
+             uiText.text = "go West until the palm tree!"; 
+     } else if ( player.position.z < -30f ) { 
+             uiText.text = "you went too far south!"; 
+     }
 #### 4. write a treasure script
 lets us press [SPACE] near the treasure to win, with text that says "press [SPACE] to pick up treasure"... and then text changes to "you win!" after we pick up the treasure
 
