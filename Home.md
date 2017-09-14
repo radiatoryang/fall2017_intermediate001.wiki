@@ -32,10 +32,9 @@ HOMEWORK GOES BELOW HERE
 ## complete the vector math handout and we'll go over it in class on Tuesday
 
 ## develop: a 2-3 minute "treasure hunt" game
-- short game about exploring a space, finding landmarks / clues, culminating in a "treasure" or goal
+- short game about exploring a space, finding 4 landmarks / clues, culminating in a "treasure" or goal
 - camera perspective can be 2.5D "top down" / or a "third person" mode, up to you? also, you can write camera code, OR you can just parent the camera to your player object, it's up to you
 
-1. take 1-2 minutes to briefly sketch the entire game world... a little bit of planning will save you a lot of time
 2. prototype the world in the Unity editor... roughly place landmarks / obstacles / game objects, for now just use cubes
 3. code, test, and integrate the following systems:
     - a player controller that can move around with WASD / ArrowKeys, using [CharacterController](https://docs.unity3d.com/Manual/class-CharacterController.html) (hint: in the sample movement code from lecture, change transform.Translate to [CharacterController.Move()](https://docs.unity3d.com/ScriptReference/CharacterController.Move.html) )
