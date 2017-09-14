@@ -77,10 +77,10 @@ lets us press [SPACE] near the treasure to win, with text that says "press [SPAC
 
 if you need to review how to use Text UI in Unity, [here's a video tutorial](https://www.youtube.com/watch?v=wlY5sRewfVQ) (or, you can parent a 3D Text Mesh to your camera, and that's kind of the same thing)
 #### 5. art pass your prototype
-when you are done prototyping with cubes/spheres, do an "art pass" and spend 1-2 hours in Maya to model some assets
-    - player model (could be a pirate ship? a person hunting for treasure? a UFO looking for cows to abduct?)
-    - 4+ unique landmark models (a shipwreck? a duck-shaped rock? a palm tree? a giant floating apple? be as weird as you want, just as long as it's not too simple and not too complex and you made it yourself in Maya)
-    - the treasure object
+when you are done prototyping with cubes/spheres, do an "art pass" and spend 1-2 hours in Maya to model some assets:
+- player model (could be a pirate ship? a person hunting for treasure? a UFO looking for cows to abduct?)
+- 4+ unique landmark models (a shipwreck? a duck-shaped rock? a palm tree? a giant floating apple? be as weird as you want, just as long as it's not too simple and not too complex and you made it yourself in Maya)
+- the treasure object
 - NOTE: when you replace art assets in-game, just parent the Maya models to your prototype objects, and turn off the placeholder renderer... e.g. if you had a capsule character controller, then just parent your new Maya model onto the player object, then turn off the capsule's mesh renderer... there, done! **do NOT remake the entire object from scratch!**
 #### examples from previous semesters: 
 [Mid-Life Crisis](https://mguimaraes42.itch.io/treasure-hunt?secret=dN2RrBArpjNjIxgNv2qdaI6gUA) | [Martian Treasure Hunt](https://katesmith.itch.io/martian-treasure-hunt)
