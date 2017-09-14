@@ -40,7 +40,9 @@ add a big floor plane; roughly place landmarks / obstacles / game objects, for n
 
 #### 2. prototype a capsule player controller
 make a player object that we can control with WASD and/or Arrow Keys.... you choose the complexity:
+
 **OPTION A: if you don't need collision in your game,** you can reuse the simple CubeMove.cs controller we made in class
+
 **OPTION B: if you want collision detection,** you will have to use [CharacterController](https://docs.unity3d.com/Manual/class-CharacterController.html) (specifically, [CharacterController.Move()](https://docs.unity3d.com/ScriptReference/CharacterController.Move.html) )... try translating the pseudo-code below into C#:
 
     // put this script on a capsule with a CharacterController component on it
