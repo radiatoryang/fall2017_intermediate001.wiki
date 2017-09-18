@@ -5,3 +5,10 @@ Response to "The Door Problem"
 2. I would definitely hate being a producer (as depicted here); it seems like an inherently anti-consumer, morally bankrupt role that reduces the enjoyment of any game. In fact, all of the corporate positions (as depicted here) are extremely unappealing. I think the best job for me (i.e. one I would love to be good at) is the AI programmer. There's only so much that can be accomplished by cutting edge graphics and sound design; I think innovative AI programming is the most effective way for new games to distinguish themselves and be considered amazing.
 
 3. I was surprised that the composer had time to write a theme song for a door.
+
+
+10 Print
+
+1. I can only surmise that platform studies are the examination/analysis of modes or platforms of expression (computer code, literature, etc.) and their foundations in human culture and history.
+
+2. 
