@@ -13,3 +13,19 @@ Concept Artist sound the best because it requires visual creativity such as draw
 Did any of the jobs surprise you? 
 
 Not really but the character artist description through the context of "the door" had given me more thought into the job itself. What I thought a character artist did was work on characters that are going to be key components in a game. It was interesting to see it with such a mundane but logical quote since it's a "door problem", but I believe character design is more than just adding small components to a character-in-progress. 
+
+
+***"10_PRINT***
+
+(1) What the heck is "platform studies"?
+
+Platform studies conversely focuses on the lower computational levels, the platforms (hardware system, operating
+system, virtual machines) on which code runs. Taking the design of platforms into account helps to elucidate how concepts of computing are embodied in particular platforms, and how this specificity influences creative production across all code and software for a particular system.
+
+(2) In the 10PRINT code, what does the "10" do?
+
+In the 10 PRINT code, the "10" is the line number. It is the first line the code is written on and because of this it it set to repeat endlessly and will run until interrupted. It calls for this instead of a function. 
+
+(3) In the 10PRINT code, what does the "1" in "RND(1)" do?
+
+In the 10PRINT code, the "1" in the "RND(1)" is actually a random seed in a function that will always generate the same numbers no matter where it is run. When called, the random function the random seed is in will always show the same numbers even if it's run in two different places at two different times. 
