@@ -15,7 +15,7 @@ Did any of the jobs surprise you?
 Not really but the character artist description through the context of "the door" had given me more thought into the job itself. What I thought a character artist did was work on characters that are going to be key components in a game. It was interesting to see it with such a mundane but logical quote since it's a "door problem", but I believe character design is more than just adding small components to a character-in-progress. 
 
 
-***"10_PRINT***
+***"10_PRINT"***
 
 (1) What the heck is "platform studies"?
 
