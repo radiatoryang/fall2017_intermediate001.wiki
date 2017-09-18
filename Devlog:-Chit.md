@@ -11,4 +11,6 @@ Response to "The Door Problem"
 
 1. I can only surmise that platform studies are the examination/analysis of modes or platforms of expression (computer code, literature, etc.) and their foundations in human culture and history.
 
-2. 
+2. The '10' represents the number of lines per increment, which is more convenient for subcommands which can refer to the lines in between. This is useful for post development in which lines can be inserted without changing the reference number.
+
+3. The '1' in RND(1) is a positive number which allows the 'RND' to generate a 'random' value between 0 and 1. This random value remains consistent regardless of which commodore 64 is producing it.
