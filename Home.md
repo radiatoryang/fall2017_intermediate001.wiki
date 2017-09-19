@@ -88,7 +88,7 @@ when you are done prototyping with cubes/spheres, do an "art pass" and spend 1-2
 ***
 add links to your treasure hunt WebGL players below here
 ***
-
+Ian: https://ifo208.itch.io/the-grand-treasure-hunt?secret=Z5y5m1rRz8pzKkU5CfQnFgkMVEM
 
 
 
