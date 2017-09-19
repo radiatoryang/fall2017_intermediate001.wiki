@@ -96,6 +96,9 @@ Oscar: https://fujiwaraphoenix.itch.io/wk2-hunt?secret=0E3gFAJh1i0L5GKYVgtCjGRuI
 
 Erin : https://eerin.itch.io/game-dev-treasurehunt?secret=R08f2P35lgZMsKMZGWkfWYoXXMg
 
+Cyrus: https://cmr648.itch.io/treasure-hunt-assignment-918?secret=YiRmLXKaXvmkr4ZtQmaAxcuYNg
+
+
 
 
 
