@@ -1,3 +1,4 @@
+Devlog Week1
 1.what's the main point of this post?
 
 It is trying to break down this vague impression of game design. Using simple and practical elements(examples):The Door, to show a better way of understanding what does game design do and what does it consist. In addition, this article also using The Door Problem as an example to break down the basic jobs within a big game company. The jobs divided into very detailed and practical way, especially comparing to the impression of game design.
@@ -9,3 +10,6 @@ I think the QA Tester job sounds kind of terrible. It seems like all the fun of 
 3.did any of the jobs surprise you?
 
 The Monetization Designer job does surprised me a little. Since I never thought there would be a separated job to focusing on this part of game development process.
+
+
+Devlog Week2
