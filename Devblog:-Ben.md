@@ -5,3 +5,13 @@
 2. To be honest, I'm still unsure as to what exactly a designer does. In my naivete, I would answer this question by saying: "I want to be the designer! I want to be the creative director! I want to be the person who tells everybody what the game should look like, be like, and feel like!". But, unfortunately, "Game God" is not a real job. So, to answer the question, If I'm not working solo, until I get a good grasp on the "true definition of what a game designer's role is", I don't quite know which job best suits me. 
 
 3. I was surprised by the "Art Director" role. I initially thought that the artists would crawl back to their cave and rip each other apart until they decided on an art direction. It sounds as if the art director determines how the game should look. Nothing gets by without his saying so. Of the three criteria (looks like, is like, feels like), this role, at least, fulfills one.
+
+
+
+Assignment 2: 10 print
+
+1. The platform study was essentially a deep analysis of the operating system, coding language, and manner by which the computer comprehends the code. This is not to be confused with the article's "cultural understanding".
+
+2. The "10" in 10 print refers to the specific line number referenced. 
+
+3. The RND(1) statement is basically a randomize statement that carries a seed of one.
