@@ -1,4 +1,5 @@
 Devlog Week1
+
 1.what's the main point of this post?
 
 It is trying to break down this vague impression of game design. Using simple and practical elements(examples):The Door, to show a better way of understanding what does game design do and what does it consist. In addition, this article also using The Door Problem as an example to break down the basic jobs within a big game company. The jobs divided into very detailed and practical way, especially comparing to the impression of game design.
@@ -13,3 +14,12 @@ The Monetization Designer job does surprised me a little. Since I never thought 
 
 
 Devlog Week2
+
+(1) what the heck is "platform studies"?
+
+Platform studies seems talk about the computer code not only itself, but its approach as a cultural text. Which would reflect history and its social contents. Focusing on the lower computational levels.
+
+(2) in the 10PRINT code, what does the "10" do?
+
+"10" is 
+(3) in the 10PRINT code, what does the "1" in "RND(1)" do?
