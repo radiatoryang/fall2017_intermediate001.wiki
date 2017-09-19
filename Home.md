@@ -92,7 +92,7 @@ Ian: https://ifo208.itch.io/the-grand-treasure-hunt?secret=Z5y5m1rRz8pzKkU5CfQnF
 
 Kelsey: https://cheneke2425.itch.io/youhavemadeyourescape?secret=QMnrlPNiTXqVCWGUFOv5feqjkw
 
-
+Oscar: https://fujiwaraphoenix.itch.io/wk2-hunt?secret=0E3gFAJh1i0L5GKYVgtCjGRuI
 
 
 
