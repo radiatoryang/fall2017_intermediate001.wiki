@@ -10,7 +10,7 @@ I am surprised by the job of Tool Programmer. It is like a meta position in game
 
 
 
-
+# "10 PRINT"
 Platform study is to study the relationship between platform and code, how it is performed and executed. 10 is a start line number of Commondore 64 and also the increments of each line so that more lines can be inserted more easily. Random Number Generator of 1 is equal to 0.18556..... RND will always return same value when the parameter is 1, different value based on the seed
 
 
