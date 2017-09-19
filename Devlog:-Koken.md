@@ -5,3 +5,9 @@ The main point of this post is to show us the normal workflow in game developmen
 I think Core Engine Programmer sounds the worst in terms of intensity and enjoyment. “I have optimized the code to allow up to 1024 doors in the game.” It seems that this position is all about interacting with code and deal with the code itself instead of being able to change something in the gameplay. Personally, I would prefer Art Designer, who gets the chance to deal with the appearance of the game. It is very straight-forward and intuitive. 
 ## Did any of the jobs surprise you?
 I am surprised by the job of Tool Programmer. It is like a meta position in game design, who design the tools for game design process itself. Since in most cases, we use Engine that are somehow well-designed and I barely think about changing that and make my own one .
+
+
+
+Platform study is to study the relationship between platform and code, how it is performed and executed. 10 is a start line number of Commondore 64. Random Number Generator
+
+
