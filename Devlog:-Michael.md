@@ -6,6 +6,7 @@ Response 1
 3. The core engine programer surprised me a little bit because I wasn't really thinking about making games in terms of optimizing space, but that is a really big part of it.Aside from that they were all pretty much what I expected.
 
 Response 2
+
 (1) what the heck is "platform studies"?
 looking into the way code is made on some earlier machines, in order to see how to most efficiently use the code in the limited space available.
 
