@@ -21,7 +21,8 @@ Platform studies seems talk about the computer code not only itself, but its app
 
 (2) in the 10PRINT code, what does the "10" do?
 
-"10" is line numbers. Which increments and every turn when it goes to the end of the line, it is going to 10 and loop again.
+"10" is line numbers. It is a easier way to add additional lines. The lines
+after this will not have to be renumbered or referenced again. 
 
 (3) in the 10PRINT code, what does the "1" in "RND(1)" do?
 "RND" is the random function, and the 1 in it is the random seed, which defines this function for generates random numbers between 1 and 0.
