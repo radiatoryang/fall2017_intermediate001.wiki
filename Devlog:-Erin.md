@@ -25,4 +25,5 @@ Platform studies seems talk about the computer code not only itself, but its app
 after this will not have to be renumbered or referenced again. 
 
 (3) in the 10PRINT code, what does the "1" in "RND(1)" do?
+
 "RND" is the random function, and the 1 in it is the random seed, which defines this function for generates random numbers between 1 and 0.
