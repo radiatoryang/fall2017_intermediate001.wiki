@@ -9,3 +9,9 @@ Core Engine Programmer sounds the most appealing to me because it makes me feel 
 
 **Did any of the jobs surprise you?**
 Lighter because I don't know this is a separated job. I guess tech-artists should deal with everything about how the game looks like from a mixed view of both programming and art, which should include lighting. Legal is also interesting since they solve some seemingly trivial problems but really make everything safe.
+
+Print 10：
+
+1. Platform studies: It examines the cultural properties of programming codes regardless of which machine it is executed on. Also studies the aspect of the code that is important to human being, as a means of communication and interaction.
+2. 10, in this case, means the line number. Because it is easier to add in more codes afterward and also makes the command line more readable.
+3. 1 in RND function is the seed that helps the random function produce sets of pseudo random numbers. If the seed is changed, then the function would generate different set of random numbers, which not only preserve the randomness but also gives control to the programmer.
