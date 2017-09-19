@@ -9,3 +9,5 @@ Personally, I would prefer being a concept artist or a character designer since 
 
 #### Did any of the jobs surprise you?
 There were a few jobs that were listed that I wasn't aware of, but the one that caught my attention was the tools programmer. Having a person or people make all the other jobs easier is a magnificent idea. It shortens development time, which gives more time for bug-checking and fine-tuning, and it gets the game out faster.
+
+### 10Print chp10
