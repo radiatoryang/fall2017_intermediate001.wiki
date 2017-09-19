@@ -104,6 +104,8 @@ Keanan: https://kcp320.itch.io/hot-diggity-dog
 
 Caitlin: https://cat-efalls.itch.io/its-a-gay-adventure
 
+Charlie: https://hebitsukaimetal.itch.io/basically-the-plot-of-naruto-shippuden?secret=M4A1Yj5CTx4aZUdXJKeGVIwrz0g
+
 
 
 ***
