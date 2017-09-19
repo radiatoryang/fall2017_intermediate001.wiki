@@ -2,9 +2,11 @@
 10 PRINT reading
 1. What's platform studies?
 Platform studies focuses on the hardware & operating system type stuff- the stuff the code actually runs on.
+
 2. What's the 10 do?
 In BASIC, people usually start their code on line 10, so it's easier to add in extra lines in between later if needed
 it really doesn't matter, it could be 8 or 1 or 0 to save the memory from that one extra digit. The line numbering was useful (and not technically required) on the Commodore 64 because there was limited screen editing.
+
 3.What's the 1 in RND(1) do?
 The 1 is the argument given to the RND function, and it acts like a seed that will always give the same "random" result: 0.185564016
 
