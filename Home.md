@@ -112,6 +112,8 @@ Koken: https://koken.itch.io/treasure
 
 Hannah: https://hw1435.itch.io/treasure-hunt-but-its-bombs?secret=lWEGfF3mVwdsALon7DcHRPZqUBs
 
+Vera: https://limanisnicket.itch.io/bribe-your-dog
+
 ***
 ***
 
@@ -169,7 +171,7 @@ Caitlin: https://cat-efalls.itch.io/come-back-with-a-warrant
 
 Charlie:https://hebitsukaimetal.itch.io/my-room?secret=Wz7n4EcxNckbmy3g6HRR6pz2pfo
 
-Vera: https://limanisnicket.itch.io/bribe-your-dog
+Vera: https://limanisnicket.itch.io/game-dev-hw-1
 
 Nick: (Sorry, I put this link on my own page last night by mistake!): https://neon-android.itch.io/my-apartment
 
