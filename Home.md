@@ -108,6 +108,8 @@ Charlie: https://hebitsukaimetal.itch.io/basically-the-plot-of-naruto-shippuden?
 
 Michael: https://michaelmg.itch.io/super-guy-bomb-diffusing-adventures
 
+Ben: https://benfried.itch.io/treasure-hunt-assignment
+
 Koken: https://koken.itch.io/treasure
 
 Hannah: https://hw1435.itch.io/treasure-hunt-but-its-bombs?secret=lWEGfF3mVwdsALon7DcHRPZqUBs
