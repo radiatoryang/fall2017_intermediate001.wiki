@@ -100,6 +100,8 @@ Cyrus: https://cmr648.itch.io/treasure-hunt-assignment-918?secret=YiRmLXKaXvmkr4
 
 Jay: https://jayliu.itch.io/intermediate-dev-treasurehunt?secret=vvYOcDzazUYnTOl1gC5nCl8kN8
 
+Keanan: https://kcp320.itch.io/hot-diggity-dog
+
 
 
 ***
