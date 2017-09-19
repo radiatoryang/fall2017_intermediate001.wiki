@@ -98,7 +98,7 @@ Erin : https://eerin.itch.io/game-dev-treasurehunt?secret=R08f2P35lgZMsKMZGWkfWY
 
 Cyrus: https://cmr648.itch.io/treasure-hunt-assignment-918?secret=YiRmLXKaXvmkr4ZtQmaAxcuYNg
 
-
+Jay: https://jayliu.itch.io/intermediate-dev-treasurehunt?secret=vvYOcDzazUYnTOl1gC5nCl8kN8
 
 
 
