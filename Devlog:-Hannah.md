@@ -10,4 +10,17 @@ Personally, I would prefer being a concept artist or a character designer since 
 #### Did any of the jobs surprise you?
 There were a few jobs that were listed that I wasn't aware of, but the one that caught my attention was the tools programmer. Having a person or people make all the other jobs easier is a magnificent idea. It shortens development time, which gives more time for bug-checking and fine-tuning, and it gets the game out faster.
 
+
 ### 10Print chp10
+Sept. 18, 2017
+
+#### What are "platform studies"?
+Platform studies are basically the study of coding on platforms, I think. It "focuses
+on the lower computational levels, the platforms (hardware system, operating
+system, virtual machines) on which code runs" (7).
+
+#### In the 10PRINT code, what does the "10" do?
+It's the line number that the code starts with. The rest of the lines are in increments of 10. 
+
+#### In the 10PRINT code, what does the "1" in "RND(1)" do?
+The "1" is like a defined variable that is inputted into a function. In this case, that function is RND. 
