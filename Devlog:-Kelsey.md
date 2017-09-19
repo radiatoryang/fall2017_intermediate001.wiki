@@ -13,10 +13,12 @@ I found Lighter the most surprising position because I was not even aware of the
 
 ## 1O PRINT
 
-* What the heck is platform studies
+* What the heck is platform studies?
+
 It is a study of the connection established between code and the platform it is running on, from a humanities stand point.
 
 * What does 10 do?
+
 10 is the most conventional starting line number in Commondore 64 programs. It leaves room for more lines to be inserted later on.
 
 * What does the 1 in RND(1) do?
