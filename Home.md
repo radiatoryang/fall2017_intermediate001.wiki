@@ -90,7 +90,7 @@ add links to your treasure hunt WebGL players below here
 ***
 Ian: https://ifo208.itch.io/the-grand-treasure-hunt?secret=Z5y5m1rRz8pzKkU5CfQnFgkMVEM
 
-
+Kelsey: https://cheneke2425.itch.io/youhavemadeyourescape?secret=QMnrlPNiTXqVCWGUFOv5feqjkw
 
 
 
