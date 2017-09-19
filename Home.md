@@ -94,6 +94,8 @@ Kelsey: https://cheneke2425.itch.io/youhavemadeyourescape?secret=QMnrlPNiTXqVCWG
 
 Oscar: https://fujiwaraphoenix.itch.io/wk2-hunt?secret=0E3gFAJh1i0L5GKYVgtCjGRuI
 
+Erin : https://eerin.itch.io/game-dev-treasurehunt?secret=R08f2P35lgZMsKMZGWkfWYoXXMg
+
 
 
 
