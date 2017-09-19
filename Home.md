@@ -118,6 +118,8 @@ Vera: https://limanisnicket.itch.io/bribe-your-dog
 
 Chit: https://chit.itch.io/roman-fort
 
+Nick: (Build problem fixed, thanks Hang!) https://neon-android.itch.io/blizzard-seeker
+
 ***
 ***
 
