@@ -1,13 +1,4 @@
 Class Slack: https://fall2017intermediate1.slack.com
-- we will use this to communicate instead of e-mail
-- click the "signup" link at the bottom of the page, use your @nyu.edu email address
-- use your preferred first name / last name
-- highly recommended to get the Windows / OSX desktop app: https://slack.com/downloads/
-
-### HOW TO MAKE YOUR DEVLOG PAGE
-- click the green "New Page" button in the upper-right
-- title your new wiki page with your name, e.g. "Devlog: Robert"
-- you are expected to update and maintain this devlog every week throughout this class
 
 ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
 0. install Unity, MAKE SURE YOU CHECKBOXED "WebGL Build Support" IN THE INSTALLER! [it looks like this image](https://static1.squarespace.com/static/54a80d12e4b03ccd2a07ba13/t/56ae9001be7b96d398624585/1454280730161/?format=750w)
