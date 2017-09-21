@@ -28,7 +28,7 @@ HOMEWORK GOES BELOW HERE
 - which of the 10PRINT ports do you like or dislike the most? what does the book say about it? do you agree?
 - look at this [list of esoteric programming languages](https://en.wikipedia.org/wiki/Esoteric_programming_language)... which is most interesting to you, and why?
 
-## CODE HANDOUT 2: complete both sides and we'll go over it next week
+## CODE HANDOUT 2: complete the "if statements" page, and we'll go over it next week
 
 ## DEVELOP: a Rube Goldberg machine + upload project folder to GitHub
 - 7+ phases (i.e. 7 dominos = 1 phase)
