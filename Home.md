@@ -21,6 +21,45 @@ Class Slack: https://fall2017intermediate1.slack.com
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 3 HOMEWORK, due Sept 26
+
+## DEVLOG 03: read 10PRINT ch. 25 "Ports" and respond
+- what is a "port" in game development, and what makes a "good port"?
+- which of the 10PRINT ports do you like or dislike the most? what does the book say about it? do you agree?
+- look at this [list of esoteric programming languages](https://en.wikipedia.org/wiki/Esoteric_programming_language)... which is most interesting to you, and why?
+
+## CODE HANDOUT 2: complete both sides and we'll go over it next week
+
+## DEVELOP: a Rube Goldberg machine + upload project folder to GitHub
+- 7+ phases (i.e. 7 dominos = 1 phase)
+- model at least 4 things in Maya, and use Mesh Colliders on them (e.g. model a funnel, or a pipe, or a curved ramp, etc)
+- include school-appropriate background music (but OK GO music is banned)
+- no default Unity colors (no white cubes plz)
+- write some code to let the player start it by pressing SPACE (e.g. press space to open a door, that lets a ball drop down...)
+- have some kind of "finale" / "finish" using physics triggers to detect when something falls into place, e.g. ball falls into a basket and makes the text "THE END" appear... [video tutorial on triggers](https://unity3d.com/learn/tutorials/topics/physics/colliders-triggers)
+- re: the camera, choose an implementation:
+     - (simple) use 1 static unmoving camera that's zoomed out all the way, and can see everything happen, no code
+     - (complex) use a sequence of cameras, and use code to move the Main Camera to a specific point... translate the pseudocode below:
+     
+
+
+- an example: https://rahuljoshi.itch.io/rube-goldberg?secret=vU4FXNUHOUihZR0fQQm5tJMGc
+
+***
+add links to your WebGL player + GitHub repo below!
+***
+
+
+
+        
+
+
+
+   
+
+***
+***
+
 # WEEK 2 HOMEWORK, due Sept 19
 
 ## devlog 02: read 10PRINT ch. 10 "Introduction" (free PDF available at: http://10print.org/)
