@@ -11,7 +11,7 @@ Personally, I would prefer being a concept artist or a character designer since 
 There were a few jobs that were listed that I wasn't aware of, but the one that caught my attention was the tools programmer. Having a person or people make all the other jobs easier is a magnificent idea. It shortens development time, which gives more time for bug-checking and fine-tuning, and it gets the game out faster.
 
 
-### 10Print chp10
+### 10PRINT chp10
 Sept. 18, 2017
 
 #### What are "platform studies"?
@@ -24,3 +24,16 @@ It's the line number that the code starts with. The rest of the lines are in inc
 
 #### In the 10PRINT code, what does the "1" in "RND(1)" do?
 The "1" is like a defined variable that is inputted into a function. In this case, that function is RND. 
+
+
+### 10PRINT chp25
+Sept. 21, 2017
+
+#### What is a "port" in game development, and what makes a "good port"?
+A port in game development is like an adaptation in other media. Porting in programming means to bring a program from one hardware system to another. It is essentially a translation. I suppose what makes a port good would be if it is as close to the original as possible and can run on the new hardware without any hitch. It's like a translation of a movie. A good translation is one that keeps the overall tone and meanings from the original dialogue but puts it in a way that allows the foreign audience understand it in their own language. Like all translations, there are bound to be some things lost in the transfer. For example, translating an idiom is complicated because an idiom in one language does not guarantee it has a foreign equivalent. 
+
+#### Which of the 10PRINT ports do you like or dislike the most? What does the book say about it? Do you agree?
+Personally, I like the ASCII Perl the most, only because I'm vaguely familiar with JavaScript. The book says that each port has its own use, and put together they may reveal something new about the original program: "Taken together, the combined insights of many ports may produce a new, different understanding of the original source" (61). I'm inclined to agree; seeing the same program run in different languages can be useful.
+
+#### Which esoteric programming language is most interesting to you, and why?
+I'm wondering if a lot of these are just jokes. There are several that I find funny, but the most interesting one to me is Whitespace. It's a language that uses only whitespace characters. That must be horrifying to read. It's not like having 24+ characters to make coherent codes with. Whitespace only gives you three. It's like a hidden riddle full of symbols instead of words, and I love riddles. 
