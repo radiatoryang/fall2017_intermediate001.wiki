@@ -34,16 +34,11 @@ HOMEWORK GOES BELOW HERE
 - 7+ phases (i.e. 7 dominos = 1 phase)
 - model at least 4 things in Maya, and use Mesh Colliders on them (e.g. model a funnel, or a pipe, or a curved ramp, etc)
 - include school-appropriate background music (but OK GO music is banned)
-- no default Unity colors (no white cubes plz)
+- no default Unity colors (no white cubes plz) and no default Unity skybox
 - write some code to let the player start it by pressing SPACE (e.g. press space to open a door, that lets a ball drop down...)
-- have some kind of "finale" / "finish" using physics triggers to detect when something falls into place, e.g. ball falls into a basket and makes the text "THE END" appear... [video tutorial on triggers](https://unity3d.com/learn/tutorials/topics/physics/colliders-triggers)
-- re: the camera, choose an implementation:
-     - (simple) use 1 static unmoving camera that's zoomed out all the way, and can see everything happen, no code
-     - (complex) use a sequence of cameras, and use code to move the Main Camera to a specific point... translate the pseudocode below:
-     
-
-
-- an example: https://rahuljoshi.itch.io/rube-goldberg?secret=vU4FXNUHOUihZR0fQQm5tJMGc
+- have some kind of "finale" / "finish" using physics triggers to detect when something falls into place, (e.g. ball falls into a basket and makes the text "THE END" appear...) [video tutorial on triggers](https://unity3d.com/learn/tutorials/topics/physics/colliders-triggers)
+- use a sequence of cameras, and use code to move the Main Camera to a specific point... review the code from lecture
+- an example from a previous year: https://rahuljoshi.itch.io/rube-goldberg?secret=vU4FXNUHOUihZR0fQQm5tJMGc
 
 ***
 add links to your WebGL player + GitHub repo below!
