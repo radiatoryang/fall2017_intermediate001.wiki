@@ -29,6 +29,7 @@ HOMEWORK GOES BELOW HERE
 - write some code to let the player start it by pressing SPACE (e.g. press space to open a door, that lets a ball drop down...)
 - have some kind of "finale" / "finish" using physics triggers to detect when something falls into place, (e.g. ball falls into a basket and makes the text "THE END" appear...) [video tutorial on triggers](https://unity3d.com/learn/tutorials/topics/physics/colliders-triggers)
 - use a sequence of cameras, and use code to move the Main Camera to a specific point... review the code from lecture
+- upload your project folder to GitHub... guide: https://github.com/radiatoryang/fall2017_intermediate001/wiki/GUIDE:-basic-GitKraken---GitHub---Unity
 - an example from a previous year: https://rahuljoshi.itch.io/rube-goldberg?secret=vU4FXNUHOUihZR0fQQm5tJMGc
 
 ***
