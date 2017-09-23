@@ -10,3 +10,9 @@
 1. "Platform studies" is a more engineering-based intrigue that draws its focus not from the code that the machines run, but the machines themselves. This also refers to the OSs and VMs that may run said code, which in turn may influence how code is written on said platform.
 2. The '10' is the line number (and thus the reason for why this loops); instead of calling for a function, the code calls for line 10 (which is, again, the first line on which this code is printed).
 3. The '1' is the random seed for the function, which means that the random function being called will always generate the same numbers off of the seed no matter where, when, or how it is run.
+
+10_PRINT Question set 2
+1. To "port" is to transfer code (a program, game, etc;) onto another platform in such a way that it functions as it did on whatever it was on originally. The core functions, at the very least, should remain intact, but a good port will communicate everything necessary from the original while also making use of the functions of the platform it has been ported to.
+2. The second ASCII port looks the best, and thus I like it the best because it captures the visual style of the original (in a sense). The book mentions that there are some overlaps, but that it does capture a more aesthetically pleasing result in turn. There is also mention of the program running slower, which they tag as 'probably desirable'.
+3. Honestly, the 'Grass' language is amusing for the sole fact that everything's coded in 'v', 'W', and 'w'. Something like WvvwvwvWVwv just looks like fun to mess with.
+LOLCODE and Pikachu are good runner-ups for the same reason, though.
