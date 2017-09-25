@@ -29,3 +29,17 @@ In the 10 PRINT code, the "10" is the line number. It is the first line the code
 (3) In the 10PRINT code, what does the "1" in "RND(1)" do?
 
 In the 10PRINT code, the "1" in the "RND(1)" is actually a random seed in a function that will always generate the same numbers no matter where it is run. When called, the random function the random seed is in will always show the same numbers even if it's run in two different places at two different times. 
+
+**"10_PRINT PART 2"**
+
+(1) what is a "port" in game development, and what makes a "good port"?
+
+A "port" in game development is the transfer of a program or game code onto a different platform but it still functions the way it originally did on the previous platform. What makes a "good port"is that it still makes use of the platform functions that it has been ported to but will also communicate everything important needed from the original platform. 
+
+(2) which of the 10PRINT ports do you like or dislike the most? what does the book say about it? do you agree?
+
+The 10PRINT port I like the most is ASCII because it apprehends the visual approach of the original. What the book says about this is although there is some overlap, it still catches a very nice looking result despite that. I agree completely with what the book says. 
+ 
+(3) look at this list of esoteric programming languages... which is most interesting to you, and why?
+
+Pikachu is the most interesting to me because the fact that it only uses three valid syntax elements being pi, pika, and pikachu just like in the Pokemon franchise. Because it only uses pi, pika, and pikachu, it is easily readable and writable by any Pikachu. It is funny to imagine a bunch of Pikachus just writing this language casually on their pokemon laptops in their pokeballs. 
