@@ -36,7 +36,8 @@ HOMEWORK GOES BELOW HERE
 add links to your WebGL player + GitHub repo below!
 ***
 
-Cyrus: https://cmr648.itch.io/rube-goldberg-assignment-926?secret=iRpWOoVjVoBTIJ52xIpsJmTnk
+Cyrus: https://cmr648.itch.io/rube-goldberg-assignment-926?secret=iRpWOoVjVoBTIJ52xIpsJmTnk https://github.com/cmr648/Rube_Goldberg_Rosenberg
+
 
 
    
