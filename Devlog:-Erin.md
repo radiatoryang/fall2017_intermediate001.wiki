@@ -27,3 +27,13 @@ after this will not have to be renumbered or referenced again.
 (3) in the 10PRINT code, what does the "1" in "RND(1)" do?
 
 "RND" is the random function, and the 1 in it is the random seed, which defines this function for generates random numbers between 1 and 0.
+
+
+Devlog Week3
+
+1. Port is a development which built in one of the platforms. It is to build a port that would not only work for this only system(platform), but some of the other platforms too. A good port is quick, works compatible, accurate and with minimum amount of iterations.
+
+2. I do like the Unicode Perl port. Since it states in the book that this port uses characters
+9585 and 9586. Which would be better with the PETSCII characters to build the maze. The statement can go inside or outside the loop if it is been placed correctly.
+
+3. I think the Pikachu is pretty interesting to me. It says that it is to be programed purposely to look like the dialect of Pikachus. So that it can be used by them(?). I found it actually interesting to only coded with 3 valid syntax(which is what Pikachus are belived to speak): pi, pika, pikachu.
