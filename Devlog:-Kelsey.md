@@ -11,7 +11,9 @@ As for me, the job of the monetization designer sounds the worst because it seem
 
 I found Lighter the most surprising position because I was not even aware of the existence of this position before.
 
-## 1O PRINT
+# 1O PRINT
+
+##Week2
 
 * What the heck is platform studies?
 
@@ -24,3 +26,17 @@ It is a study of the connection established between code and the platform it is 
 * What does the 1 in RND(1) do?
 
 RND is a random number generator. However, by having 1 as an argument, it will always produce a number using the current seed. The number generated will be the same.
+
+##Week3
+
+*what is a "port" in game development, and what makes a "good port"?
+
+Porting is adapting a program from one platform to another. There are lots of considerations involved in the process of porting, including usability, playability, proximity to the original, etc. A good port is when a programmer priorities the important tasks in a well-balanced manner and recreate the program on a new platform.
+
+*which of the 10PRINT ports do you like or dislike the most? what does the book say about it? do you agree?
+
+I like the Unicode Perl port the most, which allows the maze to be built with a loop. The book says it does not completely match the appearance of the original 10 PRINT, but it nevertheless enhances the appearance of the output. I think adaptations that result in enhancement of certain aspects, for example appearance of the system in this case,  are a good approach despite the final products might be slightly different from the original. 
+
+*look at this list of esoteric programming languages... which is most interesting to you, and why?
+
+I find Brainfuck the most interesting of all listed programming languages. I think the name of it vividly describes the experience of coding in this language, and it is impressive that it is designed for extreme minimalism.
