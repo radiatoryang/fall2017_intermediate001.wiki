@@ -15,7 +15,7 @@ Lighter because I don't know this is a separated job. I guess tech-artists shoul
 2. 10, in this case, means the line number. Because it is easier to add in more codes afterward and also makes the command line more readable.
 3. 1 in RND function is the seed that helps the random function produce sets of pseudo random numbers. If the seed is changed, then the function would generate different set of random numbers, which not only preserve the randomness but also gives control to the programmer.
 
-10 PRINT:
+10 PRINT ("porting"):
 1. what is a "port" in game development, and what makes a "good port"?
 A port is basically the process during which a program is transferred from one platform to another, usually with a consideration of adaptivity, accuracy, and preservation of the original intention. A good port usually answers this question correctly: what should the bearer choose to keep, slightly alter, totally change according to the new platform so that the original meaning of the author could be understood by the new group of audience with their distinct perspectives.
 
