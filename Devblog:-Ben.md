@@ -15,3 +15,12 @@ Assignment 2: 10 print
 2. The "10" in 10 print refers to the specific line number referenced. 
 
 3. The RND(1) statement is basically a randomize statement that carries a seed of one.
+
+
+Assignment 3: 10 print round 2 (ports)
+
+1. movement of a project from one device (platform) to another. A good port is one that keeps the feel of the original project and uses the benefits of the new console.
+
+2. I was a fan of the white backdrop port for Apple 2. Though the diagonals were parted, I found the port easy to read. The color scheme was less menacing. The slash differentiation was easy to determine.
+
+3. I liked Piet the most. It was entirely visual. Code, in my opinion, is incredibly dull. Of all the esoteric programming languages, Piet seemed to be the most "designer" tailored.
