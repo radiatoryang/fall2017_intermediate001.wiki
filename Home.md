@@ -61,6 +61,9 @@ https://github.com/ncarbonara/Rube-Goldberg-Machine
 
 Keanan: https://kcp320.itch.io/goldberg-vending-inc
 https://github.com/pucci24/RubeGoldberg
+
+Hannah: https://hw1435.itch.io/rube-goldberg-machine?secret=vt8Bz97bpkHImeQEZTuajxLyrE
+https://github.com/Exellanela/RubeGoldberg
 ***
 ***
 
