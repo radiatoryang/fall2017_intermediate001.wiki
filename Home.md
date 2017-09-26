@@ -68,7 +68,7 @@ https://github.com/Exellanela/RubeGoldberg
 Kelsey: https://cheneke2425.itch.io/rubegoldberg?secret=LEB54I6NXzivEK2wd3x1NJRs
 https://github.com/cheneke2425/RubeGoldberg
 
-Koken: https://koken.itch.io/wk3
+Koken: https://koken.itch.io/wk3 https://github.com/Kokenishii/WK3_HW_Physics
 
 Michael:(press space to start) https://michaelmg.itch.io/rubegoldbergthingy
 https://github.com/mmg551/week3HW
