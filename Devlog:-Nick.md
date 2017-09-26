@@ -1,5 +1,7 @@
 ## 9/26: _10PRINT_: Chapter 25: "Rem Ports to Other Platforms"
- 
+1. A port is an adaption of a program or, in our case, a game, from one kind of hardware system to another. The quality of the ported game depends a lot on deciding what was "valuable" or important about the game on the original hardware and selectively making sure those aspects of the game remain intact when the code of a game needs to contend with the operational rules of a different machine.
+2. Probably a rather popular opinion, my favorite port of 10PRINT was the one written in Perl with adjustments made to allow it to use characters 9585 and 9586. I would agree with the authors on their choice to present this particular version of the Perl port. I would agree that their selective improvements over the base version of the Perl program, particularly the use of the characters mentioned previously, are warranted. Porting by the authors' definition, after all, is about deciding what kind of tweaks should be made to a program to preserve it's essence. By presenting this further improved version of the Perl port the authors did just that, using their judgement to identify a better way to port a program.
+3. One esoteric programming language that tickled me was Piet. While I don't claim to fully understand how it works just yet, I find the idea of using visuals to create a program very interesting and natural-feeling alternative to coding using characters.
 
 ## 9/19: _10PRINT_: "Introduction"  
 1. "Platform studies," as defined in the _10PRINT_ book, is a facet of Critical Code Studies that examines how the machines and software on which a piece of code is running affects how programmers write that code and how it can be used.
