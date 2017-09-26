@@ -14,3 +14,11 @@ Response to "The Door Problem"
 2. The '10' represents the number of lines per increment, which is more convenient for subcommands which can refer to the lines in between. This is useful for post development in which lines can be inserted without changing the reference number.
 
 3. The '1' in RND(1) is a positive number which allows the 'RND' to generate a 'random' value between 0 and 1. This random value remains consistent regardless of which commodore 64 is producing it.
+
+10 Print Chapter 25
+
+1. Ports are the adaptation of games/software for use between platforms. A good port preserves the game's essential properties, mechanics, gameplay dynamics, etc. While perfect preservation from original to adaptation can be considered a good port in the technical definition, a good port is likely to improve on the original (perhaps in responsiveness of control, or primary colors of design, or clarity of user interface).
+
+2. I think the Apple II and Tandy Color Basic ports of 10 Print are classic examples of innovation due to restriction. Lacking diagonal line characters has forced the port to discover its own identity.
+
+3. The Shakespeare script seems pretty interesting, if only that Shakespeare is, to me, the exact opposite of code.
