@@ -58,6 +58,9 @@ https://github.com/SentaiRider97/Into-the-Abyss-
 
 Nick: https://neon-android.itch.io/down-and-out  
 https://github.com/ncarbonara/Rube-Goldberg-Machine
+
+Keanan: https://kcp320.itch.io/goldberg-vending-inc
+https://github.com/pucci24/RubeGoldberg
 ***
 ***
 
