@@ -11,6 +11,5 @@ Week Two: 10 PRINT Response
 Week Three: 10 PRINT Response Two Electric Boogaloo
 
     Porting is essentially translating something meant to run/perform in one instance into something else so that it may run in other instances. In game development, the programmer bears the responsibility of preserving the core elements of a system while deciding how to incorporate its features into a potentially completely different platform.
-
 My least favorite port of the 10 PRINT code was by far the PATH iteration of it; due to the esoteric nature of the programming language itself, the port and code look completely different from the code that it's based off of-- it just seems so much less convenient than ports made with other, more conventional programming languages.
 Of all the esoteric programming languages, Shakespeare seems like the most fun. Programming languages are so dry and robotic at times and Shakespearean language (particularly insults) are much zestier in comparison. 
