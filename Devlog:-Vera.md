@@ -9,6 +9,8 @@ Week Two: 10 PRINT Response
    Platform studies refers to the low-level, computational aspects of interpreting code as both technology and culture, such as the hardware of the system that makes the code run. The '10' in the 10 PRINT code is simply a standard start number for functions/lines in the Commodore era of programming; the '10' simply allows for lines lines to be inserted. The RND segment of the function calls a seemingly random number between 0 and 1 when invoked, and in the case of RND(1), it invokes a specific decimal of approximately 0.18.
 
 Week Three: 10 PRINT Response Two Electric Boogaloo
+
     Porting is essentially translating something meant to run/perform in one instance into something else so that it may run in other instances. In game development, the programmer bears the responsibility of preserving the core elements of a system while deciding how to incorporate its features into a potentially completely different platform.
+
 My least favorite port of the 10 PRINT code was by far the PATH iteration of it; due to the esoteric nature of the programming language itself, the port and code look completely different from the code that it's based off of-- it just seems so much less convenient than ports made with other, more conventional programming languages.
 Of all the esoteric programming languages, Shakespeare seems like the most fun. Programming languages are so dry and robotic at times and Shakespearean language (particularly insults) are much zestier in comparison. 
