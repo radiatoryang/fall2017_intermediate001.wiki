@@ -21,3 +21,14 @@ The 10 is the line number. By using increments higher than 1, programmers gave t
 
 (3) in the 10PRINT code, what does the "1" in "RND(1)" do?
 When a RND function is called with a positive number, such as the 1 in 10PRINT, it always produces the same sequence of pseudorandom values each time from the current seed, starting with 0.185564016 (assuming this is the first invocation of RND since startup). This allows for a consistent yet complex design across all computers.
+
+Week 3:
+
+What is a "port" in game development, and what makes a "good port"?
+A port is an adaptation of a game (in the way 10_PRINT refers to, its code) to a different platform than its original. Platforms have plenty of unique attributes and this makes the translation between platforms more than a simple conversion. In the same way languages are translated for books, a good port seeks to capture the feel of the game as close to the original as possible.
+
+Which of the 10PRINT ports do you like or dislike the most? what does the book say about it? do you agree?
+I like the Unicode Perl port the most. The book says that it accomplishes something closer to 10PRINT's connected maze by implementing additional lines of code as workaround, but does use characters 9585 and 9586 to better approximate the PETSCII characters, resulting in a closer to fit to the original than most. I find it the most engaging to look at because of its somewhat chaotic nature due to the random generation, and I also agree that it is one of the most accurate ports.
+
+Look at this list of esoteric programming languages... which is most interesting to you, and why?
+Piet is the most interesting to me because it generates genuinely interesting art from lines of code. Although, I am quite intrigued by Malbolge because it seems straight up evil.
