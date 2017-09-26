@@ -52,6 +52,9 @@ https://github.com/ErinQ5/Gamedev_HW3
 
 Vera: https://limanisnicket.itch.io/hw3-goldberg
 https://github.com/LimaniSnicket/Int.Game.Dev
+
+Charlie: https://hebitsukaimetal.itch.io/into-the-abyss
+https://github.com/SentaiRider97/Into-the-Abyss-
 ***
 ***
 
