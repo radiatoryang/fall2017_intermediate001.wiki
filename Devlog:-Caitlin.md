@@ -1,3 +1,21 @@
+9/26/17 
+10 PRINT chapter 25 - ports
+
+what is a "port" in game development, and what makes a "good port"?
+
+a port is the adaptation of a game for a different system than it was originally designed.
+A good port is one that still captures the essence of the original game, whether that may be the UI or the usability. A good port-er would understand what exactly about the game needed to be preserved, and which parts were less necessary.
+
+which of the 10PRINT ports do you like or dislike the most? what does the book say about it? do you agree?
+
+I liked the Unicode Perl port the most because, even though it was the most unrecognizable from the original, I still think it was beautiful in its own way, whereas the other ports just looked like bad forgeries. The text says that this port "uses characters 9585 and 9586 to better approximate the PETSCII characters". I think it's kinda funny that the program that arguably changes the most about the original code is the best, at least in my opinion
+
+look at this list of esoteric programming languages... which is most interesting to you, and why?
+
+I mean, LOLCODE is pretty great because its funny to people who know how to program, and I feel like it could be a cute intro to newbies. Shakespeare seemed interesting, but when you look at it it's actually just really repetitive looking. Whitespace is pretty cool too, but I can only ever imagine using it if I desperately wanted to hide my code from others. Also, how do you go back and check your work?
+
+
+
 9/19/17
 10 PRINT reading
 1. What's platform studies?
