@@ -72,6 +72,8 @@ Koken: https://koken.itch.io/wk3
 
 Michael:(press space to start) https://michaelmg.itch.io/rubegoldbergthingy
 https://github.com/mmg551/week3HW
+
+Chit: https://chit.itch.io/rubegoldberg
 ***
 ***
 
