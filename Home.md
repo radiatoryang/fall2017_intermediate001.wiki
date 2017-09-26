@@ -49,6 +49,9 @@ https://github.com/PKMNB0Y/Wk3-Rube-Goldberg
 
 Erin: https://eerin.itch.io/gamedev-rube-goldberg-machine?secret=19ZVcscVrySZJn6xEgZbX9Khhpo     
 https://github.com/ErinQ5/Gamedev_HW3
+
+Vera: https://limanisnicket.itch.io/hw3-goldberg
+https://github.com/LimaniSnicket/Int.Game.Dev
 ***
 ***
 
