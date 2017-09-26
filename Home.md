@@ -69,6 +69,7 @@ Kelsey: https://cheneke2425.itch.io/rubegoldberg?secret=LEB54I6NXzivEK2wd3x1NJRs
 Koken: https://koken.itch.io/wk3
 
 Michael: https://michaelmg.itch.io/rubegoldbergthingy
+https://github.com/mmg551/week3HW
 ***
 ***
 
