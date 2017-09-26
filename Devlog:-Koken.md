@@ -15,5 +15,5 @@ Platform study is to study the relationship between platform and code, how it is
 
 # "10 PRINT" 2
 Porting is to distribute the code into a new platform. It includes tons of programming to re-create the same feel on another platform. An even better port would also utilize the new platform to the pre-existing code
-The one I like the best is the perl port, which creates a maze like structure. It looks really interesting and how the code got transformed into something new on another platform. "Brainfuck" i'm dead.
+The one I like the best is the perl port, which creates a more-maze like structure. It looks really interesting and how the code got transformed into something new on another platform. "Brainfuck" i'm dead. All the symbols represent Hello WOrld. SO funny.
 
