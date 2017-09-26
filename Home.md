@@ -43,6 +43,9 @@ https://github.com/IanOlet/RubeGoldbergProject
    
 Jay: https://jayliu.itch.io/intermediate-gamedev-week3?secret=JsLr9UTvAAZpiWbyuaWQeEM0nA
 https://github.com/Jayliu227/Intermediate-to-GameDev-week3
+
+Oscar: https://fujiwaraphoenix.itch.io/wk3-machine?secret=2HNWdpsHOtAAuJrFuubMakAxdu4
+https://github.com/PKMNB0Y/Wk3-Rube-Goldberg
 ***
 ***
 
