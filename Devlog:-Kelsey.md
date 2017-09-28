@@ -29,21 +29,21 @@ RND is a random number generator. However, by having 1 as an argument, it will a
 
 ## Week3
 
-*what is a "port" in game development, and what makes a "good port"?
+* what is a "port" in game development, and what makes a "good port"?
 
 Porting is adapting a program from one platform to another. There are lots of considerations involved in the process of porting, including usability, playability, proximity to the original, etc. A good port is when a programmer priorities the important tasks in a well-balanced manner and recreate the program on a new platform.
 
-*which of the 10PRINT ports do you like or dislike the most? what does the book say about it? do you agree?
+* which of the 10PRINT ports do you like or dislike the most? what does the book say about it? do you agree?
 
 I like the Unicode Perl port the most, which allows the maze to be built with a loop. The book says it does not completely match the appearance of the original 10 PRINT, but it nevertheless enhances the appearance of the output. I think adaptations that result in enhancement of certain aspects, for example appearance of the system in this case,  are a good approach despite the final products might be slightly different from the original. 
 
-*look at this list of esoteric programming languages... which is most interesting to you, and why?
+* look at this list of esoteric programming languages... which is most interesting to you, and why?
 
 I find Brainfuck the most interesting of all listed programming languages. I think the name of it vividly describes the experience of coding in this language, and it is impressive that it is designed for extreme minimalism.
 
 # Midterm
 
 My game will be an authentic depiction of me trying to find my cat in my apartment. 
-In the game, the player character will have to wander around in my apartment and look for clues which may indicate where the cat is. If they fail to find the cat within a certain amount of the time, the character will get depressed.
+In the game, the player character will have to wander around in my apartment and look for clues which may indicate where the cat is. There will also be a depression indicator in the game, and as the player spends more time searching for the cat, the more they will get depressed. If the player cannot find the cat before they fall into complete depression, they will lose the game. The first difficulty that I can foresee at this point is to map out all the clues and hints in the game world. In addition, I may have to spend some more time on building the depression indicator which mostly functions based on time, but may also be affected by the objects that the player chooses to interact with.
 
  
