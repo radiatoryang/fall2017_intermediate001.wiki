@@ -22,3 +22,7 @@ Response to "The Door Problem"
 2. I think the Apple II and Tandy Color Basic ports of 10 Print are classic examples of innovation due to restriction. Lacking diagonal line characters has forced the port to discover its own identity.
 
 3. The Shakespeare script seems pretty interesting, if only that Shakespeare is, to me, the exact opposite of code.
+
+MIDTERM MILESTONE 1
+My game concept will be a catapult stranded on an island, maybe in space or an ocean. The catapult can move and fire boulders with an angle and power controllable by the player. The goal will be to hit targets placed on surrounding islands that are unreasonably far away (difficult but not impossible). If the goals are hit, maybe more islands will spawn even further away from the player. This game will metaphorically represent my relationship with my own life goals.
+The difficulties will probably arise from constructing a relatively accurate firing mechanic, with enough feedback to show players A) the arc of their shot, B) where their shot landed, and C) how to adjust their shot to be more successful. I'm guessing this will involve some kind of Angry Birds style arc preview.
