@@ -8,8 +8,38 @@ Class Slack: https://fall2017intermediate1.slack.com
 4. on itch.io, click "view page" or browse to your game's actual page; verify it works
 5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set your game to "Public" and the copy the URL in your browser's address bar)
 
+## MIDTERM PROJECT: autobiographical game
+- choose a memory, or moment, or aspect of your life
+- keep it small (you only have 3-4 weeks to do this)
+- keep it short (1-4 minutes long)
+- must be 3D, must be "character based" (we control a character in a game world)
+- you need 1 interaction / mechanic other than basic movement (e.g. jump, pick-up, vomit, sing, dance, etc.)
+- you must model at least one of each in Maya:
+	- a character
+	- gameplay object / powerup / pickup / item
+	- world object / decoration
+- TERRAIN TOOL IS BANNED, UNITY STANDARD ASSETS ARE BANNED
+
 ***
 HOMEWORK GOES BELOW HERE
+***
+
+# WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
+- devlog 04: write 50-100 words and plan your game:
+	- what is your game concept?
+	- what will happen in it? how big is your game world?
+	- what do you think will be hard to do? what development difficulties do you foresee with this game concept? what do you need to learn to do?
+- upload a WebGL prototype of: basic movement and core mechanic working, in a basic test level, it's OK if everything is gray boxes for now
+- upload your project folder to GitHub
+
+***
+link to a WebGL player + GitHub repo below
+***
+
+
+
+
+ 
 ***
 
 # WEEK 3 HOMEWORK, due Sept 26
