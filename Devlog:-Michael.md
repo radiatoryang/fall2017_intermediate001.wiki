@@ -16,8 +16,14 @@ From what I understand, the 10 seems to add more space for them to add more code
 (3) in the 10PRINT code, what does the "1" in "RND(1)" do?
 it makes a random code put out the same number indefinitely instead of a different random one each time when invoked immediately after startup
 
-
-what is a "port" in game development, and what makes a "good port"?
+Response 3
+1)what is a "port" in game development, and what makes a "good port"?
 Porting is carrying a program from one hardware system to another. A good port is one that not only transfers the program seamlessly making it feel like it was made for that system, but also one that improves on the base code itself. 
-which of the 10PRINT ports do you like or dislike the most? what does the book say about it? do you agree? I dislike the apple one becuase the code looks a lot more complicated for a code that looks lesss satisfying than the original, the book also doesn't seem to like the apple one. 
-look at this list of esoteric programming languages... which is most interesting to you, and why? Personally PATH I think is pretty interesting based on the small amount of characters it uses in order to do such a big task as code, but I guess that would apply to most of the esoteric programming languages. 
+
+2)which of the 10PRINT ports do you like or dislike the most? what does the book say about it? do you agree?
+ I dislike the apple one becuase the code looks a lot more complicated for a code that looks lesss satisfying than the original, the book also doesn't seem to like the apple one. 
+
+3)look at this list of esoteric programming languages... which is most interesting to you, and why? Personally PATH I think is pretty interesting based on the small amount of characters it uses in order to do such a big task as code, but I guess that would apply to most of the esoteric programming languages. 
+
+Response 4: midterm idea
+I am going to make a game based on my summer camp, where I have been going each summer for the past 14 years of my life, I am going to take a very important part of everyday life there for my game which is making sure you have all of your campers. In this game, there will be a bunch of children running around on this grassy field and you have to find all of your campers from amongst them. There will be 12 campers in total, Im trying to think if I can incorporate my co-counsolers into the game, so maybe they can help you find them, by giving you an approximate area or something. The difficulties I foresee having are with making the models, such that how can I make them different enough so that you know who you are looking for but not too different such that its super easy to see them, because it isn't always super easy to see them. I'm thinking that you would press space bar within a certain proximity to the campers in order to 'collect them' and once you collect them they will follow behind you 
