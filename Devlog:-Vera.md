@@ -13,3 +13,8 @@ Week Three: 10 PRINT Response Two Electric Boogaloo
     Porting is essentially translating something meant to run/perform in one instance into something else so that it may run in other instances. In game development, the programmer bears the responsibility of preserving the core elements of a system while deciding how to incorporate its features into a potentially completely different platform.
 My least favorite port of the 10 PRINT code was by far the PATH iteration of it; due to the esoteric nature of the programming language itself, the port and code look completely different from the code that it's based off of-- it just seems so much less convenient than ports made with other, more conventional programming languages.
 Of all the esoteric programming languages, Shakespeare seems like the most fun. Programming languages are so dry and robotic at times and Shakespearean language (particularly insults) are much zestier in comparison. 
+
+Week Four: Midterm Planning
+     Game Concept: Get ready to leave my house and meet my brother outside somewhere, take pictures of either dogs or the number 69 while getting to milestones/checkpoints since we constantly snap each other shit like that. The more you find, the higher your score; have the him.
+     Game World Size: Pretty big probably. I want to at least model a small section of my neighborhood (my place to train station with buildings closing off the world?) and then the train station where the end will be.
+     Difficulties: Getting all the models done and not having my computer overheat itself into oblivion. Figuring out a way for the player to take "pictures" of things they see.
