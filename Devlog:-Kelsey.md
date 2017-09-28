@@ -13,7 +13,7 @@ I found Lighter the most surprising position because I was not even aware of the
 
 # 1O PRINT
 
-##Week2
+## Week2
 
 * What the heck is platform studies?
 
@@ -27,7 +27,7 @@ It is a study of the connection established between code and the platform it is 
 
 RND is a random number generator. However, by having 1 as an argument, it will always produce a number using the current seed. The number generated will be the same.
 
-##Week3
+## Week3
 
 *what is a "port" in game development, and what makes a "good port"?
 
@@ -40,3 +40,10 @@ I like the Unicode Perl port the most, which allows the maze to be built with a 
 *look at this list of esoteric programming languages... which is most interesting to you, and why?
 
 I find Brainfuck the most interesting of all listed programming languages. I think the name of it vividly describes the experience of coding in this language, and it is impressive that it is designed for extreme minimalism.
+
+# Midterm
+
+My game will be an authentic depiction of me trying to find my cat in my apartment. 
+In the game, the player character will have to wander around in my apartment and look for clues which may indicate where the cat is. If they fail to find the cat within a certain amount of the time, the character will get depressed.
+
+ 
