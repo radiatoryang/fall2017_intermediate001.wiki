@@ -1,3 +1,12 @@
+9/28/17 - MIDTERM DEETS
+
+My game concept is gonna be making either a lasagne or mararons with my dad (I haven't decided which yet). I'm thinking the controls will be kinda
+like a cross between surgeon simulator and cooking mama - so like, you control my hands, but you just need to make specific motions rather than
+have to move around this clumsy big hand and pick up things. The game world is just my kitchen, but there's a LOT of stuff in there - I might need to
+be not as detailed as I want. What I'm most worried about is making the animations look smooth, as well as making my models look half-way decent, and I'm
+also worried about figuring out how to code everything but hey what else is new, right?
+
+
 9/26/17 
 10 PRINT chapter 25 - ports
 
