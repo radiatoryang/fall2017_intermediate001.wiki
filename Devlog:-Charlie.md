@@ -43,3 +43,15 @@ The 10PRINT port I like the most is ASCII because it apprehends the visual appro
 (3) look at this list of esoteric programming languages... which is most interesting to you, and why?
 
 Pikachu is the most interesting to me because the fact that it only uses three valid syntax elements being pi, pika, and pikachu just like in the Pokemon franchise. Because it only uses pi, pika, and pikachu, it is easily readable and writable by any Pikachu. It is funny to imagine a bunch of Pikachus just writing this language casually on their pokemon laptops in their pokeballs. 
+
+**"Prototype Game Concept"**
+
+what is your game concept? 
+
+My game concept is a autobiographical game about walking my dog back in Georgia and the various encounters we would run into as my dog and I both got exercise. 
+
+what will happen in it? how big is your game world? 
+
+What will happen in my game is that as I will be walking my dog in my neighborhood back home in Georgia there will be other characters my dog and I will run into and text would display as we would run into those other characters. 
+
+what what do you think will be hard to do? development difficulties do you see foresee with this? what do you need to learn to do? 
