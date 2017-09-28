@@ -32,3 +32,21 @@ I like the Unicode Perl port the most. The book says that it accomplishes someth
 
 Look at this list of esoteric programming languages... which is most interesting to you, and why?
 Piet is the most interesting to me because it generates genuinely interesting art from lines of code. With AI generated art becoming more impressive lately, I find a language designed to make art from code not intended for creating visuals an interesting concept. Although, I am quite intrigued by Malbolge because it seems straight up evil.
+
+Week 4:
+
+Concepts:
+The R train being impossible
+Using a time turner to get through a day
+Mass Transit Rhythm Game
+Full keyboard game (or just multiple keys) to try and get out of bed*
+Being in a ballet class with elementary schoolers**weird key controls
+
+What is your game concept?
+My game concept will be you're trying to survive your first ballet class as a freshman in high school. You don't know any of the french commands you're receiving, everyone around you is a 4th grader perfectly executing every movement, and you have to keep yourself from becoming so embarrassed that you leave.
+
+What will happen in it? how big is your game world?
+The game world is a single dance studio room. The teacher will call out ballet positions/movements and you have to mimic them before the music moves on or else you get more embarrassed. There will be people on either side of you correctly doing the moves.
+
+What do you think will be hard to do? what development difficulties do you foresee with this game concept? What do you need to learn to do?
+Making an actual mirror seems like it might be difficult. Properly manipulating a human puppet with a variety of keys to be able to mimic positions seems like it'll be the most difficult part. I need to learn how reflective surfaces function a bit more and probably learn a bit more of how object hierarchy and physics manipulation works (basically whatever direction the puppet takes me).
