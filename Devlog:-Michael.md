@@ -17,6 +17,7 @@ From what I understand, the 10 seems to add more space for them to add more code
 it makes a random code put out the same number indefinitely instead of a different random one each time when invoked immediately after startup
 
 Response 3
+
 1)what is a "port" in game development, and what makes a "good port"?
 Porting is carrying a program from one hardware system to another. A good port is one that not only transfers the program seamlessly making it feel like it was made for that system, but also one that improves on the base code itself. 
 
