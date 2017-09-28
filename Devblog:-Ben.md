@@ -24,3 +24,22 @@ Assignment 3: 10 print round 2 (ports)
 2. I was a fan of the white backdrop port for Apple 2. Though the diagonals were parted, I found the port easy to read. The color scheme was less menacing. The slash differentiation was easy to determine.
 
 3. I liked Piet the most. It was entirely visual. Code, in my opinion, is incredibly dull. Of all the esoteric programming languages, Piet seemed to be the most "designer" tailored.
+
+
+
+
+
+
+MIDTERM DEVBLOG:
+
+
+Title of the game: The Temple of
+
+Quick Note: Though this isn't a "memory". It is a recurring dream of mine that highlights many of my interests and metaphorical character traits. One should be able to "get me" by playing this game.
+
+Story Summary: The year is 1915. WW1 rages on leaving the known world in a broken state. Empires collide in a spectacular show of steel and steam. You are an agent of the allies. But you're not just any agent, you're a treasure hunter. Your task is to venture into the long and forgotten tombs buried beneath the sands of Egypt. Uncover wonders beyond your wildest imagination. Fund the empire. Survive the shadows. But beware, the world beyond is shrouded in mystery. You never know what lurks beneath the desert sands.
+
+Gameplay Summary: Your objective is to progress through as many rooms as you can without dying. The game will ramp up in difficulty as you go. Find treasure and loot as you go from room to room. Use loot to better your character. Sell treasure at vendors (in the tomb) for better "specific" loot or abilities. Each room is procedurally generated. You may not return to a previously visited room. As the loot gets better, so to do the enemies you "might" encounter. Each tomb is divided into 10 zones of varying room counts. Zones are represented by color themes. Winning the game unlocks different character traits that can be applied towards the start.
+
+Disclaimer: This game is subject to change... Scope and all that
+
