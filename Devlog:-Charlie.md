@@ -50,6 +50,9 @@ My game concept is a autobiographical game about walking my dog back in Georgia 
 
 what will happen in it? how big is your game world? 
 
-What will happen in my game is that as I will be walking my dog in my neighborhood back home in Georgia there will be other characters my dog and I will run into and text would display as we would run into those other characters. 
+What will happen in my game is that as I will be walking my dog in my neighborhood back home in Georgia there will be other characters my dog and I will run into and text would display as we would run into those other characters. Also, text would show like two people having a conversation as the player pressed space. The player would pick up the dog poop at certain buildings. My game world is as big as if a white suburban neighborhood in the south is compressed into a virtual world. 
 
-what what do you think will be hard to do? development difficulties do you see foresee with this? what do you need to learn to do? 
+what do you think will be hard to do? what development difficulties do you see foresee with this? what do you need to learn to do? 
+
+What will be hard to do will be coding in the "picking up poop" function as well as making the dog poop in general. The development difficulties I foresee with this is making the specific buildings that the dog is going to poop at and trying to code in the dog pooping function. What I need to learn how to do is make objects come out of game objects.  
+
