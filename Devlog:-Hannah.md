@@ -1,5 +1,5 @@
-### "The Door Problem" by Liz England
-Sept. 7, 2017
+## "The Door Problem" by Liz England 
+##### Sept. 7, 2017
 
 #### What's the main point of this post?
 The point of this post is to show that being a part of the game industry is not as simple as just being a programmer or being an artist. There are many roles that people must take in order to create a game. Even with the most mundane of tasks, like Liz England's "The Door Problem" where the objective is to create a door for a game, several steps must be taken and several people must be present and doing their jobs, jobs that include but are not limited to concept artists and AI programmers. The title of "artist" or even "an artist for games" is a broad category. The same can be said for programmers. For artists, you have concept artists and character designers. These two are probably the most well known, but then you also have sound designers, writers, animators, effect artists and art directors. For programmers, there are the obvious gameplay programmer and AI programmer, and then there are the lesser known UI programmers and tools programmers, who have just as much impact in the making of a game as every other programmer.
@@ -11,8 +11,8 @@ Personally, I would prefer being a concept artist or a character designer since 
 There were a few jobs that were listed that I wasn't aware of, but the one that caught my attention was the tools programmer. Having a person or people make all the other jobs easier is a magnificent idea. It shortens development time, which gives more time for bug-checking and fine-tuning, and it gets the game out faster.
 
 
-### 10PRINT chp10
-Sept. 18, 2017
+## 10PRINT chp10
+##### Sept. 18, 2017
 
 #### What are "platform studies"?
 Platform studies are basically the study of coding on platforms, I think. It "focuses
@@ -26,8 +26,8 @@ It's the line number that the code starts with. The rest of the lines are in inc
 The "1" is like a defined variable that is inputted into a function. In this case, that function is RND. 
 
 
-### 10PRINT chp25
-Sept. 21, 2017
+## 10PRINT chp25
+##### Sept. 21, 2017
 
 #### What is a "port" in game development, and what makes a "good port"?
 A port in game development is like an adaptation in other media. Porting in programming means to bring a program from one hardware system to another. It is essentially a translation. I suppose what makes a port good would be if it is as close to the original as possible and can run on the new hardware without any hitch. It's like a translation of a movie. A good translation is one that keeps the overall tone and meanings from the original dialogue but puts it in a way that allows the foreign audience understand it in their own language. Like all translations, there are bound to be some things lost in the transfer. For example, translating an idiom is complicated because an idiom in one language does not guarantee it has a foreign equivalent. 
@@ -37,3 +37,7 @@ Personally, I like the ASCII Perl the most, only because I'm vaguely familiar wi
 
 #### Which esoteric programming language is most interesting to you, and why?
 I'm wondering if a lot of these are just jokes. There are several that I find funny, but the most interesting one to me is Whitespace. It's a language that uses only whitespace characters. That must be horrifying to read. It's not like having 24+ characters to make coherent codes with. Whitespace only gives you three. It's like a hidden riddle full of symbols instead of words, and I love riddles. 
+
+## Midterm milestone 1
+##### Oct. 3, 2017
+#### My game concept is trying to watch television for a certain amount of time while constantly being distracted by people asking you to find things for them. My game world will be limited to a single house with various rooms. The goal of the game is to get in a certain amount of TV time within a limited amount of time while also helping the various NPCs find whatever it is they're looking for. The NPCs will pop up randomly and ask for a variety of things, which can be found within the house. I've never learned how to spawn adversaries randomly, so I'll need to figure that out. I think the hardest thing to do would be the spawning of NPCs and the items they ask for. Checking if the player has the correct object would be tough, too, but I might be able to find a roundabout way to do it. Development difficulties? Everything.
