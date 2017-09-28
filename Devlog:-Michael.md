@@ -16,3 +16,8 @@ From what I understand, the 10 seems to add more space for them to add more code
 (3) in the 10PRINT code, what does the "1" in "RND(1)" do?
 it makes a random code put out the same number indefinitely instead of a different random one each time when invoked immediately after startup
 
+
+what is a "port" in game development, and what makes a "good port"?
+Porting is carrying a program from one hardware system to another. A good port is one that not only transfers the program seamlessly making it feel like it was made for that system, but also one that improves on the base code itself. 
+which of the 10PRINT ports do you like or dislike the most? what does the book say about it? do you agree? I dislike the apple one becuase the code looks a lot more complicated for a code that looks lesss satisfying than the original, the book also doesn't seem to like the apple one. 
+look at this list of esoteric programming languages... which is most interesting to you, and why? Personally PATH I think is pretty interesting based on the small amount of characters it uses in order to do such a big task as code, but I guess that would apply to most of the esoteric programming languages. 
