@@ -1,5 +1,3 @@
-Intro:Just dropped Elementary Japanese 1 and transferred into this class. I am frantically looking through the syllabus and the first assignment since I joined in late. Hope I can catch up to everyone over the weekend and hope my professor or any one else in the class doesn't hate me. Wish me luck! 
-
 ****"The Door Problem"****
 
 What's the main point of this post? 
