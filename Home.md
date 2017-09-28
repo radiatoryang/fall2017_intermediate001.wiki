@@ -19,6 +19,7 @@ Class Slack: https://fall2017intermediate1.slack.com
 	- gameplay object / powerup / pickup / item
 	- world object / decoration
 - TERRAIN TOOL IS BANNED, UNITY STANDARD ASSETS ARE BANNED
+- due October 23 (that may sound like a long time but it's not)
 
 ***
 HOMEWORK GOES BELOW HERE
