@@ -16,3 +16,7 @@
 2. The second ASCII port looks the best, and thus I like it the best because it captures the visual style of the original (in a sense). The book mentions that there are some overlaps, but that it does capture a more aesthetically pleasing result in turn. There is also mention of the program running slower, which they tag as 'probably desirable'.
 3. Honestly, the 'Grass' language is amusing for the sole fact that everything's coded in 'v', 'W', and 'w'. Something like WvvwvwvWVwv just looks like fun to mess with.
 LOLCODE and Pikachu are good runner-ups for the same reason, though. Shakespeare just looks silly.
+
+Week 4 DevLog
+My game's going to be about going to a League tournament (2016 Worlds Semis at MSG, more specifically), and is going to be made up two minigames. They're both going to be rhythm minigames, more or less; the first involves hitting the spacebar at a steady pace (but at two different tempos during different sections) before holding space to wind down. That sequence will repeat a few times before moving to the second minigame. The second is going to use the arrow keys to have the player move to catch items moving at them from multiple directions (but only the 4 cardinal directions).
+The biggest problem I foresee is making all the damn models of stuff. If anything's gonna eat my time up, it'll be that. If worst ACTUALLY comes to worst, I'll cut the second minigame.
