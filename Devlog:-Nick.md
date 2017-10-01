@@ -1,3 +1,10 @@
+## 9/26: Autobiographical Game Concept
+My autobio game revolves around something I, as an obsessive note taker, deal with on a frequent basis: writing all your ideas down before you forget them. 
+
+The game revolves around the player roaming around a relatively small game world searching for inspiration. This inspiration takes the form of hidden triggers the player can step through, which cause a bunch of "thoughts," small flying objects, to appear. Thoughts buzz around in the air erratically and disappear after a few moments. It's the player's job to collect as many of these stray thoughts as they can to earn points.
+
+[Devlog to be finished for Tuesday!]
+
 ## 9/26: _10PRINT_: Chapter 25: "Rem Ports to Other Platforms"
 1. A port is an adaption of a program or, in our case, a game, from one kind of hardware system to another. The quality of the ported game depends a lot on deciding what was "valuable" or important about the game on the original hardware and selectively making sure those aspects of the game remain intact when the code of a game needs to contend with the operational rules of a different machine.
 2. Probably a rather popular opinion, my favorite port of 10PRINT was the one written in Perl with adjustments made to allow it to use characters 9585 and 9586. I would agree with the authors on their choice to present this particular version of the Perl port. I would agree that their selective improvements over the base version of the Perl program, particularly the use of the characters mentioned previously, are warranted. Porting by the authors' definition, after all, is about deciding what kind of tweaks should be made to a program to preserve it's essence. By presenting this further improved version of the Perl port the authors did just that, using their judgement to identify a better way to port a program.
