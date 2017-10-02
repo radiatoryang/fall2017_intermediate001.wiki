@@ -37,7 +37,7 @@ HOMEWORK GOES BELOW HERE
 link to a WebGL player + GitHub repo below
 ***
 
-
+Ian: https://ifo208.itch.io/int-dev-midterm-prototype?secret=zvgubVuP4TLuAwxB4T3BEpfWBc, https://github.com/IanOlet/IntDevMidterm
 
 
  
