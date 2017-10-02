@@ -1,9 +1,13 @@
 ## 9/26: Autobiographical Game Concept
 My autobio game revolves around something I, as an obsessive note taker, deal with on a frequent basis: writing all your ideas down before you forget them. 
 
-The game revolves around the player roaming around a relatively small game world searching for inspiration. This inspiration takes the form of hidden triggers the player can step through, which cause a bunch of "thoughts," small flying objects, to appear. Thoughts buzz around in the air erratically and disappear after a few moments. It's the player's job to collect as many of these stray thoughts as they can to earn points.
+The game revolves around the player roaming around a small-medium game world, a representation of the backyard I pace around and daydream in when I'm at home, searching for ideas. As they wander they may step through hidden triggers that cause a bunch of "thoughts," small flying objects, to appear. Thoughts buzz around in the air erratically and disappear after a few moments. It's the player's job to collect as many of these stray thoughts, "writing them down" as it were, as they can to earn the highest score possible.
 
-[Devlog to be finished for Tuesday!]
+I know that I'll need to learn more about raycasting for this project, so as to allow players to collect thought objects that they're directly looking at. I'm a little rusty with raycasting so this could get challenging, but so far it looks like this could be an essential element of the game. That said, I'm confident I'll be able to figure it out.
+
+There are also a few aesthetic challenges, such as modelling a tall tree in Maya, as is my current plan, as well as getting in all the visual detail of the scene (my backyard has quite a number of notable objects in it), but my biggest concern so far is on how to maximize the fun of the game's core mechanic. What's the best way to make frantically collecting flying objects interesting? Will players be content with wandering around the game world until these objects appear, or would it be better if they had hints to point them in the right direction? To approach this, should I adjust my level design, my mechanics, or both? Which route(s) will be the most time-considerate to implement?
+
+These, as they say, are the important questions. Fortunately I have a few ideas of where to start, and I look forward to putting them to use. 
 
 ## 9/26: _10PRINT_: Chapter 25: "Rem Ports to Other Platforms"
 1. A port is an adaption of a program or, in our case, a game, from one kind of hardware system to another. The quality of the ported game depends a lot on deciding what was "valuable" or important about the game on the original hardware and selectively making sure those aspects of the game remain intact when the code of a game needs to contend with the operational rules of a different machine.
