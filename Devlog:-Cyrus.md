@@ -16,3 +16,8 @@ Assignment 9.18 (10 Print):
 2. In 10 print code the 10 is representational of the line number that the code is written on
 
 3. In 10 print code the 1 in RND(1) represents a random seed of code that can be executed to always deliver the same numbers.
+
+
+10.1 (Midterm Game Pitch):
+
+For my midterm project I want to do an autobiographical game simulating my experience with the California state driving exam. My game world is a parking lot in which the player is limited so it should not be too big. The biggest challenge I expect to face is getting the control scheme to match and emulate the feeling of handling a car that is just barely in your control. I can't wait to get started. 
