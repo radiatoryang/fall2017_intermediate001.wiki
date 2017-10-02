@@ -50,3 +50,25 @@ The game world is a single dance studio room. The teacher will call out ballet p
 
 What do you think will be hard to do? what development difficulties do you foresee with this game concept? What do you need to learn to do?
 Making an actual mirror seems like it might be difficult. Properly manipulating a human puppet with a variety of keys to be able to mimic positions seems like it'll be the most difficult part. I need to learn how reflective surfaces function a bit more and probably learn a bit more of how object hierarchy and physics manipulation works (basically whatever direction the puppet takes me).
+
+Control Brainstorming:
+Left and Right for all symmetrical body parts
+If key not held, body parts decay back to neutral
+
+Flex Foot - z & m
+Point Foot - x & n
+Bend from Knee - s & k
+Raise Leg from Hip to Side - a & l
+Raise Leg from Hip to Front - f & h
+Rotate Leg from Hip - d & j
+Raise Arm from Shoulder To Side - q & p
+Raise Arm from Shoulder To Front - e & i
+Rotate Arm from Shoulder - w & o
+Bend from Elbow - r & u
+
+Bend Torso Forward - g
+Bend Torso Backward - v
+Twist Torso Right - c
+Twist Torso Left - b
+Align Arms with Torso Direction - t
+Align Legs with Torso Direction - h
