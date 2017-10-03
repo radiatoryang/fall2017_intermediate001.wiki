@@ -42,7 +42,8 @@ Ian: https://ifo208.itch.io/int-dev-midterm-prototype?secret=zvgubVuP4TLuAwxB4T3
 Cyrus: https://github.com/cmr648/IntermediateGameDev_Midterm
 https://cmr648.itch.io/midterm-first-turn-in-102
 
-
+Hannah: https://hw1435.itch.io/midterm-milestone1?secret=eihupU22dfd20zSPpijBmBwhpTk
+https://github.com/Exellanela/InterGDMidterm
  
 ***
 
