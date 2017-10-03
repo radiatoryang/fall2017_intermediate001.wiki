@@ -69,6 +69,8 @@ Koken: https://koken.itch.io/midterm https://github.com/Kokenishii/GameDev2017_M
 Michael: https://michaelmg.itch.io/midterm-v1  https://github.com/mmg551/IntermediateGameDevMidterm
 
 Chit: https://chit.itch.io/catapultautobiotest
+
+Charlie: https://hebitsukaimetal.itch.io/bentleys-bizarre-poop-adventure?secret=GdPJyrhJP0f6azPqtYpEsk0nUmM 
 ***
 
 # WEEK 3 HOMEWORK, due Sept 26
