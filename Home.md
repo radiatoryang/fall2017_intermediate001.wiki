@@ -66,7 +66,7 @@ Vera: https://limanisnicket.itch.io/midterm
 
 Koken: https://koken.itch.io/midterm https://github.com/Kokenishii/GameDev2017_Midterm
 
-Michael: https://michaelmg.itch.io/midterm-v1
+Michael: https://michaelmg.itch.io/midterm-v1  https://github.com/mmg551/IntermediateGameDevMidterm
 
 Chit: https://chit.itch.io/catapultautobiotest
 ***
