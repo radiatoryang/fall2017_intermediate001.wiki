@@ -66,6 +66,8 @@ Vera: https://limanisnicket.itch.io/midterm
 Koken: https://koken.itch.io/midterm https://github.com/Kokenishii/GameDev2017_Midterm
 
 Michael: https://michaelmg.itch.io/midterm-v1
+
+Chit: https://chit.itch.io/catapultautobiotest
 ***
 
 # WEEK 3 HOMEWORK, due Sept 26
