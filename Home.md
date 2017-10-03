@@ -44,6 +44,9 @@ https://cmr648.itch.io/midterm-first-turn-in-102
 
 Hannah: https://hw1435.itch.io/midterm-milestone1?secret=eihupU22dfd20zSPpijBmBwhpTk
 https://github.com/Exellanela/InterGDMidterm
+
+Oscar: https://fujiwaraphoenix.itch.io/midterm?secret=Od5m7anEiPQxmcq3KZw2YCeARn8
+https://github.com/PKMNB0Y/Midterm
  
 ***
 
