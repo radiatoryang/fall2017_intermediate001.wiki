@@ -10,6 +10,9 @@ I am surprised by the job of Tool Programmer. It is like a meta position in game
 
 
 
+
+
+
 # "10 PRINT"
 Platform study is to study the relationship between platform and code, how it is performed and executed. 10 is a start line number of Commondore 64 and also the increments of each line so that more lines can be inserted more easily. Random Number Generator of 1 is equal to 0.18556..... RND will always return same value when the parameter is 1, different value based on the seed
 
@@ -17,3 +20,5 @@ Platform study is to study the relationship between platform and code, how it is
 Porting is to distribute the code into a new platform. It includes tons of programming to re-create the same feel on another platform. An even better port would also utilize the new platform to the pre-existing code
 The one I like the best is the perl port, which creates a more-maze like structure. It looks really interesting and how the code got transformed into something new on another platform. "Brainfuck" i'm dead. All the symbols represent Hello WOrld. SO funny.
 
+# Midterm Game Concept
+My game will be about me trying to watch sunset through giant buildings by getting higher and higher. The player will move around and trigger staircases to appear in the game and try to get to a higher place by combination of staircase. It will be difficult to create different modes of puzzle as well as to create variety of puzzles. Also, I am thinking about "staircase" to be the ability of the character, which means characters will be able to perform it whenever they want. But this increases the complexity of the game, so I should figure out how to create-destroy prefabs efficiently and create detection to prevent bugs.
