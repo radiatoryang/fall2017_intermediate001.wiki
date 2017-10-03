@@ -49,7 +49,7 @@ Oscar: https://fujiwaraphoenix.itch.io/midterm?secret=Od5m7anEiPQxmcq3KZw2YCeARn
 https://github.com/PKMNB0Y/Midterm
  
 Erin: https://eerin.itch.io/gamedev-midterm1?secret=cOutQdGffSafjCsRpajwmH9nIOg
-
+https://github.com/ErinQ5/MidtermPorject
 ***
 
 # WEEK 3 HOMEWORK, due Sept 26
