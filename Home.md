@@ -53,6 +53,8 @@ https://github.com/ErinQ5/MidtermPorject
 
 Kelsey: https://cheneke2425.itch.io/midtermgameprototype?secret=T6Kt7uCtHd1AMAdXx2LrieWH3Ik
 https://github.com/cheneke2425/MidtermProject
+
+Keanan: https://kcp320.itch.io/ballet-class-prototype
 ***
 
 # WEEK 3 HOMEWORK, due Sept 26
