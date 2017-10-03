@@ -39,6 +39,9 @@ link to a WebGL player + GitHub repo below
 
 Ian: https://ifo208.itch.io/int-dev-midterm-prototype?secret=zvgubVuP4TLuAwxB4T3BEpfWBc, https://github.com/IanOlet/IntDevMidterm
 
+Cyrus: https://github.com/cmr648/IntermediateGameDev_Midterm
+https://cmr648.itch.io/midterm-first-turn-in-102
+
 
  
 ***
