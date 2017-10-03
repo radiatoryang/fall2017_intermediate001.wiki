@@ -37,3 +37,8 @@ Devlog Week3
 9585 and 9586. Which would be better with the PETSCII characters to build the maze. The statement can go inside or outside the loop if it is been placed correctly.
 
 3. I think the Pikachu is pretty interesting to me. It says that it is to be programed purposely to look like the dialect of Pikachus. So that it can be used by them(?). I found it actually interesting to only coded with 3 valid syntax(which is what Pikachus are belived to speak): pi, pika, pikachu.
+
+
+Midterm
+
+I'm planning on developing a FPS shooter game(with low-poly models, probably more cartoony). Player can move around, sprint, crouch , Jump and shoot. I'm still thinking about whether to make this game shooting NPCs or two players shoot each other. I came up this thought when I'm waking up from my bed and struggling to get up for school. In my life, I struggled things in my head very often. It feels like two people are fighting inside my head when I'm making decisions. So I'm thinking to make this feeling into a game which represents my life somehow. In addition, I read some articles about how the network in unity works, if it is possible(if time left after I finish the single player model), I would try to incorporate network for two players("Get up from the bed", "continue sleeping") to fight each other.
