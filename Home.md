@@ -62,6 +62,8 @@ https://github.com/cat-efalls/midterm-cooking
 Jay: https://github.com/Jayliu227/FindNoWay2Go
 
 Vera: https://limanisnicket.itch.io/midterm
+
+Koken: https://koken.itch.io/midterm https://github.com/Kokenishii/GameDev2017_Midterm
 ***
 
 # WEEK 3 HOMEWORK, due Sept 26
