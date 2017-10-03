@@ -70,7 +70,10 @@ Michael: https://michaelmg.itch.io/midterm-v1  https://github.com/mmg551/Interme
 
 Chit: https://chit.itch.io/catapultautobiotest
 
-Charlie: https://hebitsukaimetal.itch.io/bentleys-bizarre-poop-adventure?secret=GdPJyrhJP0f6azPqtYpEsk0nUmM 
+Charlie: https://hebitsukaimetal.itch.io/bentleys-bizarre-poop-adventure?secret=GdPJyrhJP0f6azPqtYpEsk0nUmM
+
+Nick: GitHub: https://github.com/ncarbonara/InterDev-Midterm-Game
+(Unity is still having trouble building the game)
 ***
 
 # WEEK 3 HOMEWORK, due Sept 26
