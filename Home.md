@@ -60,6 +60,8 @@ Caitlin: https://cat-efalls.itch.io/midterm-cooking-game?secret=80am80aNczfPtP9S
 https://github.com/cat-efalls/midterm-cooking
 
 Jay: https://github.com/Jayliu227/FindNoWay2Go
+
+Vera: https://limanisnicket.itch.io/midterm
 ***
 
 # WEEK 3 HOMEWORK, due Sept 26
