@@ -25,6 +25,32 @@ Class Slack: https://fall2017intermediate1.slack.com
 HOMEWORK GOES BELOW HERE
 ***
 
+# WEEK 5, MIDTERM MILESTONE 2, due 10/10
+
+- start filling out your game world / do some simple graybox level design (see: [#Blocktober on Twitter](https://twitter.com/search?q=%23Blocktober) )
+
+- add an ending or outcome to your game -- it should be possible to win / lose / complete / end your game
+
+- start art-passing gameplay critical objects in Maya (we will learn 3D painting next week)... if your game is about collecting hot dogs, you should maybe model a hot dog, etc.
+
+- DEVLOG 05: how is your project going? (50-100 words)
+	- what design or technical problems are you encountering?
+	- are you changing the game design at all? are you making this game's scope smaller or bigger? how? why?
+	- which tasks are you ENJOYING while making this game? remember this is supposed to be fun!!
+
+***
+link to WebGL player + updated GitHub repo below here:
+***
+
+
+
+
+
+
+
+
+***
+
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
 - devlog 04: write 50-100 words and plan your game:
 	- what is your game concept?
