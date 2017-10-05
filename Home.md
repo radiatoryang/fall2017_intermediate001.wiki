@@ -89,6 +89,7 @@ Jay: https://github.com/Jayliu227/FindNoWay2Go
 https://jayliu.itch.io/intermediate-game-dev-midterm?secret=3Nrv4yrkduoAos5dallgc5lMFc
 
 Vera: https://limanisnicket.itch.io/midterm
+https://github.com/LimaniSnicket/Midterm_vl979
 
 Koken: https://koken.itch.io/midterm https://github.com/Kokenishii/GameDev2017_Midterm
 
