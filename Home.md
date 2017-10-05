@@ -96,6 +96,7 @@ Koken: https://koken.itch.io/midterm https://github.com/Kokenishii/GameDev2017_M
 Michael: https://michaelmg.itch.io/midterm-v1  https://github.com/mmg551/IntermediateGameDevMidterm
 
 Chit: https://chit.itch.io/catapultautobiotest
+https://github.com/clt381/CatapultPrototype
 
 Ben: https://benfried.itch.io/midterm-first-pass-assignment
 
