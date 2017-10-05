@@ -1,5 +1,6 @@
 Class Slack: https://fall2017intermediate1.slack.com
 
+<!--
 ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
 0. install Unity, MAKE SURE YOU CHECKBOXED "WebGL Build Support" IN THE INSTALLER! [it looks like this image](https://static1.squarespace.com/static/54a80d12e4b03ccd2a07ba13/t/56ae9001be7b96d398624585/1454280730161/?format=750w)
 1. in Unity, switch to WebGL build target, and click "Build" (if WebGL is not enabled, re-install Unity and make sure to also install the WebGL module during installation)
@@ -7,6 +8,7 @@ Class Slack: https://fall2017intermediate1.slack.com
 3. on [itch.io](http://itch.io), sign-in to your account and create a new game; select "HTML" format; upload the ZIP file from previous step; change itch.io's frame dimensions to 1000 x 800; click "Save" at bottom
 4. on itch.io, click "view page" or browse to your game's actual page; verify it works
 5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set your game to "Public" and the copy the URL in your browser's address bar)
+-->
 
 ## MIDTERM PROJECT: autobiographical game
 - choose a memory, or moment, or aspect of your life
