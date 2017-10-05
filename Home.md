@@ -96,6 +96,8 @@ Michael: https://michaelmg.itch.io/midterm-v1  https://github.com/mmg551/Interme
 
 Chit: https://chit.itch.io/catapultautobiotest
 
+Ben: https://benfried.itch.io/midterm-first-pass-assignment
+
 Charlie: https://hebitsukaimetal.itch.io/bentleys-bizarre-poop-adventure?secret=GdPJyrhJP0f6azPqtYpEsk0nUmM
 
 Nick: GitHub: https://github.com/ncarbonara/InterDev-Midterm-Game
