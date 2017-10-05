@@ -100,9 +100,7 @@ https://github.com/clt381/CatapultPrototype
 
 Ben: https://benfried.itch.io/midterm-first-pass-assignment
 
-Charlie: https://hebitsukaimetal.itch.io/bentleys-bizarre-poop-adventure?secret=GdPJyrhJP0f6azPqtYpEsk0nUmM
-
-GitHub: https://github.com/SentaiRider97/Bentleys-Bizarre-Adventure
+Charlie: https://hebitsukaimetal.itch.io/bentleys-bizarre-poop-adventure?secret=GdPJyrhJP0f6azPqtYpEsk0nUmM, https://github.com/SentaiRider97/Bentleys-Bizarre-Adventure
 
 Nick: GitHub: https://github.com/ncarbonara/InterDev-Midterm-Game
 (Unity is still having trouble building the game)
