@@ -81,6 +81,7 @@ Kelsey: https://cheneke2425.itch.io/midtermgameprototype?secret=T6Kt7uCtHd1AMAdX
 https://github.com/cheneke2425/MidtermProject
 
 Keanan: https://kcp320.itch.io/ballet-class-prototype
+https://github.com/pucci24/IntGameDevMidterm
 
 Caitlin: https://cat-efalls.itch.io/midterm-cooking-game?secret=80am80aNczfPtP9Sbg1b7hPFg
 https://github.com/cat-efalls/midterm-cooking
