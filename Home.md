@@ -43,7 +43,8 @@ HOMEWORK GOES BELOW HERE
 ***
 link to WebGL player + updated GitHub repo below here:
 ***
-
+Vera: https://limanisnicket.itch.io/midterm-week-2-electric-bugaloo
+https://github.com/LimaniSnicket/Midterm_vl979
 
 
 
