@@ -72,3 +72,14 @@ Twist Torso Right - c
 Twist Torso Left - b
 Align Arms with Torso Direction - t
 Align Legs with Torso Direction - h
+
+Week 5:
+
+What design or technical problems are you encountering?
+There must be something going on with the way Unity treats keypresses that causes it to ignore keys once too many are being called at the same time. Considering this is one of my game's central pillars, I'm either going to have to find a way around it, shrink the scope massively of the control the player has over the body, or create a new gameplay mechanic. I quite enjoy the way it works now though so I'll keep digging through online resources to try to find a way to have Unity stop ignoring additional keystrokes.
+
+Are you changing the game design at all? are you making this game's scope smaller or bigger? how? why?
+I've already shrunk the scope of the game in terms of the varieties of movement possible. The movement is now much more geared towards staying on one axis, as opposed to the planned two axes of movement. This reduction is due to the nature of hinge joints and character joints, where character joints may have been suitable but hinge joints work perfectly well and character joints seemed like they would require plenty of tweaking and possibly scripting to make work properly. Due to the change in movement, I drew up a new list of possible poses and even this list will probably not be fully implemented depending on how I can address the issue above. Overall, the scope has shrunk so far but the core mechanic is the same, and I'm hoping to keep it that way.
+
+Which tasks are you ENJOYING while making this game? remember this is supposed to be fun!!
+Testing the puppet controls are probably the most enjoyable part for me. Seeing the strange physics interactions come up in unexpected and often silly ways are satisfying in the context of the game I'm trying to make, as opposed to what might be frustrating for a hyper-realistic game.
