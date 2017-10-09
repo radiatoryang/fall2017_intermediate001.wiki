@@ -56,3 +56,18 @@ what do you think will be hard to do? what development difficulties do you see f
 
 What will be hard to do will be coding in the "picking up poop" function as well as making the dog poop in general. The development difficulties I foresee with this is making the specific GameObjects that the dog is going to poop at and trying to code in the dog pooping function. What I need to learn how to do is make objects come out of game objects.  
 
+**"How is Your Project Going?"**
+
+what design or technical problems are you encountering?
+
+The design problems I am encountering are deciding how to set up the neighborhood such as the houses and surrounding area. I lived in a very large suburban white neighborhood so I am trying to figure out how to set up the whole neighborhood in one scene. I am not encountering any technical problems yet. 
+
+are you changing the game design at all? are you making this game's scope smaller or bigger? how? why?
+
+The only components that I am changing in my game are inputing a Game Start and a Game End screen as well as trying to think of a lose function and maybe inserting a timer. I am making this game scope bigger by making the player feel as if they have a time limit to picking up the poop. I am making it bigger because it won't be as fun if the player can just take their time in picking up the poop. 
+
+which tasks are you ENJOYING while making this game? remember this is supposed to be fun!!
+
+I am enjoying the modeling aspect of this game and modeling the different objets such as the poop, the dog, the houses, the fire hydrant, and the bush. 
+
+
