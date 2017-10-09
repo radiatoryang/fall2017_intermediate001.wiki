@@ -22,3 +22,8 @@ Week 4 DevLog
 My game's going to be about going to a League tournament (2016 Worlds Semis at MSG, more specifically), and is going to be made up two minigames. They're both going to be rhythm minigames, more or less; the first involves hitting the spacebar at a steady pace (but at three different tempos during different sections) before holding space to wind down. That sequence will repeat a few times before moving to the second minigame. The second is going to use the arrow keys to have the player move to catch items moving at them from multiple directions (but only the 4 cardinal directions).
 The biggest problem I foresee is making all the damn models of stuff. If anything's gonna eat my time up, it'll be that. If worst ACTUALLY comes to worst, I'll cut the second minigame.
 The player will only have active controls and be unable to move at all. Everything's going to be done with arrows and spacebar otherwise.
+
+Week 5 Devlog.
+
+The game is... Going slowly, quite honestly. The biggest problem is working on what is effectively 4 hours of sleep every day regardless of the situation simply because I'm juggling both work and classes, but that's less of a code issue and more of a physical one. The basic gameplay is more or less done, though; the only problem in the near future is making the models for everything I need. Thankfully, the game's at just the right size to not have to worry about downsizing, so there's no need to fret about in that regard. Once again, though... Sleepless nights plus modeling frights.
+At the very least, it's fun to stare at your code on a mind on the brink of insanity one day, then wake up the next and figure out what happened just because of context. Yes, it is about as chaotic as it sounds.
