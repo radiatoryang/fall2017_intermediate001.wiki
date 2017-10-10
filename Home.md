@@ -65,6 +65,7 @@ https://github.com/cheneke2425/MidtermProject
 
 Michael: https://github.com/mmg551/IntermediateGameDevMidterm
 
+Jay: https://github.com/Jayliu227/FindNoWay2Go
 ***
 
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
