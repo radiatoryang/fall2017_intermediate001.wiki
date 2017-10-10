@@ -51,6 +51,9 @@ Cyrus: https://cmr648.itch.io/midterm-second-turn-in https://github.com/cmr648/I
 Nick: https://neon-android.itch.io/autobio-milestone-2  
 https://github.com/ncarbonara/InterDev-Midterm-Game
 
+Oscar: https://fujiwaraphoenix.itch.io/midterm?secret=Od5m7anEiPQxmcq3KZw2YCeARn8
+https://github.com/PKMNB0Y/Midterm
+(I'm actually just uploading everything on the same file)
 
 
 
