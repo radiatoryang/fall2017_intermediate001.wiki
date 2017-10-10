@@ -71,7 +71,7 @@ https://jayliu.itch.io/intermediate-midterm-week2?secret=m87bu5hqmH6uSPLyFei47Xx
 
 Ben: https://itch.io/game/edit/183027
 
-Charlie: https://hebitsukaimetal.itch.io/bentleys-bizarre-poop-adventure?secret=GdPJyrhJP0f6azPqtYpEsk0nUmM ***
+Charlie: https://hebitsukaimetal.itch.io/bentleys-bizarre-poop-adventure?secret=GdPJyrhJP0f6azPqtYpEsk0nUmM, https://github.com/SentaiRider97/Bentleys-Bizarre-Adventure ***
 
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
 - devlog 04: write 50-100 words and plan your game:
