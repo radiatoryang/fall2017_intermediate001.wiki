@@ -1,4 +1,7 @@
-9/28/17 - MIDTERM DEETS
+10/10/17
+The more I work, the more I try to scope down my game, because I keep being struck my how much I really do suck at coding, and even the simplest of things that I feel like in my head I should know how to do, seem impossible. On the other hand, though, I don't want my game to just be 5 seconds of chopping up a carrot and walking to an oven and you're done, right? So now I'm focusing on making the actual chopping feel good and be cool, so then I can add a few more vegetables to chop, and some better art and some music, and maybe things will work out okay. Honestly I'm not really enjoying any of the process so far, but I do feel like I would enjoy Maya modeling in the future, once I stop sucking at it.
+
+/28/17 - MIDTERM DEETS
 
 My game concept is gonna be making either a lasagne or mararons with my dad (I haven't decided which yet). I'm thinking the controls will be kinda
 like a cross between surgeon simulator and cooking mama - so like, you control my hands, but you just need to make specific motions rather than
