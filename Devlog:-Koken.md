@@ -25,3 +25,8 @@ My game will be about me trying to watch sunset through giant buildings by getti
 
 # Midterm Game Devlog
 To be honest, I was very desperate in these weeks since I keep coming up with new ideas and figuring out how it cannot work and giving up on the idea. I guess this is a part of the design process. But it feels really good when I finally thought of a workable idea and actually made it in the game. This week, I redesign the core mechanism. The new mechanism allows the player to change the direction of gravity, so the game is now a 3D puzzle solving game. Players now need to utilize the gravity direction to reach different parts of the space to get to the destination.
+Problems so Far:
+1. Character Movement feels unnatural
+2. Smooth Rotate
+3. Indicate Gravity Change/ Rain?
+4. 
