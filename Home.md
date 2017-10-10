@@ -54,6 +54,7 @@ https://github.com/ncarbonara/InterDev-Midterm-Game
 Oscar: https://fujiwaraphoenix.itch.io/midterm?secret=Od5m7anEiPQxmcq3KZw2YCeARn8
 https://github.com/PKMNB0Y/Midterm
 (I'm actually just uploading everything on the same file)
+Koken: https://koken.itch.io/midterm    https://github.com/Kokenishii/GameDev2017_Midterm
 
 Keanan:
 https://kcp320.itch.io/ballet-class-prototype-week-2
