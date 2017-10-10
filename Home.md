@@ -63,7 +63,8 @@ https://github.com/pucci24/IntGameDevMidterm
 Kelsey:https://cheneke2425.itch.io/midterm-milestone-2?secret=mNO4efbnQZ0Q1XOInImZXvH3Dhw
 https://github.com/cheneke2425/MidtermProject
 
-Michael: https://github.com/mmg551/IntermediateGameDevMidterm
+Michael: https://michaelmg.itch.io/intermediategamedevv2
+https://github.com/mmg551/IntermediateGameDevMidterm
 
 Jay: https://github.com/Jayliu227/FindNoWay2Go
 ***
