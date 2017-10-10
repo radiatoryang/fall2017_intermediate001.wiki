@@ -76,6 +76,8 @@ https://github.com/bf1081/IntermediateGameDevMidterm.git
 
 Charlie: https://hebitsukaimetal.itch.io/bentleys-bizarre-poop-adventure?secret=GdPJyrhJP0f6azPqtYpEsk0nUmM, https://github.com/SentaiRider97/Bentleys-Bizarre-Adventure ***
 
+Erin： https://github.com/ErinQ5/MidtermPorject
+
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
 - devlog 04: write 50-100 words and plan your game:
 	- what is your game concept?
