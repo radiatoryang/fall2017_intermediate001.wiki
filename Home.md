@@ -46,7 +46,7 @@ link to WebGL player + updated GitHub repo below here:
 Vera: https://limanisnicket.itch.io/midterm-week-2-electric-bugaloo
 https://github.com/LimaniSnicket/Midterm_vl979
 
-
+Cyrus: https://cmr648.itch.io/midterm-second-turn-in https://github.com/cmr648/IntermediateGameDev_Midterm
 
 
 
