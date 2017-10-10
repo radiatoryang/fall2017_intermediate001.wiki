@@ -21,3 +21,14 @@ Assignment 9.18 (10 Print):
 10.1 (Midterm Game Pitch):
 
 For my midterm project I want to do an autobiographical game simulating my experience with the California state driving exam. My game world is a parking lot in which the player is limited so it should not be too big. The biggest challenge I expect to face is getting the control scheme to match and emulate the feeling of handling a car that is just barely in your control. I can't wait to get started. 
+
+
+10.9 (Midterm Milestone):
+
+So far I have not been encountering that many technical problems. It took me a while to figure out what lerping is but other than that I'm pretty good. 
+
+I am Definitely am raising the scope of my project as a result of me picking a very simple concept for my game. I am adding many UI elements and mechanics to compensate for that.
+
+I am enjoying the programming the most out of anything just because I think its really fun. 
+
+YAY
