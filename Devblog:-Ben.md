@@ -43,3 +43,9 @@ Gameplay Summary: Your objective is to progress through as many rooms as you can
 
 Disclaimer: This game is subject to change... Scope and all that
 
+
+
+Midterm Devblog 2:
+
+Well, that was rough. A lot of annoying things have crossed my path, but all seems to be going well. At this point, I've accomplished two major things. The room generation is complete. They need some decorations, but they are essentially finished. I have also programmed the enemy spawning/chase mechanics. The player currently has infinite health, so the enemies don't do anything at the moment. I'm thinking of adding enemy spawn rate and speed variables to allow for an increased difficulty as the player progresses.  What's left to do? I need to do some maya modeling, I need to add a way to lose (that should be quick, simply if the enemy touches you), I need to add a scoring system (openable chests, little gold objects littered around, randomly spawning obviously), perhaps i'll add a gun or armor system if I have time. What did I enjoy the most? hmm, maybe the process of designing each room? The game seems to have become a score game. How much gold can you get before you die. Though it feels, unfortunately, scoped down, it still keeps its "What lies beyond" feeling.
+
