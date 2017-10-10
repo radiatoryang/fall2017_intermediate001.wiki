@@ -67,6 +67,7 @@ Michael: https://michaelmg.itch.io/intermediategamedevv2
 https://github.com/mmg551/IntermediateGameDevMidterm
 
 Jay: https://github.com/Jayliu227/FindNoWay2Go
+https://jayliu.itch.io/intermediate-midterm-week2?secret=m87bu5hqmH6uSPLyFei47XxE0
 ***
 
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
