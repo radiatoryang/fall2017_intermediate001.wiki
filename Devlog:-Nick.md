@@ -1,3 +1,14 @@
+## 10/10: Autobio Game Milestone 2
+Progress on my autobio game continues!
+
+The main issue with the game as it stands so far is finding out how to make the game less "wander-y," in other words to keep the player's experience from consisting entirely of walking around in random directions hoping they run into a trigger that makes collectible objects, that is to say "thoughts," appear.
+
+To solve this, I'm experimenting with adding other collectible objects to the game world, other kinds of thoughts, that appear before the player enters a trigger. Hopefully these will draw players to certain areas of the game world where they can encounter triggers in a way that keeps their wandering from feeling totally aimless.
+
+So far, the game's scope is relatively the same, though I foresee having to cut a lot of the aesthetic detail I would have to put into the world if I wanted it to fully resemble my backyard. I was intending to build most of it out of Unity primitives, save for a few Maya objects as per the project requirements, but even that may be too big a task to finish on time. Perhaps I can only build a portion of my backyard, or find a way to evoke it's appearance using fewer shapes.
+
+All that said, I am having a good time finding new ways to make gameplay more interesting. It's also nice to see the game's visuals begin to evolve as I start putting Maya objects into the level. I'm eager to see how the whole thing comes together!
+
 ## 9/26: Autobiographical Game Concept
 My autobio game revolves around something I, as an obsessive note taker, deal with on a frequent basis: writing all your ideas down before you forget them. 
 
