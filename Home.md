@@ -59,6 +59,8 @@ Keanan:
 https://kcp320.itch.io/ballet-class-prototype-week-2
 https://github.com/pucci24/IntGameDevMidterm
 
+Kelsey:https://cheneke2425.itch.io/midterm-milestone-2?secret=mNO4efbnQZ0Q1XOInImZXvH3Dhw
+https://github.com/cheneke2425/MidtermProject
 
 
 ***
