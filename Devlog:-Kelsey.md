@@ -43,7 +43,13 @@ I find Brainfuck the most interesting of all listed programming languages. I thi
 
 # Midterm
 
+* Milestone#1:
+
 My game will be an authentic depiction of me trying to find my cat in my apartment. 
 In the game, the player character will have to wander around in my apartment and look for clues which may indicate where the cat is. There will also be a depression indicator in the game, and as the player spends more time searching for the cat, the more they will get depressed. If the player cannot find the cat before they fall into complete depression, they will lose the game. The first difficulty that I can foresee at this point is to map out all the clues and hints in the game world. In addition, I may have to spend some more time on building the depression indicator which mostly functions based on time, but may also be affected by the objects that the player chooses to interact with.
 
- 
+* Milestone#2:
+
+I have been spending a lot of effort modeling characters/objects for this game over the past week. I think mechanics wise, the scale of the game is very good and totally completable. The prototype I have right now is one complete game that includes win/lose conditions, player interactions, decision making, etc. However, I'm worried that I might spend too much time on the visual and storytelling aspect of the game, as I have already found myself trying to do 3d character animation for the project (which consumed the majority of my time and did not really work out as expected). I will definitely reprioritize my tasks this week and finish modeling the essential game objects before moving onto animation and tuning. 
+
+But working hard and trying to reach my expectations on the appearance of my game is something I do enjoy throughout the game development process. 
