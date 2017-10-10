@@ -56,6 +56,8 @@ https://github.com/PKMNB0Y/Midterm
 (I'm actually just uploading everything on the same file)
 Koken: https://koken.itch.io/midterm    https://github.com/Kokenishii/GameDev2017_Midterm
 
+Ian: https://ifo208.itch.io/int-dev-midterm-milestone-2?secret=tpBByl4jMqGqlxnq6U9aYpJOY, https://github.com/IanOlet/IntDevMidterm
+
 Keanan:
 https://kcp320.itch.io/ballet-class-prototype-week-2
 https://github.com/pucci24/IntGameDevMidterm
