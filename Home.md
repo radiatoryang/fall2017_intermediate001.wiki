@@ -72,6 +72,7 @@ Jay: https://github.com/Jayliu227/FindNoWay2Go
 https://jayliu.itch.io/intermediate-midterm-week2?secret=m87bu5hqmH6uSPLyFei47XxE0
 
 Ben: https://itch.io/game/edit/183027
+https://github.com/bf1081/IntermediateGameDevMidterm.git
 
 Charlie: https://hebitsukaimetal.itch.io/bentleys-bizarre-poop-adventure?secret=GdPJyrhJP0f6azPqtYpEsk0nUmM, https://github.com/SentaiRider97/Bentleys-Bizarre-Adventure ***
 
