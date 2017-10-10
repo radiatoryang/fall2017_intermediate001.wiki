@@ -60,7 +60,7 @@ What will be hard to do will be coding in the "picking up poop" function as well
 
 what design or technical problems are you encountering?
 
-The design problems I am encountering are deciding how to set up the neighborhood such as the houses and surrounding area. I lived in a very large suburban white neighborhood so I am trying to figure out how to set up the whole neighborhood in one scene. I am not encountering any technical problems yet. 
+The design problems I am encountering are deciding how to set up the neighborhood such as the houses and surrounding area. I lived in a very large suburban white neighborhood so I am trying to figure out how to set up the whole neighborhood in one scene. Technical problems I am encountering are that the character moves more smoother and straight rather than sideways and spawning the poop more clearly (or at all at this point). 
 
 are you changing the game design at all? are you making this game's scope smaller or bigger? how? why?
 
