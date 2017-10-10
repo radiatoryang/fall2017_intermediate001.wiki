@@ -78,6 +78,10 @@ Charlie: https://hebitsukaimetal.itch.io/bentleys-bizarre-poop-adventure?secret=
 
 Erin： https://github.com/ErinQ5/MidtermPorject
 
+Caitlin: https://cat-efalls.itch.io/midterm-cooking-milestone-2?secret=WOI5uXBmP35gQuKlewBDYyu3C0w
+https://github.com/cat-efalls/midterm-cooking
+
+
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
 - devlog 04: write 50-100 words and plan your game:
 	- what is your game concept?
