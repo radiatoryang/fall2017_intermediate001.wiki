@@ -55,6 +55,9 @@ Oscar: https://fujiwaraphoenix.itch.io/midterm?secret=Od5m7anEiPQxmcq3KZw2YCeARn
 https://github.com/PKMNB0Y/Midterm
 (I'm actually just uploading everything on the same file)
 
+Keanan:
+https://kcp320.itch.io/ballet-class-prototype-week-2
+https://github.com/pucci24/IntGameDevMidterm
 
 
 
