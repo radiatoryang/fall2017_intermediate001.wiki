@@ -48,7 +48,8 @@ https://github.com/LimaniSnicket/Midterm_vl979
 
 Cyrus: https://cmr648.itch.io/midterm-second-turn-in https://github.com/cmr648/IntermediateGameDev_Midterm
 
-Nick: https://neon-android.itch.io/autobio-milestone-2  https://github.com/ncarbonara/InterDev-Midterm-Game
+Nick: https://neon-android.itch.io/autobio-milestone-2  
+https://github.com/ncarbonara/InterDev-Midterm-Game
 
 
 
