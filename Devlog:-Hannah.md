@@ -42,3 +42,8 @@ I'm wondering if a lot of these are just jokes. There are several that I find fu
 ##### Oct. 3, 2017
 
 My game concept is trying to watch television for a certain amount of time while constantly being distracted by people asking you to find things for them. My game world will be limited to a single house with various rooms. The goal of the game is to get in a certain amount of TV time within a limited amount of time while also helping the various NPCs find whatever it is they're looking for. The NPCs will pop up randomly and ask for a variety of things, which can be found within the house. I've never learned how to spawn adversaries randomly, so I'll need to figure that out. I think the hardest thing to do would be the spawning of NPCs and the items they ask for. Checking if the player has the correct object would be tough, too, but I might be able to find a roundabout way to do it. Development difficulties? Everything.
+
+## Midterm Milestone 2
+#### Oct. 10, 2017
+
+I think it's going pretty well so far. Your comment made me redo pretty much all my code, which took up so much time that I couldn't do anything in Maya (also me procrastinating using Maya). My game concept is still the same. Nothing has changed. Surprisingly, I'm really enjoying the coding aspect of it. I also like building architecture, something that I just found out recently (in this class actually, so thanks). I really hate using Maya because I'm unfamiliar with it. That's also the reason why I prefer SAI over Photoshop.
