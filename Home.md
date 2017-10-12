@@ -81,6 +81,9 @@ Erin： https://github.com/ErinQ5/MidtermPorject
 Caitlin: https://cat-efalls.itch.io/midterm-cooking-milestone-2?secret=WOI5uXBmP35gQuKlewBDYyu3C0w
 https://github.com/cat-efalls/midterm-cooking
 
+Hannah: https://hw1435.itch.io/midterm-milestone-2?secret=SNGziwKDwiyhWDParEOHkKV2i8Q
+https://github.com/Exellanela/InterGDMidterm
+
 
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
 - devlog 04: write 50-100 words and plan your game:
