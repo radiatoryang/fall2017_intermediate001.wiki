@@ -27,3 +27,6 @@ Week 5 Devlog.
 
 The game is... Going slowly, quite honestly. The biggest problem is working on what is effectively 4 hours of sleep every day regardless of the situation simply because I'm juggling both work and classes, but that's less of a code issue and more of a physical one. The basic gameplay is more or less done, though; the only problem in the near future is making the models for everything I need. Thankfully, the game's at just the right size to not have to worry about downsizing, so there's no need to fret about in that regard. Once again, though... Sleepless nights plus modeling frights.
 At the very least, it's fun to stare at your code on a mind on the brink of insanity one day, then wake up the next and figure out what happened just because of context. Yes, it is about as chaotic as it sounds.
+
+Week 6 Devlog
+As a whole, the game's going pretty well; of course, this is all before considering EVERYTHING INVOLVING ART. Never before have I felt so inadequate at a computer program, and I'm certain this won't disappear any time soon. So, as a matter of courtesy, I must say that yes, the only giant problem in front of me is MODELING THIS THING. That's it. That's literally it: modeling and painting stuff. On the upside, the game feels like it could work well as-is, but I need to tweak some stuff here and there.
