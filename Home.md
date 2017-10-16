@@ -45,6 +45,9 @@ HOMEWORK GOES BELOW HERE
 
 ***
 add links to your Milestone 3 WebGL player below here:
+
+Charlie: https://hebitsukaimetal.itch.io/bentleys-bizarre-poop-adventure?secret=GdPJyrhJP0f6azPqtYpEsk0nUmM ; https://github.com/SentaiRider97/Bentleys-Bizarre-Adventure 
+
 **
 
 
