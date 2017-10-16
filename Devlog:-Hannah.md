@@ -47,3 +47,8 @@ My game concept is trying to watch television for a certain amount of time while
 #### Oct. 10, 2017
 
 I think it's going pretty well so far. Your comment made me redo pretty much all my code, which took up so much time that I couldn't do anything in Maya (also me procrastinating using Maya). My game concept is still the same. Nothing has changed. Surprisingly, I'm really enjoying the coding aspect of it. I also like building architecture, something that I just found out recently (in this class actually, so thanks). I really hate using Maya because I'm unfamiliar with it. That's also the reason why I prefer SAI over Photoshop.
+
+## Midterm Milestone 3
+#### Oct. 17, 2017
+
+Generally, it's going a lot better than the games I made last year. Maybe it's because I've had time to understand the code that I'm writing. Whatever I want to happen in my game, I would think of the code in terms that I'm familiar with. It might be a really roundabout way of doing things, but at least I understand it. Though actually it's probably more my reluctance to do things I'm not good at. Coding was new to me last year, so I really didn't study it as much as I should have. Now, though, Maya is my main problem. The tasks I have left are art passing everything and deciding the layout of the game world. Something that was good or surprising... I guess that could be bug fixing. I didn't need to spend nearly as much time fixing bugs as I did last year. By bugs, I mean in the code and in the Unity editor as well. Also, I haven't needed a single tutorial where coding is concerned, and my game still works beautifully. That makes me happy.
