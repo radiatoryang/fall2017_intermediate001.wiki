@@ -31,9 +31,18 @@ Response 4: midterm idea
 I am going to make a game based on my summer camp, where I have been going each summer for the past 14 years of my life, I am going to take a very important part of everyday life there for my game which is making sure you have all of your campers. In this game, there will be a bunch of children running around on this grassy field and you have to find all of your campers from amongst them. There will be 12 campers in total, Im trying to think if I can incorporate my co-counsolers into the game, so maybe they can help you find them, by giving you an approximate area or something. The difficulties I foresee having are with making the models, such that how can I make them different enough so that you know who you are looking for but not too different such that its super easy to see them, because it isn't always super easy to see them. I'm thinking that you would press space bar within a certain proximity to the campers in order to 'collect them' and once you collect them they will follow behind you. I guess i will also have to code npc movements since the kids should be all moving at the same time
 
 Response 5
+
 what design or technical problems are you encountering?
 I have the camper objects move around with a raycast code, and it works fine and all but, what is supposed to happen is you walk up to the camper and press space and then they start following you, but I'm not sure why, what actually happens is that when you press space as long as they are facing the general direction of you, if you press space, it acts as if you are next to them and they come flying towards you.
 are you changing the game design at all? are you making this game's scope smaller or bigger? how? why?
 Im keeping it like I thought I would at least at this point because I think the scale is fine as it is right now.
 which tasks are you ENJOYING while making this game? remember this is supposed to be fun!!
 I am enjoying the whole thing, I can't really think of one part I like more than the other parts
+
+Response 6
+
+generally, how is this project going for you? good or bad? why?
+
+what are your current problems? what tasks do you have left to do?
+
+name 1 thing that felt OK / good / satisfying / or surprising while making your game?
