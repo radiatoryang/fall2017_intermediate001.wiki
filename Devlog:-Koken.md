@@ -30,3 +30,6 @@ Problems so Far:
 2. Smooth Rotate
 3. Indicate Gravity Change/ Rain?
 4. 
+
+#Midterm Game Devlog Milestone 3
+I started modelling the character, I decide to use cloth component to create silhouette and a dark avant garde style.
