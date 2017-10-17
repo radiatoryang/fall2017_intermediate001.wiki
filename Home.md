@@ -21,10 +21,21 @@ Class Slack: https://fall2017intermediate1.slack.com
 	- gameplay object / powerup / pickup / item
 	- world object / decoration
 - TERRAIN TOOL IS BANNED, UNITY STANDARD ASSETS ARE BANNED
-- due October 23 (that may sound like a long time but it's not)
+- due October 24th (that may sound like a long time but it's not)
 
 ***
 HOMEWORK GOES BELOW HERE
+***
+
+# WEEK 7, MIDTERM RELEASE, due 10/24
+- "finish" and release your midterm! (it won't feel perfect, it won't feel 100% finished... release it anyway)
+	- you must submit BEFORE the timer ends, via https://itch.io/jam/nyu-fall2017-midterm
+	
+- release your game: send your game to at least 1 person who does not live in NYC
+	- send a private link to friends or family? post a public link on your social media?
+	- either way, get some kind of comment / reaction / feedback from the player
+
+***
 ***
 
 # WEEK 6, MIDTERM MILESTONE 3, due 10/17
