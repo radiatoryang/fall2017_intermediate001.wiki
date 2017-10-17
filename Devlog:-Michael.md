@@ -42,7 +42,10 @@ I am enjoying the whole thing, I can't really think of one part I like more than
 Response 6
 
 generally, how is this project going for you? good or bad? why?
+Its going pretty well, this past week I didn't make as much progress as I hoped due to the jewish holidays spanning from Wednesday night to Saturday night, but I am pretty happy with it otherwise
 
 what are your current problems? what tasks do you have left to do?
+I still have to finish making the models and painting them, and I wanted to make a cutscene like interaction explaining the game and the controls at the start.
 
 name 1 thing that felt OK / good / satisfying / or surprising while making your game?
+I am happy with the way the campers move around, and how the player does too. The player is slightly faster than the campers, but not too much faster so its easy.
