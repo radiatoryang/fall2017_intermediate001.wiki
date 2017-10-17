@@ -32,3 +32,8 @@ I am Definitely am raising the scope of my project as a result of me picking a v
 I am enjoying the programming the most out of anything just because I think its really fun. 
 
 YAY
+
+
+10.16 (Midterm Playtesting):
+
+I think this project is going well, I am primarily making progress in my programming knowledge but I am hitting a wall in terms of using maya. I find it quite confusing despite being fun. My current problems are simply balancing and level designed. My controls are nearly completely programmed so I essentially just need to place my items. I learned raycasting and understood it and I am very satisfied as it means I learned an entirely new programming concept over the course of working on this project. 
