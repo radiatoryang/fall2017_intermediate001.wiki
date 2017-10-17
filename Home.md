@@ -52,6 +52,9 @@ Cyrus: https://cmr648.itch.io/midterm-third-turn-in https://github.com/cmr648/In
 
 Ian: https://ifo208.itch.io/int-dev-midterm-milestone-3?secret=ljbuRawZOuNT4HUABFlyYpjoM, https://github.com/IanOlet/IntDevMidterm
 
+Vera: https://limanisnicket.itch.io/midterm-week-3
+https://github.com/LimaniSnicket/Midterm_vl979
+
 **
 
 
