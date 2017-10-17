@@ -67,6 +67,8 @@ https://github.com/pucci24/IntGameDevMidterm
 Nick: https://neon-android.itch.io/autobio-milestone-2
 https://github.com/ncarbonara/InterDev-Midterm-Game
 
+Kelsey: https://cheneke2425.itch.io/milestone-3?secret=TlXOlA9uPcElleAs3VRaJ9AJE1c
+https://github.com/cheneke2425/MidtermProject
 
 **
 
