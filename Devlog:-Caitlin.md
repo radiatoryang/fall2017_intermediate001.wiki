@@ -1,3 +1,11 @@
+10/17/17
+1. I feel like this project's going pretty god damn terribly right now. I guess even though I thought I could figure out how to make a very tiny game about chopping vegetables, even that's too difficult for me to do
+At least I've learned that next time, I'm going to figure out EXACTLY what I know how to code in Unity, and plan my whole game around that, because honestly it gets really tiring, having all these ideas for things I want to add to the game
+yet just being completely unable to figure out how to actually get them working.
+At least I really do care about making this game good, because I want to show it to my Dad, so I'll hopefully have the drive to work on it until I'm really happy with it, not just until I turn it in.
+2.Right now I've left pretty much all of my art passing to the end, because I'm confident I can figure out how to do that myself, given enough time. Right now my focus is entirely on game mechanics because that's the stuff I'll never be able to figure out without help, no matter how many hours I sink into it.
+3. I do kind of enjoy the 3d modeling part, even though it's kind of enfuriatingly difficult to use Maya. I know once I get the hang of it, I'll really like it. Also it feels good to make a game that I genuinely want to show off to someone, even if it's just one person and that person is my dad.
+
 10/10/17
 The more I work, the more I try to scope down my game, because I keep being struck my how much I really do suck at coding, and even the simplest of things that I feel like in my head I should know how to do, seem impossible. On the other hand, though, I don't want my game to just be 5 seconds of chopping up a carrot and walking to an oven and you're done, right? So now I'm focusing on making the actual chopping feel good and be cool, so then I can add a few more vegetables to chop, and some better art and some music, and maybe things will work out okay. Honestly I'm not really enjoying any of the process so far, but I do feel like I would enjoy Maya modeling in the future, once I stop sucking at it.
 
