@@ -71,6 +71,7 @@ Kelsey: https://cheneke2425.itch.io/milestone-3?secret=TlXOlA9uPcElleAs3VRaJ9AJE
 https://github.com/cheneke2425/MidtermProject
 
 Michael: https://michaelmg.itch.io/midterm-v3
+https://github.com/mmg551/IntermediateGameDevMidterm
 
 
 **
