@@ -1,3 +1,10 @@
+## 10/17: Autobio Game Milestone 3
+Work on my autobio game is coming along relatively smoothly. I struggled to create a tree object in Maya at first, but I was able to figure out a better way to make one than I'd been using before. I've also added a more fully developed "notebook" Maya object to the scene and adjusted for the problems I'd been experiencing when the game was exported to WebGL, particularly the way the mouse would become extremely sensitive. From here on out, then, it's mostly tuning gameplay and spiffing up the scene aesthetically, although...
+
+...There is at least one tricky obstacle I'll need to look into aside from the above. I've found that whenever triggers in my game instantiate several objects at once, the game freezes for around one second when exported to WebGL. This is an eternity in gameplay time, and some kind of workaround for this is probably worth finding.
+
+Otherwise, I'm enjoying seeing new gameplay features, such as the way the reticle now changes color when pointed at a Thought object, as well as new aesthetic features, such as the tree, appear in the game. Watching the game "learn to do more stuff" is particularly rewarding.
+
 ## 10/10: Autobio Game Milestone 2
 Progress on my autobio game continues!
 
