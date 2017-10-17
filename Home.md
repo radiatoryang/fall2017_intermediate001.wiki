@@ -76,7 +76,7 @@ https://github.com/mmg551/IntermediateGameDevMidterm
 Koken: https://koken.itch.io/midterm 
 https://github.com/Kokenishii/GameDev2017_Midterm
 
-
+Jay: https://github.com/Jayliu227/FindNoWay2Go
 **
 
 
