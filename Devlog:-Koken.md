@@ -32,4 +32,4 @@ Problems so Far:
 4. 
 
 #Midterm Game Devlog Milestone 3
-I started modelling the character, I decide to use cloth component to create silhouette and a dark avant garde style.
+I started modelling the character, I decide to use cloth component to create silhouette and a dark avant garde style. It is going well at this point. I think I still need to tune the control of the game and also add some camera animation for that.
