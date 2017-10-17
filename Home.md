@@ -61,6 +61,9 @@ https://github.com/Exellanela/InterGDMidterm
 Oscar: https://fujiwaraphoenix.itch.io/midterm?secret=Od5m7anEiPQxmcq3KZw2YCeARn8
 https://github.com/PKMNB0Y/Midterm
 
+Keanan: https://kcp320.itch.io/ballet-prototype-playtest
+https://github.com/pucci24/IntGameDevMidterm
+
 **
 
 
