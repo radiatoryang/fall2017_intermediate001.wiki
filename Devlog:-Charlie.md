@@ -70,4 +70,16 @@ which tasks are you ENJOYING while making this game? remember this is supposed t
 
 I am enjoying the modeling aspect of this game and modeling the different objets such as the poop, the dog, the houses, the fire hydrant, and the bush. 
 
+**"Devlog 06"**
 
+generally, how is this project going for you? good or bad? why?
+
+Generally, the project is going fine for me. The mechanics such as the picking up the poop and moving at a faster pace are now working. Also, I added a timer and a lose function as well as screens for winning and losing. All these functions are playable in the game now. 
+
+what are your current problems? what tasks do you have left to do?
+
+Current problems I am having are getting my Maya models to export correctly. The file for my new boy 3D model I made in Maya somehow got corrupted and is gone forever. The tasks I have left to do are art-passing the game such as coloring in everything, modeling the remainder of the checkpoints, and making a Start and End screen (with workable buttons). 
+
+name 1 thing that felt OK / good / satisfying / or surprising while making your game?
+
+1 thing that felt satisfying while making the game was putting in the timer and the time limit functions to where when the player runs out of time they lose or when they pick up 10 pieces of poop under that certain time limit then they would win. 
