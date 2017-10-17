@@ -50,6 +50,8 @@ Charlie: https://hebitsukaimetal.itch.io/bentleys-bizarre-poop-adventure?secret=
 
 Cyrus: https://cmr648.itch.io/midterm-third-turn-in https://github.com/cmr648/IntermediateGameDev_Midterm
 
+Ian: https://ifo208.itch.io/int-dev-midterm-milestone-3?secret=ljbuRawZOuNT4HUABFlyYpjoM, https://github.com/IanOlet/IntDevMidterm
+
 **
 
 
