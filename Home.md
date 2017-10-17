@@ -58,6 +58,9 @@ https://github.com/LimaniSnicket/Midterm_vl979
 Hannah: https://hw1435.itch.io/midterm-milestone-3?secret=bs7qTRTPEVzmhXbAiwB7sXBI5I
 https://github.com/Exellanela/InterGDMidterm
 
+Oscar: https://fujiwaraphoenix.itch.io/midterm?secret=Od5m7anEiPQxmcq3KZw2YCeARn8
+https://github.com/PKMNB0Y/Midterm
+
 **
 
 
