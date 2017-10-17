@@ -73,6 +73,9 @@ https://github.com/cheneke2425/MidtermProject
 Michael: https://michaelmg.itch.io/midterm-v3
 https://github.com/mmg551/IntermediateGameDevMidterm
 
+Koken: https://koken.itch.io/midterm 
+https://github.com/Kokenishii/GameDev2017_Midterm
+
 
 **
 
