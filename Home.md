@@ -64,6 +64,10 @@ https://github.com/PKMNB0Y/Midterm
 Keanan: https://kcp320.itch.io/ballet-prototype-playtest
 https://github.com/pucci24/IntGameDevMidterm
 
+Nick: https://neon-android.itch.io/autobio-milestone-2
+https://github.com/ncarbonara/InterDev-Midterm-Game
+
+
 **
 
 
