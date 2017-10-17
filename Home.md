@@ -55,6 +55,9 @@ Ian: https://ifo208.itch.io/int-dev-midterm-milestone-3?secret=ljbuRawZOuNT4HUAB
 Vera: https://limanisnicket.itch.io/midterm-week-3
 https://github.com/LimaniSnicket/Midterm_vl979
 
+Hannah: https://hw1435.itch.io/midterm-milestone-3?secret=bs7qTRTPEVzmhXbAiwB7sXBI5I
+https://github.com/Exellanela/InterGDMidterm
+
 **
 
 
