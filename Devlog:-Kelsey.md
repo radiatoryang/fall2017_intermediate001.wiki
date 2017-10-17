@@ -53,3 +53,7 @@ In the game, the player character will have to wander around in my apartment and
 I have been spending a lot of effort modeling characters/objects for this game over the past week. I think mechanics wise, the scale of the game is very good and totally completable. The prototype I have right now is one complete game that includes win/lose conditions, player interactions, decision making, etc. However, I'm worried that I might spend too much time on the visual and storytelling aspect of the game, as I have already found myself trying to do 3d character animation for the project (which consumed the majority of my time and did not really work out as expected). I will definitely reprioritize my tasks this week and finish modeling the essential game objects before moving onto animation and tuning. 
 
 But working hard and trying to reach my expectations on the appearance of my game is something I do enjoy throughout the game development process. 
+
+* Milestone#3:
+
+I think my game is going well in general, slow but on track. Artpassing can be a very long process depending on how good I want my game to look in the end, but I will try not to set the goal too high and do the best I can during the remaining week(or weeks) before deadline. What I have to do right now is design and model more objects for the player to interact with and, if I have time left, animate the main character. The surprising part throughout my development process is how I finished the coding part very quickly, which might partly because the core mechanic of my game is simple. 
