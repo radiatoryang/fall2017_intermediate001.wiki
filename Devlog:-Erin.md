@@ -46,3 +46,7 @@ I'm planning on developing a FPS shooter game(with low-poly models, probably mor
 Midterm
 
 The problem is the networking, it was trying to sync the variables through the players. The other problem I encountered is the raycasting is not working. And small adjustment of the player took some time. I think I'm changing a lot of the game designs. I will change it to single player and AI enemys will chase me and player will try to avoid them, destroy them. I enjoyed most parts of the game since I learned and practiced a lot of the mechanics. And when I get the network working and played with my friends, it was enjoyable.
+
+Midterm
+
+Generally the project is going great for me, since I changed my theme from struggling get up to struggling get some sleep.(player try to fight with the things that keeps me awake in 3AM and find the bed somewhere in the map, in one of the buildings). I felt the concept is more suitable. The current problem for me is the animation, the animation is working but in a strange way, enemy animation would not stop at some situation. The task left is to import the other enter-able buildings and two more enemy models into Unity. The gameboy enemy model surprised me when it is put into game and also the light. 
