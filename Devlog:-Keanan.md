@@ -83,3 +83,13 @@ I've already shrunk the scope of the game in terms of the varieties of movement 
 
 Which tasks are you ENJOYING while making this game? remember this is supposed to be fun!!
 Testing the puppet controls are probably the most enjoyable part for me. Seeing the strange physics interactions come up in unexpected and often silly ways are satisfying in the context of the game I'm trying to make, as opposed to what might be frustrating for a hyper-realistic game.
+
+Week 6:
+Generally, how is this project going for you? good or bad? why?
+I feel that the project is going well. I've tweaked my mechanics and the game is functional and elegant. I personally find it enjoyable to use the puppet but I'm curious to see what play testing reveals.
+
+What are your current problems? what tasks do you have left to do?
+UnityEngine.UI has decided to stop functioning for me, so the instructional text currently isn't working, but hopefully there's a simple piece that I'm missing to solve that. In order to finish the game I have to add the positions for the rest of the triggers and add the little ballerinas. Their geometry will be simple so I'm not worried about that but having them perform the correct positions might be slightly more complicated.
+
+Name 1 thing that felt OK / good / satisfying / or surprising while making your game?
+It felt satisfying to have a sense of actual immersion in the level. With lighting and the little environment details it feels like my old dance studio and it's fun for me to re-create that memory in a funny way.
