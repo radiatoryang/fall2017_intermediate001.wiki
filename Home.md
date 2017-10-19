@@ -97,6 +97,9 @@ https://github.com/ErinQ5/MidtermPorject/tree/RealProject
 Caitlin (sorry i kept forgetting to post the links): https://cat-efalls.itch.io/real-midterm-milestone-3
 https://github.com/cat-efalls/midterm-cooking
 
+Chit: https://chit.itch.io/catapultautobiotest
+https://github.com/clt381/CatapultPrototype
+
 **
 
 
@@ -163,6 +166,9 @@ https://github.com/cat-efalls/midterm-cooking
 
 Hannah: https://hw1435.itch.io/midterm-milestone-2?secret=SNGziwKDwiyhWDParEOHkKV2i8Q
 https://github.com/Exellanela/InterGDMidterm
+
+Chit: https://chit.itch.io/catapultautobiotest
+https://github.com/clt381/CatapultPrototype
 
 
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
