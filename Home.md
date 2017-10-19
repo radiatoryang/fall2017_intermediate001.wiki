@@ -94,6 +94,9 @@ Jay: https://github.com/Jayliu227/FindNoWay2Go
 Erin: https://eerin.itch.io/midterm-v3?secret=ehnhFYgc5rExFQEQkc2Pb5QW0
 https://github.com/ErinQ5/MidtermPorject/tree/RealProject
 
+Caitlin (sorry i kept forgetting to post the links): https://cat-efalls.itch.io/real-midterm-milestone-3
+https://github.com/cat-efalls/midterm-cooking
+
 **
 
 
