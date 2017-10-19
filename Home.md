@@ -28,6 +28,8 @@ HOMEWORK GOES BELOW HERE
 ***
 
 # WEEK 7, MIDTERM RELEASE, due 10/24
+- keep your Github repo updated!!!
+
 - "finish" and release your midterm! (it won't feel perfect, it won't feel 100% finished... release it anyway)
 	- you must submit BEFORE the timer ends, via https://itch.io/jam/nyu-fall2017-midterm
 	
