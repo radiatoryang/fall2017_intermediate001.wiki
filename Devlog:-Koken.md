@@ -35,4 +35,5 @@ Problems so Far:
 I started modelling the character, I decide to use cloth component to create silhouette and a dark avant garde style. It is going well at this point. I think I still need to tune the control of the game and also add some camera animation for that.
 
 #Midterm Game Devlog Milestone 4
-I created the death/restart function, compliacted the level and deepen the visual style. I tuned the control of the character to make it more natural to walk a round the puzzle. I add a new feature which allows the gravity to change several seconds after the button is activated. I think this allows mroe dynamics of the game to rise up
+I created the death/restart function, compliacted the level and deepen the visual style. I tuned the control of the character to make it more natural to walk a round the puzzle. I add a new feature which allows the gravity to change several seconds after the button is activated. I think this allows mroe dynamics of the game to rise up.
+For me, the happiest moment is to create a beautiful visual style and keep consolidating the style with particles, lighting, etc. 
