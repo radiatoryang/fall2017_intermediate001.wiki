@@ -10,6 +10,27 @@ Class Slack: https://fall2017intermediate1.slack.com
 5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set your game to "Public" and the copy the URL in your browser's address bar)
 -->
 
+![](http://www.vlambeer.com/wp-content/uploads/2013/04/level3.gif)
+
+# WEEK 8, INTRO TO PROC GEN LAB
+- go to https://github.com/radiatoryang/nyu_vlambeerLab
+- FORK the repo to your account, then CLONE your fork to your laptop.
+- open the project folder in Unity, open Assets/scripts/Pathmaker.cs, read the instructions
+- you will be making something kind of like [what Vlambeer did for "Nuclear Throne"](http://rami-ismail.squarespace.com/blog/2013/04/02/random-level-generation-in-wasteland-kings)
+- EXAMPLE FROM PAST SEMESTER: https://rahuljoshi.itch.io/floor-generator?secret=dadn6bQ43QKOu0uNqd101Cayw
+
+***
+add links to your WebGL demo + forked GitHub repo below:
+***
+
+
+        
+
+
+       
+
+***
+
 ## MIDTERM PROJECT: autobiographical game
 - choose a memory, or moment, or aspect of your life
 - keep it small (you only have 3-4 weeks to do this)
