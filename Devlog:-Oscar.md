@@ -30,3 +30,6 @@ At the very least, it's fun to stare at your code on a mind on the brink of insa
 
 Week 6 Devlog
 As a whole, the game's going pretty well; of course, this is all before considering EVERYTHING INVOLVING ART. Never before have I felt so inadequate at a computer program, and I'm certain this won't disappear any time soon. So, as a matter of courtesy, I must say that yes, the only giant problem in front of me is MODELING THIS THING. That's it. That's literally it: modeling and painting stuff. On the upside, the game feels like it could work well as-is, but I need to tweak some stuff here and there.
+
+Week 8 Devlog
+According to the document, the four types of prototypes are 'role', 'look and feel', 'implementation', and 'integration'. The first represents the job an object is to perform; the second, its appearance and physical objectivity; the third, how the object acts functionally; the fourth, a combination of all of the above. Both example 2 and example 10 are 'look and feel' prototypes, though the former relies more on visuals (the look) than physical tangibility in the case of the latter (feel).
