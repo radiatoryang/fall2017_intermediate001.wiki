@@ -12,7 +12,14 @@ Class Slack: https://fall2017intermediate1.slack.com
 
 ![](http://www.vlambeer.com/wp-content/uploads/2013/04/level3.gif)
 
-# WEEK 8, INTRO TO PROC GEN LAB
+# WEEK 8 homework, due Oct 31 (Tues)
+
+## DEVLOG 08: read ["What Do Prototypes Prototype?"](https://pdfs.semanticscholar.org/30bc/6125fab9d9b2d5854223aeea7900a218f149.pdf) by Apple, and respond in 50-100 words:
+- according to Apple, what are the 4 different kinds of prototypes?
+- what type of prototype is example 2, and why?
+- what type of prototype is example 10, and why?
+
+## INTRO TO PROC GEN LAB
 - go to https://github.com/radiatoryang/nyu_vlambeerLab
 - FORK the repo to your account, then CLONE your fork to your laptop (copy the ".git" URL from the green button, and then select "Clone" in GitKraken)
 - open the project folder in Unity, open Assets/scripts/Pathmaker.cs, read the instructions
