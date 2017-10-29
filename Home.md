@@ -29,7 +29,8 @@ Class Slack: https://fall2017intermediate1.slack.com
 ***
 add links to your WebGL demo + forked GitHub repo below:
 ***
-
+Oscar: https://fujiwaraphoenix.itch.io/speedgen?secret=UVQMymHiZFDM9rLqCSb7IaPDJg
+https://github.com/PKMNB0Y/nyu_vlambeerLab
 
         
 
