@@ -83,3 +83,12 @@ Current problems I am having are getting my Maya models to export correctly. The
 name 1 thing that felt OK / good / satisfying / or surprising while making your game?
 
 1 thing that felt satisfying while making the game was putting in the timer and the time limit functions to where when the player runs out of time they lose or when they pick up 10 pieces of poop under that certain time limit then they would win. 
+
+**"What Do Prototypes Prototype"**
+according to Apple, what are the 4 different kinds of prototypes?
+
+
+what type of prototype is example 2, and why?
+
+
+what type of prototype is example 10, and why?
