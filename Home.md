@@ -32,11 +32,8 @@ add links to your WebGL demo + forked GitHub repo below:
 Oscar: https://fujiwaraphoenix.itch.io/speedgen?secret=UVQMymHiZFDM9rLqCSb7IaPDJg
 https://github.com/PKMNB0Y/nyu_vlambeerLab
 
-        
-
-
-       
-
+Hannah: https://hw1435.itch.io/intro-proc-gen-lab?secret=UyVDGwgHJt2qdNOkgC60Zw3eog
+https://github.com/Exellanela/nyu_vlambeerLab
 ***
 
 ## MIDTERM PROJECT: autobiographical game
