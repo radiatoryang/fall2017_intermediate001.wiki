@@ -52,3 +52,15 @@ I think it's going pretty well so far. Your comment made me redo pretty much all
 #### Oct. 17, 2017
 
 Generally, it's going a lot better than the games I made last year. Maybe it's because I've had time to understand the code that I'm writing. Whatever I want to happen in my game, I would think of the code in terms that I'm familiar with. It might be a really roundabout way of doing things, but at least I understand it. Though actually it's probably more my reluctance to do things I'm not good at. Coding was new to me last year, so I really didn't study it as much as I should have. Now, though, Maya is my main problem. The tasks I have left are art passing everything and deciding the layout of the game world. Something that was good or surprising... I guess that could be bug fixing. I didn't need to spend nearly as much time fixing bugs as I did last year. By bugs, I mean in the code and in the Unity editor as well. Also, I haven't needed a single tutorial where coding is concerned, and my game still works beautifully. That makes me happy.
+
+## What do Prototypes Prototype?
+#### Oct. 31, 2017
+
+####1. According to Apple, what are the 4 different kinds of prototypes?
+According to Apple, the four prototypes are _role_, _look and feel_, _implementation_ and _integration_. _Role_ prototypes test the role or job of an object(s) in the world. _Look and feel_ prototypes are for exactly that, how the game looks and feels, dealing with the sensory experience of the game. _Implementation_ prototypes explore the techniques and components through which an object performs its function. _Integration_ prototypes explore all the questions of the three other prototypes.
+
+####2. What type of prototype is example 2, and why?
+Example 2 is a _look and feel_ prototype because the code only allowed a select and move (along a 3D floor) function for a single object. It did nothing else.
+
+####3. What type of prototype is example 10, and why?
+Example 3 is also a _look and feel_ prototype. I guess the look part could be the observing, but the test was mainly to see how the feel of the box was to the person holding it.
