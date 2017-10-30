@@ -56,11 +56,11 @@ Generally, it's going a lot better than the games I made last year. Maybe it's b
 ## What do Prototypes Prototype?
 #### Oct. 31, 2017
 
-####1. According to Apple, what are the 4 different kinds of prototypes?
+#### According to Apple, what are the 4 different kinds of prototypes?
 According to Apple, the four prototypes are _role_, _look and feel_, _implementation_ and _integration_. _Role_ prototypes test the role or job of an object(s) in the world. _Look and feel_ prototypes are for exactly that, how the game looks and feels, dealing with the sensory experience of the game. _Implementation_ prototypes explore the techniques and components through which an object performs its function. _Integration_ prototypes explore all the questions of the three other prototypes.
 
-####2. What type of prototype is example 2, and why?
+#### What type of prototype is example 2, and why?
 Example 2 is a _look and feel_ prototype because the code only allowed a select and move (along a 3D floor) function for a single object. It did nothing else.
 
-####3. What type of prototype is example 10, and why?
+#### What type of prototype is example 10, and why?
 Example 3 is also a _look and feel_ prototype. I guess the look part could be the observing, but the test was mainly to see how the feel of the box was to the person holding it.
