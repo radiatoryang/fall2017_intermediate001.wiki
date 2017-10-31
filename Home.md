@@ -39,7 +39,7 @@ Cyrus: https://cmr648.itch.io/level-generator-lab https://github.com/cmr648/nyu_
 
 Ian: https://ifo208.itch.io/intdev-generation?secret=VbtN1bmhpAHi2nQYUfhOqrbiBU, https://github.com/IanOlet/nyu_vlambeerLab
 
-https://benfried.itch.io/nyu-procgen-ben
+Ben: https://benfried.itch.io/nyu-procgen-ben
 
 Kelsey: https://cheneke2425.itch.io/progen?secret=hwmvXv5ABAsUSe8DzzlemSgX9k https://github.com/cheneke2425/nyu_vlambeerLab
 
