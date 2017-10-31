@@ -59,7 +59,7 @@ Michael: https://michaelmg.itch.io/forestgenerator
 https://github.com/mmg551/nyu_vlambeerLab
 
 Koken:
-https://github.com/Kokenishii/nyu_vlambeerLab https://koken.itch.io/progen
+https://github.com/Kokenishii/nyu_vlambeerLab https://koken.itch.io/progen1
 
 Jay:
 https://github.com/Jayliu227/nyu_vlambeerLab
