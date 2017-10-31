@@ -57,3 +57,17 @@ But working hard and trying to reach my expectations on the appearance of my gam
 * Milestone#3:
 
 I think my game is going well in general, slow but on track. Artpassing can be a very long process depending on how good I want my game to look in the end, but I will try not to set the goal too high and do the best I can during the remaining week(or weeks) before deadline. What I have to do right now is design and model more objects for the player to interact with and, if I have time left, animate the main character. The surprising part throughout my development process is how I finished the coding part very quickly, which might partly because the core mechanic of my game is simple. 
+
+# What do prototypes prototype?
+
+* according to Apple, what are the 4 different kinds of prototypes?
+
+The four kinds of prototypes are role, look and feel, implementation, and lastly, integration prototypes.
+
+* what type of prototype is example 2, and why?
+
+Example 2 is a look-and-feel prototype, since it asks for feedback on how the appearance of the artifact affects actual user experience. Users should be able to know what can and cannot be done with the artifact via a visual representation.
+
+* what type of prototype is example 10, and why?
+
+Example 10 is a look-and-feel prototype because it delivers the approximate appearance and sense of touch of the final product to its users.
