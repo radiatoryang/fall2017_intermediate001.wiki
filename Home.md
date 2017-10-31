@@ -44,6 +44,9 @@ Kelsey: https://cheneke2425.itch.io/progen?secret=hwmvXv5ABAsUSe8DzzlemSgX9k htt
 Erin: https://eerin.itch.io/cityroadonwater?secret=2BZcLgDQgxUeHtHX33cQ4PWSmAA
 https://github.com/ErinQ5/nyu_vlambeerLab
 
+Vera: https://limanisnicket.itch.io/procedural-thingy?secret=S0tPOl19EDEDyImeHX36d8xYiY
+https://github.com/LimaniSnicket/nyu_vlambeerLab
+
 ***
 
 ## MIDTERM PROJECT: autobiographical game
