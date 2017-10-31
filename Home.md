@@ -55,7 +55,7 @@ https://github.com/ncarbonara/nyu_vlambeerLab
 Caitlin: https://cat-efalls.itch.io/spoopy-halloween-tile-generator
 https://github.com/cat-efalls/nyu_vlambeerLab
 
-Michael:
+Michael: https://michaelmg.itch.io/forestgenerator
 https://github.com/mmg551/nyu_vlambeerLab
 
 Koken:
