@@ -85,10 +85,17 @@ name 1 thing that felt OK / good / satisfying / or surprising while making your 
 1 thing that felt satisfying while making the game was putting in the timer and the time limit functions to where when the player runs out of time they lose or when they pick up 10 pieces of poop under that certain time limit then they would win. 
 
 **"What Do Prototypes Prototype"**
+
 according to Apple, what are the 4 different kinds of prototypes?
 
+According to Apple, the four different kinds of prototypes are role, look and feel, implementation and integration. Role prototypes are those which are built primarily to investigate questions of what an artifact could do for a user. They describe the functionality that a user might benefit from, with little attention
+to how the artifact would look and feel, or how it could be made to actually work. Look and feel prototypes are built primarily to explore and demonstrate options for the concrete experience of an artifact. They simulate what it would be like to look at and interact with, without necessarily investigating the role it would play in the user’s life or how it would be made to work. Implementation prototypes explore the techniques and components through which an object performs its function. Designers make implementation prototypes as experiments for themselves and the design team, to demonstrate to their organization the technical feasibility of the artifact, and to get feedback from users on performance issues. Integration prototypes explore all the questions of the three other prototypes. Integration prototypes are built to represent the complete user experience of an artifact. 
 
 what type of prototype is example 2, and why?
 
+Example 2 is a look and feel prototype because the code only allowed a select and move function for a single object along a 3D floor. 
 
 what type of prototype is example 10, and why?
+
+Example 3 is also a look and feel prototype because observing is the looking part, but the test was mainly to see how the box felt to the person holding it.
+
