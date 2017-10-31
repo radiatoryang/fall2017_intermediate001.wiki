@@ -19,3 +19,8 @@ I think the project is going well so far, the minigames for playing the game and
 
 ### 10/16 Midterm Project Progress 2
 Generally I think the project is moving along nicely, I've been able to actually code in everything that I initially envisioned. Dialogue is working, the characters move, and minigames are able to be started at the correct times. No current problems, the only things left to do are to finish the environment, maybe add particle effects to pretzels, and to get the linerender working for the tv game if possible. One thing in particular that felt satisfying to have working was the slider for making pretzels, which I mentioned last devlog, mostly because of how "game-like" it feels, and the fact that I now know how to implement it in anything I make in Unity.
+
+### 10/31 Prototype Reading Response
+1. The four types of prototypes as defined by Apple are role prototypes, look and feel prototypes, implementation prototypes, and integration prototypes. Role prototypes show what something is supposed to be doing without regards to how that will be done, look and feel prototypes show what it would be like to interact with something, implementation prototypes show how something will be made to perform its role, and integration prototypes are a combination of the other three.
+2. Example 2 is a look and feel prototype, as it only shows what the interface might look like, rather than showing how the interface will be coded in.
+3. Example 10 is another look and feel prototype, as it was meant to represent the look and weight of an architect's computer rather than how the computer will run or what the computer will be primarily used for.
