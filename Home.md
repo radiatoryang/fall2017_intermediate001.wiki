@@ -42,6 +42,7 @@ Ian: https://ifo208.itch.io/intdev-generation?secret=VbtN1bmhpAHi2nQYUfhOqrbiBU,
 Kelsey: https://cheneke2425.itch.io/progen?secret=hwmvXv5ABAsUSe8DzzlemSgX9k https://github.com/cheneke2425/nyu_vlambeerLab
 
 Erin: https://eerin.itch.io/cityroadonwater?secret=2BZcLgDQgxUeHtHX33cQ4PWSmAA
+https://github.com/ErinQ5/nyu_vlambeerLab
 
 ***
 
