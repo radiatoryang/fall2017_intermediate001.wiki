@@ -1,3 +1,8 @@
+## 10/31: "What Do Prototypes Prototype?" Response
+The four types of prototypes mentioned in the article are role, integration, implementation, and look-and-feel prototypes.
+Example two was a look-and-feel prototype because it didn't delve too deeply into how the intended design would be implemented so much as experiment with it's aesthetics.
+Example ten, the pizza box prototype of an architect's computer, was in part a look-and-feel prototype based on the fact that it was intended to test how comfortable a user might be with the prototype's look and feel. Example ten was also partly a role prototype, on account of how it was used to identify how and under what context the computer would be used.
+
 ## 10/17: Autobio Game Milestone 3
 Work on my autobio game is coming along relatively smoothly. I struggled to create a tree object in Maya at first, but I was able to figure out a better way to make one than I'd been using before. I've also added a more fully developed "notebook" Maya object to the scene and adjusted for the problems I'd been experiencing when the game was exported to WebGL, particularly the way the mouse would become extremely sensitive. From here on out, then, it's mostly tuning gameplay and spiffing up the scene aesthetically, although...
 
