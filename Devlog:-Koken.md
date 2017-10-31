@@ -37,3 +37,14 @@ I started modelling the character, I decide to use cloth component to create sil
 #Midterm Game Devlog Milestone 4
 I created the death/restart function, compliacted the level and deepen the visual style. I tuned the control of the character to make it more natural to walk a round the puzzle. I add a new feature which allows the gravity to change several seconds after the button is activated. I think this allows mroe dynamics of the game to rise up.
 For me, the happiest moment is to create a beautiful visual style and keep consolidating the style with particles, lighting, etc. 
+
+
+
+Prototype
+1.
+ role, look and feel, implementation,integration
+2.
+Since the visual communication is considered, it is a look-and-feel prototype.
+
+3.
+I think it should be look-and-feel because it represents hwo pizza box works and touches but the utility is not fully made. 
