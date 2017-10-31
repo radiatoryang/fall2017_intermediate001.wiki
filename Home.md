@@ -87,6 +87,7 @@ https://github.com/clt381/ProcGen.git
 
 Keanan:
 https://kcp320.itch.io/puccigen
+https://github.com/pucci24/nyu_vlambeerLab
 ***
 
 ## MIDTERM PROJECT: autobiographical game
