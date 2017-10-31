@@ -52,10 +52,7 @@ I am happy with the way the campers move around, and how the player does too. Th
 
 Response 7
 
-Industrial designers would call a foam model a prototype, which would be a model prototype 
-interaction designers would call an on screen simulation of behavior and appearance a prototype, a look and feel prototype. 
-Programmers would call a test program a prototype. Or an implementation prototype to see how something might work 
-A user studies expert would call a storyboard a prototype, or an integration prototype where the user experience is what's being prototyped   
+The 4 types are role, look and feel, integration, and implementation
 
-Example 2 would be a model prototype because they were trying to see how the thing would look in 3D space. It was essentially as if they were making a foam model, but on a computer 
+Example 2 would be a look and feel prototype because they were trying to see how the thing would look in 3D space. It also says it is a look and feel
 Example 10 would be a look and feel because they were testing how the object or pizza box would look and feel in people's hands 
