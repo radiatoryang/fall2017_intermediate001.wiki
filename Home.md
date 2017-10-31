@@ -36,6 +36,8 @@ Hannah: https://hw1435.itch.io/intro-proc-gen-lab?secret=UyVDGwgHJt2qdNOkgC60Zw3
 https://github.com/Exellanela/nyu_vlambeerLab
 
 Cyrus: https://cmr648.itch.io/level-generator-lab https://github.com/cmr648/nyu_vlambeerLab
+
+Ian: https://ifo208.itch.io/intdev-generation?secret=VbtN1bmhpAHi2nQYUfhOqrbiBU, https://github.com/IanOlet/nyu_vlambeerLab
 ***
 
 ## MIDTERM PROJECT: autobiographical game
