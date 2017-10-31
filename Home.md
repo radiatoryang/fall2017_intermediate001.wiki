@@ -63,6 +63,7 @@ https://github.com/Kokenishii/nyu_vlambeerLab
 
 Jay:
 https://github.com/Jayliu227/nyu_vlambeerLab
+https://jayliu.itch.io/intermediate-proceduralgenerationmap?secret=9DIOEtf05qOypHebZeGQJwqJuBQ
 
 Chit:
 https://chit.itch.io/procgen
