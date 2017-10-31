@@ -50,3 +50,10 @@ The problem is the networking, it was trying to sync the variables through the p
 Midterm
 
 Generally the project is going great for me, since I changed my theme from struggling get up to struggling get some sleep.(player try to fight with the things that keeps me awake in 3AM and find the bed somewhere in the map, in one of the buildings). I felt the concept is more suitable. The current problem for me is the animation, the animation is working but in a strange way, enemy animation would not stop at some situation. The task left is to import the other enter-able buildings and two more enemy models into Unity. Since I like pixel feeling art although I'm not particularly good at it,  the gameboy enemy model surprised me.
+
+
+DevLog 31
+
+1. Apple defines that there are four types of prototypes: role prototypes, intergration prototypes, implementation prototypes, look and feel prototypes. Role prototypes are the ones that only show what a design suppose to do. implenmentation is illustrate what should be made to perform. intergration is a mixtrue of all four prototypes. Look and feel prototypes is the design that related to interaction. 
+2. look and feel prototypes.
+3. look and feel prototypes.
