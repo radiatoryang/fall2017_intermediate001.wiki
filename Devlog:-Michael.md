@@ -49,3 +49,13 @@ I still have to finish making the models and painting them, and I wanted to make
 
 name 1 thing that felt OK / good / satisfying / or surprising while making your game?
 I am happy with the way the campers move around, and how the player does too. The player is slightly faster than the campers, but not too much faster so its easy.
+
+Response 7
+
+Industrial designers would call a foam model a prototype, which would be a model prototype 
+interaction designers would call an on screen simulation of behavior and appearance a prototype, a look and feel prototype. 
+Programmers would call a test program a prototype. Or an implementation prototype to see how something might work 
+A user studies expert would call a storyboard a prototype, or an integration prototype where the user experience is what's being prototyped   
+
+Example 2 would be a model prototype because they were trying to see how the thing would look in 3D space. It was essentially as if they were making a foam model, but on a computer 
+Example 10 would be a look and feel because they were testing how the object or pizza box would look and feel in people's hands 
