@@ -51,6 +51,9 @@ Charlie: https://hebitsukaimetal.itch.io/charlie-genlab?secret=5NT8SIh6DThs887d4
 
 Nick: https://neon-android.itch.io/a-really-cool-maze-for-really-cool-people
 https://github.com/ncarbonara/nyu_vlambeerLab
+
+Caitlin: https://cat-efalls.itch.io/spoopy-halloween-tile-generator
+https://github.com/cat-efalls/nyu_vlambeerLab
 ***
 
 ## MIDTERM PROJECT: autobiographical game
