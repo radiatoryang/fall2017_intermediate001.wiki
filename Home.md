@@ -38,6 +38,8 @@ https://github.com/Exellanela/nyu_vlambeerLab
 Cyrus: https://cmr648.itch.io/level-generator-lab https://github.com/cmr648/nyu_vlambeerLab
 
 Ian: https://ifo208.itch.io/intdev-generation?secret=VbtN1bmhpAHi2nQYUfhOqrbiBU, https://github.com/IanOlet/nyu_vlambeerLab
+
+Kelsey: https://cheneke2425.itch.io/progen?secret=hwmvXv5ABAsUSe8DzzlemSgX9k https://github.com/cheneke2425/nyu_vlambeerLab
 ***
 
 ## MIDTERM PROJECT: autobiographical game
