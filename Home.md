@@ -48,6 +48,9 @@ Vera: https://limanisnicket.itch.io/procedural-thingy?secret=S0tPOl19EDEDyImeHX3
 https://github.com/LimaniSnicket/nyu_vlambeerLab
 
 Charlie: https://hebitsukaimetal.itch.io/charlie-genlab?secret=5NT8SIh6DThs887d4Sm0xyKfg; https://github.com/SentaiRider97/nyu_vlambeerLab
+
+Nick: https://neon-android.itch.io/a-really-cool-maze-for-really-cool-people
+https://github.com/ncarbonara/nyu_vlambeerLab
 ***
 
 ## MIDTERM PROJECT: autobiographical game
