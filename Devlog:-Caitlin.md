@@ -1,3 +1,18 @@
+10/31/17 - Prototyping Prototypes
+According to Apple, what are the 4 different kinds of prototypes?
+The four prototypes seem to be Look & Feel, Implementation, Role, and Integration (which I think is sort of a combination of all three, for more late stage ideas).
+
+what type of prototype is example 2, and why?
+Example 2, the 3D space planning application, was almost entirely a look and feel prototype - it was solely for the purpose of seeing how people would deal with a handle box UI to move a piece of furniture around a room.
+
+what type of prototype is example 10, and why?
+Example 10, the architect's computer, is mostly a look and feel prototype, with a bit of role thrown in there, too. I mean, they literally gave a heavy pizza box to an architect to carry around and see how it looked and felt to him, considering all the other stuff he had to be carrying.
+
+
+
+
+
+
 10/17/17
 1. I feel like this project's going pretty god damn terribly right now. I guess even though I thought I could figure out how to make a very tiny game about chopping vegetables, even that's too difficult for me to do
 At least I've learned that next time, I'm going to figure out EXACTLY what I know how to code in Unity, and plan my whole game around that, because honestly it gets really tiring, having all these ideas for things I want to add to the game
