@@ -33,3 +33,11 @@ NOTE: I've decided to cancel the predictive fire arc. Not only is it difficult t
 
 MIDTERM MILESTONE 3
 I spent the week remodeling the human body to be blockier and more low-poly, and I added a rig, though it's not yet functioning cleanly. I've completed the core functionality of the game (mainly camera control and user convenience). I've also completed the pivot animation for the catapult with three states: idle, load, and fire. The most difficult part of this week has definitely been the rigging; the fingers keep deforming when moved individually and the limbs tend to drag parts of the mesh in unnatural ways. I'll have to use the hammer mesh function or re-position the vertices manually, which shouldn't be a problem because their final form is static.
+
+WHAT DO PROTOTYPES PROTOTYPE? WEEK 8
+
+1. Role Prototype, the Look and Feel Prototype, Implement Prototype, Integration Prototype.
+
+2. Example 2 shows off the technical components of the prototype, or the interior architecture of the prototype. Therefore, it should be considered an implementation prototype.
+
+3. Example 10 is at first glance a Look and Feel prototype because it shows the exact dimensions in relationship to another person holding it. However, the description also details the tasks of the person, which spills a little bit into the Role prototype.
