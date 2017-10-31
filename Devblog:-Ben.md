@@ -53,3 +53,16 @@ MIdterm Devblog 3:
 
 The project is going ok. I've finished, essentially, the barebone game mechanics. The goal is to make it through as many tombs as you can, gathering the most gold, without dying. The game gets more difficult is progress (it should). I will be soon implementing a shop system. This means ill be adding an inventory system too (gulp). One thing I've enjoyed implementing was (though fairly insignificant) the radial progress circle. It's fun to gather gold with this element. I still have to do a ton of art. I've been putting it off. Time to implement it.
 
+
+Devblog Halloween: 
+
+1.according to Apple, what are the 4 different kinds of prototypes?
+2.what type of prototype is example 2, and why?
+3.what type of prototype is example 10, and why?
+
+1. According to Apple, the four different kinds of prototypes are Integration, Role, Implementation, and Look and Feel. Implementation requires a working system to be built. Look and Feel requires the concrete user experience to be simulated or actually created. Role requires the context of the artifact's use to be established.
+
+2. Example 2 is a Look and Feel prototype. The image depicts the beginning of a 3-D space planning application. This is an example of Look and Feel because it only represents a test of the UI featuring a constrained set of manipulations.
+
+3. Example 10 is about as Look and Feel as a prototype can be. This refers to the design of a portable computer for architects to gather data. The experience being simulated is the act of carrying the portable computer to a construction site and being able to easily record data from different points.
+
