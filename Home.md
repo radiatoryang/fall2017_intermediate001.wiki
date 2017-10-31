@@ -60,6 +60,9 @@ https://github.com/mmg551/nyu_vlambeerLab
 
 Koken:
 https://github.com/Kokenishii/nyu_vlambeerLab
+
+Jay:
+https://github.com/Jayliu227/nyu_vlambeerLab
 ***
 
 ## MIDTERM PROJECT: autobiographical game
