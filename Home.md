@@ -47,6 +47,8 @@ https://github.com/ErinQ5/nyu_vlambeerLab
 Vera: https://limanisnicket.itch.io/procedural-thingy?secret=S0tPOl19EDEDyImeHX36d8xYiY
 https://github.com/LimaniSnicket/nyu_vlambeerLab
 
+Charlie: https://hebitsukaimetal.itch.io/charlie-genlab?secret=5NT8SIh6DThs887d4Sm0xyKfg 
+https://github.com/SentaiRider97/nyu_vlambeerLab
 ***
 
 ## MIDTERM PROJECT: autobiographical game
