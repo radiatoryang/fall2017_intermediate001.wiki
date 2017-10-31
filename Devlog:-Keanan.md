@@ -93,3 +93,14 @@ UnityEngine.UI has decided to stop functioning for me, so the instructional text
 
 Name 1 thing that felt OK / good / satisfying / or surprising while making your game?
 It felt satisfying to have a sense of actual immersion in the level. With lighting and the little environment details it feels like my old dance studio and it's fun for me to re-create that memory in a funny way.
+
+10/29/17:
+
+According to Apple, what are the 4 different kinds of prototypes?
+According to Apple, the 4 different kinds of prototypes are Role, Look and Feel, Implementation, and Integration. Role is about how the artifact will exist in the user's life/what role it will play in the user's life. Look and feel is about how the user understands the prototype. Look and feel prototypes attempt to answer the question, does the user understand the intention behind each of their actions. Implementation focuses on the technical aspects the creators hope to accomplish, and getting them functioning with whatever tool(s) they want to use. Integration is the prototype that takes all these other prototypes and attempts to combine them to create a prototype that demonstrates all the parts of these prototypes.
+
+What type of prototype is example 2, and why?
+Example 2 is a look and feel prototype because it's examining how the user interprets the system of controls the designers have laid out.
+
+What type of prototype is example 10, and why?
+Example 10 is a look and feel prototype because it gives the user the weight and size of the artifact and then examines how the user interacts with the prototype. It doesn't have the functionalities of a computer, but it does demonstrate how the user will interact with an artifact of this size, how much they'll protect it or if it'll need protection from stacked weight, etc.
