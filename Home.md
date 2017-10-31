@@ -63,6 +63,9 @@ https://github.com/Kokenishii/nyu_vlambeerLab
 
 Jay:
 https://github.com/Jayliu227/nyu_vlambeerLab
+
+Chit:
+https://chit.itch.io/procgen
 ***
 
 ## MIDTERM PROJECT: autobiographical game
