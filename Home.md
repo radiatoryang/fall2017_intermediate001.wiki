@@ -10,6 +10,19 @@ Class Slack: https://fall2017intermediate1.slack.com
 5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set your game to "Public" and the copy the URL in your browser's address bar)
 -->
 
+list of possible games you can try to clone:
+- Doom 1 (first person arcade shooter, complex tuning and level design)
+- Superhot (balancing game feel, stylized low poly)
+- Mario 64 (platforming physics, simple art style)
+- Gone Home (AAA art and narrative system, surprisingly complex game feel)
+- Star Fox 64 (arcade flight simulator, low poly, needs dialogue system?)
+- Overcooked (2 player co-op, complex object handling)
+- Mario Kart 64 (2 player, complex track design and driving physics)
+- Nidhogg 1 (competitive 2 player, very complex game feel and elaborate levels)
+- Warcraft 2 (difficult system architecting, building the game map)
+- Pokemon Stadium (2 player, difficult menu UI / architecting)
+- OR, if you have a VERY GOOD SUGGESTION, THEN MAYBE??????
+
 ![](http://www.vlambeer.com/wp-content/uploads/2013/04/level3.gif)
 
 # WEEK 8 homework, due Oct 31 (Tues)
