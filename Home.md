@@ -26,7 +26,7 @@ Class Slack: https://fall2017intermediate1.slack.com
 ### 1. SETUP YOUR GROUP WORKSPACE
 - create a Slack channel *on our class Slack* and invite me and TA to it
 - the person who is "best at GitHub" (?!) should make a new Unity project and initialize it on GitHub
-	1. in Unity, setup some basic subfolders in /Assets/ like /Scenes/, /Scripts/, /Models/, /Prefabs/ ... *make sure you save an empty placeholder scene file inside them, or else Git will ignore them*
+	1. in Unity, setup some basic subfolders in /Assets/ like /Scenes/, /Scripts/, /Models/, /Prefabs/, /Materials/ ... *make sure you save an empty placeholder scene file inside them, or else Git will ignore them*
 	2. in GitKraken, initialize the Unity project as a Git repo with a Unity .gitignore
 	3. make the first commit, and push the repo to GitHub
 	4. add all group members as "Collaborators" on the GitHub (on the repo page, click "Settings")
