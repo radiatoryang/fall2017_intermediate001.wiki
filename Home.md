@@ -15,7 +15,7 @@ Class Slack: https://fall2017intermediate1.slack.com
 - you decide project scope; how much of the game to clone?
 - you cannot intentionally deviate from the original game design unless you finish early
 - all games must use primarily 3D assets; if it was a 2D game, adapt it into a 2.5D game
-- each group member must CODE at least 1 "system" and MODEL+TEXTURE at least 1 asset
+- each group member must CODE+IMPLEMENT at least 1 "system" and MODEL+TEXTURE at least 1 asset
 
 ### 0. DON'T DO ANYTHING ON GITHUB OR IN UNITY YET, UNTIL YOU DO ALL THIS STUFF BELOW...
 - we want to talk about how to do all this first
