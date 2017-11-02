@@ -47,13 +47,15 @@ Class Slack: https://fall2017intermediate1.slack.com
 ### 3. DO PRELIMINARY PLANNING
 do this on a whiteboard, take a photo, and post it your Slack channel:
 - which level(s) are you doing? find a map of it, or sketch the actual layout of the game world
-- list the main game scripts you will need (e.g. a "Monster.cs" script, a "GameManager.cs" script) and define what each script will be doing ("GameManager.cs keeps track of points, and loads the next level after 60 seconds")
+- list the main game scripts you will need (e.g. a "Monster.cs" script, a "GameManager.cs" script)
+- define what each script will be doing ("GameManager.cs keeps track of points, and loads the next level after 60 seconds")
+- ask Robert or a TA to look at your planning
 
-### 4. PLAN YOUR SPRINT FOR NEXT WEEK
+### 4. PLAN YOUR SPRINT AND TASK BOARD FOR NEXT WEEK
 - your goal for next week: **each of you should prototype one aspect of your game, and be prepared to show progress to your group on Tuesday**
-	- role prototype: level design block-out, gameplay documentation
-	- look and feel: input, UI, player movement, core interactions or mechanics?
-	- implementation: monster AI, powerup, items, game systems
+	- examples of role prototypes: level design block-out, gameplay documentation
+	- examples of look and feel: input, UI, player movement, core interactions or mechanics?
+	- examples of implementation: monster AI, powerup, items, game systems
 - on your group's GitHub, setup a Project board with 4 columns: BACKLOG, TO-DO, IN-PROGRESS, and DONE...
 	1. as a group, add 5-10 task cards to the BACKLOG column
 	2. as a group, decide which tasks are most important, and move some to TO-DO
