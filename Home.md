@@ -10,6 +10,59 @@ Class Slack: https://fall2017intermediate1.slack.com
 5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set your game to "Public" and the copy the URL in your browser's address bar)
 -->
 
+## FINAL PROJECT: clone a game
+- this project is about studying a game and thinking about how it was made
+- you decide project scope; how much of the game to clone?
+- you cannot intentionally deviate from the original game design unless you finish early
+- all games must use primarily 3D assets; if it was a 2D game, adapt it into a 2.5D game
+- each group member must CODE at least 1 "system" and MODEL+TEXTURE at least 1 asset
+
+### 0. DON'T DO ANYTHING ON GITHUB OR IN UNITY YET, UNTIL YOU DO ALL THIS STUFF BELOW...
+- we want to talk about how to do all this first
+- be patient
+
+### 1. SETUP YOUR GROUP WORKSPACE
+- create a Slack channel *on our class Slack* and invite me and TA to it
+- the person who is "best at GitHub" (?!) should make a new Unity project and initialize it on GitHub
+	1. in Unity, setup some basic subfolders in /Assets/ like /Scenes/, /Scripts/, /Models/, /Prefabs/ ... *make sure you save an empty placeholder scene file inside them, or else Git will ignore them*
+	2. in GitKraken, initialize the Unity project as a Git repo with a Unity .gitignore
+	3. make the first commit, and push the repo to GitHub
+	4. add all group members as "Collaborators" on the GitHub (on the repo page, click "Settings")
+	5. ask Robert or the TA to look it over, and make sure it looks ok
+	
+### 2. PRACTICE THE GITHUB STUFF WE TALKED ABOUT
+- when the GitHub repo is setup, each group members should make a branch and push a test commit
+	1. in GitKraken, clone the repo (DO NOT "DOWNLOAD .ZIP" FROM GITHUB)
+	2. click "Branch" and name your new after yourself (e.g. "Robert")
+	3. in Unity, open your project, and save a blank scene with a unique name (e.g. "RobertTestScene")
+	4. in GitKraken, commit and push your change to your branch on GitHub
+- after you push your changes to GitHub, you need to ask for permission to send those changes into master (a pull request)
+	1. on GitHub, create a new Pull Request, that compares your branch -> master
+	2. give your PR a good description, what does it do?
+	3. politely ask your group members to check your Pull Request ("hey Frank, can you look at my PR? thanks")
+	4. your group member should look over the file changes and code changes, and then leave a comment ("looks good to me")
+	5. when at least 2 people have said yes, then someone else should click "Merge Pull Request"... NEVER MERGE YOUR OWN PULL REQUEST!!!
+	6. other people can now merge master into their branch, and get your changes!
+
+### 3. DO PRELIMINARY PLANNING
+do this on a whiteboard, take a photo, and post it your Slack channel:
+- which level(s) are you doing? find a map of it, or sketch the actual layout of the game world
+- list the main game scripts you will need (e.g. a "Monster.cs" script, a "GameManager.cs" script) and define what each script will be doing ("GameManager.cs keeps track of points, and loads the next level after 60 seconds")
+
+### 4. PLAN YOUR SPRINT FOR NEXT WEEK
+- your goal for next week: **each of you should prototype one aspect of your game, and be prepared to show progress to your group on Tuesday**
+	- role prototype: level design block-out, gameplay documentation
+	- look and feel: input, UI, player movement, core interactions or mechanics?
+	- implementation: monster AI, powerup, items, game systems
+- on your group's GitHub, setup a Project board with 4 columns: BACKLOG, TO-DO, IN-PROGRESS, and DONE...
+	1. as a group, add 5-10 task cards to the BACKLOG column
+	2. as a group, decide which tasks are most important, and move some to TO-DO
+	3. as a group, assign at least 1 TO-DO task to a person; write their name in it, then move it to "IN-PROGRESS"
+	4. when that person is done with the task, they move it to "DONE"
+
+***
+***
+
 list of possible games you can try to clone:
 - Doom 1 (first person arcade shooter, complex tuning and level design)
 - Superhot (balancing game feel, stylized low poly)
