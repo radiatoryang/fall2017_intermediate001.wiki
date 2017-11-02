@@ -10,12 +10,14 @@ Class Slack: https://fall2017intermediate1.slack.com
 5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set your game to "Public" and the copy the URL in your browser's address bar)
 -->
 
-## FINAL PROJECT: clone a game
+# FINAL PROJECT: clone a game
 - this project is about studying a game and thinking about how it was made
 - you decide project scope; how much of the game to clone?
 - you cannot intentionally deviate from the original game design unless you finish early
 - all games must use primarily 3D assets; if it was a 2D game, adapt it into a 2.5D game
 - each group member must CODE+IMPLEMENT at least 1 "system" and MODEL+TEXTURE at least 1 asset
+
+## WEEK 9 HOMEWORK, due Nov 7 -- setup your group workspace and do initial prototyping
 
 ### 0. DON'T DO ANYTHING ON GITHUB OR IN UNITY YET, UNTIL YOU DO ALL THIS STUFF BELOW...
 - we want to talk about how to do all this first
