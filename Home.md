@@ -33,7 +33,7 @@ Class Slack: https://fall2017intermediate1.slack.com
 ### 2. PRACTICE THE GITHUB STUFF WE TALKED ABOUT
 - when the GitHub repo is setup, each group members should make a branch and push a test commit
 	1. in GitKraken, clone the repo (DO NOT "DOWNLOAD .ZIP" FROM GITHUB)
-	2. click "Branch" and name your new after yourself (e.g. "Robert")
+	2. click "Branch" and name your new branch after yourself (e.g. "Robert")
 	3. in Unity, open your project, and save a blank scene with a unique name (e.g. "RobertTestScene")
 	4. in GitKraken, commit and push your change to your branch on GitHub
 - after you push your changes to GitHub, you need to ask for permission to send those changes into master (a pull request)
