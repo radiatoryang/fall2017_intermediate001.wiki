@@ -1,5 +1,19 @@
 Class Slack: https://fall2017intermediate1.slack.com
 
+TO GET OTHER PEOPLE'S FILES / RESOLVE MERGE CONFLICTS:
+1. right-click your remote ("origin" or "github"?) and click "Fetch [remote]"
+2. right-click on the remote master, and select "merge [remote]:master into local-[your-branch]" **(DO NOT CLICK "merge [your branch] into master")**
+3. resolve any merge conflicts **(DO NOT CLICK "MARK ALL RESOLVED")**
+    - in the GitKraken stage, click on the file conflict to "diff" it
+    - you can choose which version of the file to use: the one on your branch, or the one from master
+    - when you are done, click the button in the upper-right
+	
+TO SEND FILES TO EVERYONE ELSE:
+1. first, do steps 1-3 above (get master files, resolve merge conflicts) or else your PR might fail
+2. commit and push your branch
+3. go to github.com and submit a PR
+4. ask ppl to review your PR, and eventually approve it
+
 <!--
 ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
 0. install Unity, MAKE SURE YOU CHECKBOXED "WebGL Build Support" IN THE INSTALLER! [it looks like this image](https://static1.squarespace.com/static/54a80d12e4b03ccd2a07ba13/t/56ae9001be7b96d398624585/1454280730161/?format=750w)
