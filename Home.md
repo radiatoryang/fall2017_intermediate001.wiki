@@ -31,6 +31,13 @@ TO SEND FILES TO EVERYONE ELSE:
 - all games must use primarily 3D assets; if it was a 2D game, adapt it into a 2.5D game
 - each group member must CODE+IMPLEMENT at least 1 "system" and MODEL+TEXTURE at least 1 asset
 
+## WEEK 10 HOMEWORK, due Nov 14
+- update your group's task board, delegate work to everyone
+- have the "core loop" of your game functioning!
+- aim to playtest in-class, with people outside of your group, on Tuesday
+
+***
+
 ## WEEK 9 HOMEWORK, due Nov 7 -- setup your group workspace and do initial prototyping
 
 ### 0. DON'T DO ANYTHING ON GITHUB OR IN UNITY YET, UNTIL YOU DO ALL THIS STUFF BELOW...
