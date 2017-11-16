@@ -34,7 +34,7 @@ TO SEND FILES TO EVERYONE ELSE:
 ## WEEK 11 HOMEWORK, due Nov 21
 ### continue iterating! next playtest is on november 28
 - for Tuesday: build out to WebGL, check for errors... does WebGL break anything?
-### write devlog 11: 
+### each person, write their own DEVLOG 11: 
 - how is this project going for you? are you feeling like you want more to do, or do you feel overwhelmed?
 - have you done a code task? what was it? if not, what will it be?
 - have you done a Maya task? what was it? if now, what will it be?
