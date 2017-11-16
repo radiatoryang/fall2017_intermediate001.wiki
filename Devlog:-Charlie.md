@@ -99,3 +99,20 @@ what type of prototype is example 10, and why?
 
 Example 3 is also a look and feel prototype because observing is the looking part, but the test was mainly to see how the box felt to the person holding it.
 
+**Devlog 11**
+
+how is this project going for you? are you feeling like you want more to do, or do you feel overwhelmed?
+
+This project is going great for me. I have been mostly making models in Maya and by making more models I get the practice I need to make more complicated and detailed 3D models for other projects. By getting used to making Maya models, I have enjoyed what I have come into our major to learn. I am feeling like I want to do more because making these models is so fun and I am always looking for more objects in Starfox 64 to model. 
+
+talk about one dev problem that happened, and how you solved it... some tricky code? a broken git thing? how to tune some values? etc
+
+One development problem that happened was when no one could merge my pull requests. I had made several pull requests with my C# script and all my models I had modeled so far but I noticed that no one had merged them. Turns out that I had a bunch of errors such as unnecessary files in my GitKraken that kept my commits from merging. Another challenge was making the collider script without any character to test it out on. I solved it by just deleting those unnecessary files in GitKraken and pushed them again. When my group members attempted to merge my new commits, it worked. 
+
+have you done a code task? what was it? if not, what will it be?
+
+I have done a code task and it was the character collision script. It was a little hard to test out but it seems that it did since our character collider in our prototype seems to work. 
+
+have you done a Maya task? what was it? if now, what will it be?
+
+I have done a bunch of Maya tasks. Modeling the Arwing ship, Dragon Fighter, Bandit Fighter, 4 specific buildings, the smaller gates, the triangular gate, the gate with doors, mountains, trees, valleys, and smart bombs. I am going to model the rings, Garuda bot, and our group member Ben will help model the bridges. 
