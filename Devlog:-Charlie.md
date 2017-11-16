@@ -99,7 +99,7 @@ what type of prototype is example 10, and why?
 
 Example 3 is also a look and feel prototype because observing is the looking part, but the test was mainly to see how the box felt to the person holding it.
 
-**Devlog 11**
+**"Devlog 11"**
 
 how is this project going for you? are you feeling like you want more to do, or do you feel overwhelmed?
 
