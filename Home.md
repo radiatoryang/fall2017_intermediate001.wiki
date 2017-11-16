@@ -31,6 +31,18 @@ TO SEND FILES TO EVERYONE ELSE:
 - all games must use primarily 3D assets; if it was a 2D game, adapt it into a 2.5D game
 - each group member must CODE+IMPLEMENT at least 1 "system" and MODEL+TEXTURE at least 1 asset
 
+## WEEK 11 HOMEWORK, due Nov 21
+### continue iterating! next playtest is on november 28
+- for Tuesday: build out to WebGL, check for errors... does WebGL break anything?
+### write devlog 11: 
+- how is this project going for you? are you feeling like you want more to do, or do you feel overwhelmed?
+- have you done a code task? what was it? if not, what will it be?
+- have you done a Maya task? what was it? if now, what will it be?
+### yes, we have class on november 21, you are expected to be here
+
+***
+***
+
 ## WEEK 10 HOMEWORK, due Nov 14
 - update your group's task board, delegate work to everyone
 - have the "core loop" of your game functioning!
