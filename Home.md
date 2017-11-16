@@ -36,6 +36,7 @@ TO SEND FILES TO EVERYONE ELSE:
 - for Tuesday: build out to WebGL, check for errors... does WebGL break anything?
 ### each person, write their own DEVLOG 11: 
 - how is this project going for you? are you feeling like you want more to do, or do you feel overwhelmed?
+- talk about one dev problem that happened, and how you solved it... some tricky code? a broken git thing? how to tune some values? etc
 - have you done a code task? what was it? if not, what will it be?
 - have you done a Maya task? what was it? if now, what will it be?
 ### yes, we have class on november 21, you are expected to be here
