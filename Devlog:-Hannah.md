@@ -64,3 +64,8 @@ Example 2 is a _look and feel_ prototype because the code only allowed a select 
 
 #### What type of prototype is example 10, and why?
 Example 3 is also a _look and feel_ prototype. I guess the look part could be the observing, but the test was mainly to see how the feel of the box was to the person holding it.
+
+## Devlog 11
+#### Nov. 21, 2017
+
+#### The project is going well so far. I need to remember to make pull requests when I finish things, but I'm always scared and have to do a lot of rechecking that I end up forgetting to send another pull request. A dev problem that happened was a merge conflict that happened in GitKraken. I think I reset to some point and then tried to make a pull request, and Git was not happy with that. I ended having to look up a the official tutorial for solving conflicts. Showed me how to use the merge conflict tool. I have been assigned to program the camera movements, rotating them around the stadium and the like. My Maya assignments were to model and rig Snorlax and Vileplume. Haven't done the animations for them yet.
