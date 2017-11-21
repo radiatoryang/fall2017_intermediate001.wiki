@@ -1,3 +1,21 @@
+11/21/17
+1. how is this project going for you? are you feeling like you want more to do, or do you feel overwhelmed?
+I feel a little overwhelmed by the sheer amount of models to make, but once all the code is done I'm sure everyone will pitch in and help with that.
+
+2. talk about one dev problem that happened, and how you solved it... some tricky code? a broken git thing? how to tune some values? etc
+I had a bit of a problem where the lights would turn on and off constantly, like strobe lights, but I really didn't know why, because the code was pretty simple - I'm
+guessing it has something to do with a script someone else wrote, I haven't fixed it yet.
+
+3. have you done a code task? what was it? if not, what will it be?
+Yes, I wrote a script for turning lights on and off.
+
+4. have you done a Maya task? what was it? if now, what will it be?
+Yes, I've modeled SO many Maya things, including the bedframe, mattress, sheets, pillows, eraser, nail polish bottle, floor lamp, and door.
+
+
+
+
+
 10/31/17 - Prototyping Prototypes
 According to Apple, what are the 4 different kinds of prototypes?
 The four prototypes seem to be Look & Feel, Implementation, Role, and Integration (which I think is sort of a combination of all three, for more late stage ideas).
