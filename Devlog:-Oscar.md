@@ -33,3 +33,7 @@ As a whole, the game's going pretty well; of course, this is all before consider
 
 Week 8 Devlog
 According to the document, the four types of prototypes are 'role', 'look and feel', 'implementation', and 'integration'. The first represents the job an object is to perform; the second, its appearance and physical objectivity; the third, how the object acts functionally; the fourth, a combination of all of the above. Both example 2 and example 10 are 'look and feel' prototypes, though the former relies more on visuals (the look) than physical tangibility in the case of the latter (feel).
+
+Week 11 Devlog
+The project is, as a whole, going well. It would be going faster if every model didn't spontaneously break and we had to fix everything in a rush, but the gameplay's already in place and it's only really the stuff on my end that's been stalled. Well, can't be helped, honestly. I wish that I didn't have to... Basically handle this entire section on my own because of the circumstances, though. But the answer to that is 'brute force', so I guess that answers that.
+I've already coded the enemy script and the baseline stuff like the game and stage controller and whatnot, and I'm on the stage arrangement duty so that's my code done. As for stuff in Maya, well... I need to do the powerups and bullets. Later.
