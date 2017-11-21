@@ -31,6 +31,14 @@ TO SEND FILES TO EVERYONE ELSE:
 - all games must use primarily 3D assets; if it was a 2D game, adapt it into a 2.5D game
 - each group member must CODE+IMPLEMENT at least 1 "system" and MODEL+TEXTURE at least 1 asset
 
+***
+
+## WEEK 12 HOMEWORK, due Nov 28
+### update your group's task board, make sure everyone has something to do for next Tuesday
+### prepare for playtest on Nov 28
+
+***
+
 ## WEEK 11 HOMEWORK, due Nov 21
 ### continue iterating! next playtest is on november 28
 - for Tuesday: build out to WebGL, check for errors... does WebGL break anything?
