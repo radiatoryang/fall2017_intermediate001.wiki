@@ -31,4 +31,12 @@ Week 7: Prototypes:
        According to Apple, the 3 points of the prototyping model triangle are role, look and feel, and implementation. Integration is a further branch of the prototyping model; whereas each of the other 3 points exist on opposite points of the figurative triangle model, integration lies towards the middle. 
        Example 2 is a look and feel type of prototype, where the designers are not testing the functionality or use of the object in any way shape or form-- they are merely looking to see how the design looks in 3D space and whether it fits the overall consistency of the project.
         Example 10 seems to be a look and feel type of prototype as well; the pizza box does not function remotely close to what it is prototyping, nor does it fill the role of what it is prototyping. It has no functionality whatsoever, it is just occupying space for the sake of seeing how the final product might occupy space in a similar fashion.
+
+
+Week 11 Devlog:
+
+     The project is going pretty well I feel; there are a lot of stuff we still need to do to get the visuals working but that's not necessarily difficult to produce, just tedious.
+     GitKraken is a dumpster fire and I hate it. I'm not sure why, but as the only mac user in my group, it always gives me broken ass code that doesn't run because it has Windows-specific code, which doesn't make sense???
+     My code task revolves around getting the animators for the pokemon models working. Thus far, the animation transitions are bound to keys cause I haven't figured out how I'm gonna implement Jay's code into it but we'll figure it out.
+     My maya tasks have been to build and animate 4 of the 6 pokemon we're using. All are built, 2 are animated, 2 are in the process of getting rigged. Bipedal creatures are much easier to rig than quadrupeds, so I'm having trouble getting the limbs to bend in a way that looks right for the Jolteon and Rapidash models. Golem is the most complete, with a decently looping idle animation, attack animation, and damage animation working in Unity with code. 
  
