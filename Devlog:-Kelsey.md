@@ -71,3 +71,21 @@ Example 2 is a look-and-feel prototype, since it asks for feedback on how the ap
 * what type of prototype is example 10, and why?
 
 Example 10 is a look-and-feel prototype because it delivers the approximate appearance and sense of touch of the final product to its users.
+
+# Devlog Final Project
+
+* how is this project going for you? are you feeling like you want more to do, or do you feel overwhelmed?
+
+I feel like doing the right amount of tasks for the project for now. 
+
+* talk about one dev problem that happened, and how you solved it... some tricky code? a broken git thing? how to tune some values? etc
+
+One problem occurred when I tried to build a pause menu in the game where it contains different tabs that players can navigate through. I didn't know how to have the buttons highlighted when the corresponding tab is opened, but then I solved the problem by making a highlighted button sprite cover on top of the original button.
+
+* have you done a code task? what was it? if not, what will it be?
+
+Yes. I made the UI Manager.
+
+* have you done a Maya task? what was it? if now, what will it be?
+
+I have been doing a lot of texturing/UV tasks.
