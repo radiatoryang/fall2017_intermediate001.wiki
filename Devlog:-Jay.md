@@ -33,3 +33,13 @@ This week is mainly dedicated to finding a good way of getting my game to fit th
 
 Midterm Game Week 3:
 This week I was mostly working on polishing some environmental objects like different goals and other visibility enhancement. Adding some noticeable marks both above the player's head and fixing the bugs exhibited last week were the main goal. The game is mostly done mechanics-wise but still needs some UI elements that guide players, making them know the game more intuitively. I also added in some visual guidance before the game starts. The most satisfying aspect of this game might be, to me, the point where I successfully predict the path and correctly place some blocks to redirect them.
+
+DevLog 11:
+1) how is this project going for you? are you feeling like you want more to do, or do you feel overwhelmed?
+It is now pretty good. I just feel a little bit concerned about how to integrate the animation into the overall game flow. Since what we want to achieve is more or less fixed animation but the game requires quite a lot of permutation of several clips, it becomes really hard to plan out and implement them efficiently.
+2) talk about one dev problem that happened, and how you solved it... some tricky code? a broken git thing? how to tune some values? etc
+I think the hardest part would be to manipulate the data and calculate the battle stats with respect to all the properties of two currently battling monsters. I originally used a matrix to store the type counter information but it turns out to be not really flexible to changes. Another challenging part is to decide between using coroutine or timeline for the animation play, which is not yet determined.
+3) have you done a code task? what was it? if not, what will it be?
+Yes, I did. I finished the basic structure of the game, game logic and workflow, and the game data calculation. What was left to be done is add in some functionalities into the structure so that the game would work as expected.
+4) have you done a Maya task? what was it? if now, what will it be?
+Yes I did. I finished a Pokeball model. But I will animate it and also attach a flashing effect after the ball lands and opens.
