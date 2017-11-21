@@ -66,3 +66,11 @@ Devblog Halloween:
 
 3. Example 10 is about as Look and Feel as a prototype can be. This refers to the design of a portable computer for architects to gather data. The experience being simulated is the act of carrying the portable computer to a construction site and being able to easily record data from different points.
 
+
+
+Dev blog starfox 64:
+
+For this week I helped do a few things. There will be a lot more work coming from me in the future. I converted the maya models into FBX files for an easier import into Unity. I helped Cyrus with the smart bomb feature by adding an expanding range object and script. 
+
+Ben
+
