@@ -57,3 +57,6 @@ DevLog 31
 1. Apple defines that there are four types of prototypes: role prototypes, intergration prototypes, implementation prototypes, look and feel prototypes. Role prototypes are the ones that only show what a design suppose to do. implenmentation is illustrate what should be made to perform. intergration is a mixtrue of all four prototypes. Look and feel prototypes is the design that related to interaction. 
 2. look and feel prototypes. it is designed to illustrate how the interface would work other than how it actually would work.
 3. look and feel prototypes. it is designed with a pizza box to test its texture and the feeling of holding it. (weight, size...)
+
+GoneHome
+I think this project is going great for me, I feel like I'm learning more about modeling and texture from my teammates. The problem I encountered is that the movement script needs to be fixed, the crouch movement was not working. I solved it by simplify the code to make it a lot better. The other problem is that the github conflicts, I learned more about how to fix such problems and the better way of doing pull request.Yes, I have done a code task of the movement project. And I will be doing the animation and the setting up of the locker door. No, but I will be helping my teammates making more models and texture. There will be a list of things that need to be modeled.
