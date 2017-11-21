@@ -34,9 +34,8 @@ Week 7: Prototypes:
 
 
 Week 11 Devlog:
-
-     The project is going pretty well I feel; there are a lot of stuff we still need to do to get the visuals working but that's not necessarily difficult to produce, just tedious.
-     GitKraken is a dumpster fire and I hate it. I'm not sure why, but as the only mac user in my group, it always gives me broken ass code that doesn't run because it has Windows-specific code, which doesn't make sense???
-     My code task revolves around getting the animators for the pokemon models working. Thus far, the animation transitions are bound to keys cause I haven't figured out how I'm gonna implement Jay's code into it but we'll figure it out.
-     My maya tasks have been to build and animate 4 of the 6 pokemon we're using. All are built, 2 are animated, 2 are in the process of getting rigged. Bipedal creatures are much easier to rig than quadrupeds, so I'm having trouble getting the limbs to bend in a way that looks right for the Jolteon and Rapidash models. Golem is the most complete, with a decently looping idle animation, attack animation, and damage animation working in Unity with code. 
+  The project is going pretty well I feel; there are a lot of stuff we still need to do to get the visuals working but that's not necessarily difficult to produce, just tedious.
+  GitKraken is a dumpster fire and I hate it. I'm not sure why, but as the only mac user in my group, it always gives me broken ass code that doesn't run because it has Windows-specific code, which doesn't make sense???
+  My code task revolves around getting the animators for the pokemon models working. Thus far, the animation transitions are bound to keys cause I haven't figured out how I'm gonna implement Jay's code into it but we'll figure it out.
+  My maya tasks have been to build and animate 4 of the 6 pokemon we're using. All are built, 2 are animated, 2 are in the process of getting rigged. Bipedal creatures are much easier to rig than quadrupeds, so I'm having trouble getting the limbs to bend in a way that looks right for the Jolteon and Rapidash models. Golem is the most complete, with a decently looping idle animation, attack animation, and damage animation working in Unity with code. 
  
