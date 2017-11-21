@@ -104,3 +104,13 @@ Example 2 is a look and feel prototype because it's examining how the user inter
 
 What type of prototype is example 10, and why?
 Example 10 is a look and feel prototype because it gives the user the weight and size of the artifact and then examines how the user interacts with the prototype. It doesn't have the functionalities of a computer, but it does demonstrate how the user will interact with an artifact of this size, how much they'll protect it or if it'll need protection from stacked weight, etc.
+
+Final Project Devlog 1
+How is this project going for you? Are you feeling like you want more to do, or do you feel overwhelmed?
+This project is actually going quite well. I feel like our distribution of work is fairly even and I've found myself in the position of coding more often which is a nice learning experience. I'm looking forward to working on models/texturing as well but I'm sure we'll need all hands on deck for that soon enough.
+Talk about one dev problem that happened, and how you solved it... some tricky code? a broken git thing? how to tune some values?
+I broke our github repo once by writing to the master. We recovered some of the files through github and I manually filled in any of the gaps in the code. I'm definitely not the most comfortable with Git but I've since memorized the steps more clearly and haven't repeated my errors.
+Have you done a code task? what was it? if not, what will it be?
+I have, I've coded all the object interactions including: player/object interactions, object/origin handling, object examination. I've also tweaked player movement and UI.
+Have you done a Maya task? what was it? if not, what will it be?
+I have not done a maya task so far but we have plenty of models to make so I'll start taking up objects as soon as I finish the remaining object interaction functions. The soda cans could be a good place to start.
