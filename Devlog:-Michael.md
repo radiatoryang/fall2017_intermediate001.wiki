@@ -56,3 +56,10 @@ The 4 types are role, look and feel, integration, and implementation
 
 Example 2 would be a look and feel prototype because they were trying to see how the thing would look in 3D space. It also says it is a look and feel
 Example 10 would be a look and feel because they were testing how the object or pizza box would look and feel in people's hands 
+
+Response 8
+
+-The project is going very well for me. I feel as if I am doing a good amount of work each week, that feels manageable but not too easy. 
+-One problem that has happened was when more than one of us worked on the same scene, because GitHub would only take one, so we had to decide whose had more done, and make sure the other person's work was saved as prefabs that could still be accessed
+-I have coded the Camera twice, once for buttons and then I wrote an entirely new camera script when we switched to having camera be controlled by the mouse. I have also done some work on some visual elements(pictures) of UI and the coding for when they should appear, Nick did most of it, I just added in some pictures.
+-I am currently making Mario in maya, I have the body done, I just need to rig it. I might do other maya stuff but I doubt it because we want to make sure that everyone has the chance to do stuff in maya.
