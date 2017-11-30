@@ -33,6 +33,13 @@ TO SEND FILES TO EVERYONE ELSE:
 
 ***
 
+## WEEK 13 HOMEWORK, due Dec 5
+### iterate on project
+### prepare for playtest on Dec 5
+### be advised: on Week 15, we only have class on Thursday (Dec 14)
+
+***
+
 ## WEEK 12 HOMEWORK, due Nov 28
 ### update your group's task board, make sure everyone has something to do for next Tuesday
 ### prepare for playtest on Nov 28
