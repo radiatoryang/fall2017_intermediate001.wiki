@@ -33,7 +33,7 @@ TO SEND FILES TO EVERYONE ELSE:
 
 ### FINAL DELIVERABLE due Dec 18
 - an itch.io game page with a WebGL embed, 3+ screenshots, and Windows + OSX standalone builds (in .ZIP files)
-- devlog 15: at the end of the project, each group member must individually write a 200-300 word ["project post-mortem"](https://www.gamasutra.com/features/postmortem/)... (a) describe the project concept and its scope, (b) 2 things that went right and why, (c) 2 things that went wrong / what could be improved, and why
+- devlog 15: at the end of the project, each group member must individually write a 300 word ["project post-mortem"](https://www.gamasutra.com/features/postmortem/)... (a) describe the project concept and its scope, (b) describe your contributions to the project, (c) 2 things that went right and why, (d) 2 things that went wrong / what could be improved, and why
 
 ***
 
@@ -41,6 +41,7 @@ TO SEND FILES TO EVERYONE ELSE:
 - no class on Dec 12 (Tuesday runs on a Monday schedule)
 - last class meeting / in-class playtest on Dec 14
 - remember: every group member must code+implement 1 "system" and model+texture at least 1 3D asset
+- remember: this has to run in WebGL, please do a test build in WebGL
 
 ***
 
