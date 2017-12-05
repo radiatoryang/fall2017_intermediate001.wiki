@@ -33,7 +33,7 @@ TO SEND FILES TO EVERYONE ELSE:
 
 ### FINAL DELIVERABLE due Dec 18
 - an itch.io game page with a WebGL embed, 3+ screenshots, and Windows + OSX standalone builds (in .ZIP files)
-- devlog 14: each group member must individually write a 200-300 word "project post-mortem"... (a) describe the project and its scope, (b) discuss 2 things that went right, (c) 2 things that went wrong
+- devlog 15: at the end of the project, each group member must individually write a 200-300 word ["project post-mortem"](https://www.gamasutra.com/features/postmortem/)... (a) describe the project concept and its scope, (b) 2 things that went right and why, (c) 2 things that went wrong / what could be improved, and why
 
 ***
 
