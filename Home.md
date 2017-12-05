@@ -31,6 +31,10 @@ TO SEND FILES TO EVERYONE ELSE:
 - all games must use primarily 3D assets; if it was a 2D game, adapt it into a 2.5D game
 - each group member must CODE+IMPLEMENT at least 1 "system" and MODEL+TEXTURE at least 1 asset
 
+### FINAL DELIVERABLE due Dec 18
+- an itch.io game page with a WebGL embed, 3+ screenshots, and Windows + OSX standalone builds (in .ZIP files)
+- devlog 14: each group member must individually write a 200-300 word "project post-mortem"... (a) describe the project and its scope, (b) discuss 2 things that went right, (c) 2 things that went wrong
+
 ***
 
 ## WEEK 14 HOMEWORK, due Dec 14
