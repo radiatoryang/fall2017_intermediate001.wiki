@@ -33,6 +33,13 @@ TO SEND FILES TO EVERYONE ELSE:
 
 ***
 
+## WEEK 14 HOMEWORK, due Dec 14
+- no class on Dec 12 (Tuesday runs on a Monday schedule)
+- last class meeting / in-class playtest on Dec 14
+- remember: every group member must code+implement 1 "system" and model+texture at least 1 3D asset
+
+***
+
 ## WEEK 13 HOMEWORK, due Dec 5
 ### iterate on project
 - we have 2 weeks of class left in the semester!
