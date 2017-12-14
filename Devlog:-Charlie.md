@@ -116,3 +116,16 @@ I have done a code task and it was the character collision script. It was a litt
 have you done a Maya task? what was it? if now, what will it be?
 
 I have done a bunch of Maya tasks. Modeling the Arwing ship, Dragon Fighter, Bandit Fighter, 4 specific buildings, the smaller gates, the triangular gate, the gate with doors, mountains, trees, valleys, and smart bombs. I am going to model the rings, Garuda bot, and our group member Ben will help model the bridges. 
+
+**"Project Post-Mortem"**
+(a) describe the project concept and its scope
+
+
+(b) describe your contributions to the project
+
+
+(c) 2 things that went right and why
+
+
+(d) 2 things that went wrong / what could be improved, and why
+
