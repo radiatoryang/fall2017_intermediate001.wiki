@@ -42,4 +42,10 @@ I think this project is going well, I am primarily making progress in my program
 10/31/17:
 
 according to apple the four prototyping models are look feel role and implementation. Example 2 is an example of look and feel exclusively because there is no focus on functionality it is distinctly style. I would also say that Example 10 is also mainly look and feel as well.
+
+
+
+PROJECT POST-MORTEM:
+
+This project taught me alot. ultimately it taught me in order to get a great project or even a good project, you can't always be well-liked. This project put a significant amount of stress on me. It was fun to create a project and see it come to life but a the same time I had to push myself and others when the group did not come together as a whole. Ultimately I was happy with the final project but it did not come without sacrifice. 
  
