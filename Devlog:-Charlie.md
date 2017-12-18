@@ -120,12 +120,16 @@ I have done a bunch of Maya tasks. Modeling the Arwing ship, Dragon Fighter, Ban
 **"Project Post-Mortem"**
 (a) describe the project concept and its scope
 
+The project concept is a modified version of StarFox 64 but with a more modern look to it. The game level we decided to create was Corneria where the player uses the Arwing ship to navigate and shoot at enemies. The catch is that the player must also dodge the buildings as they also decrease health. 
 
 (b) describe your contributions to the project
 
+My contributions to the project ended up being most of the art aspect. Before the project began I had already started sketching ideas for the player avatars, Start, Win, and Game Over screens. I started the project making the Arwing ship model and modeling it to perfection in Maya. As the project progressed, I made more and more models of the enemies, buildings, and objects. I also ended up coding our character collider script since that was crucial for the Arwing ship and the obstacles I modeled. After I had modeled everything I needed, I helped Ben texture a lot of the models such as the Dragon Fighter model. Finishing with textures, I finalized and drew the Start, Win, and Game Over screens as well as drew the Character Avatars of Fox, Falco, Peppy, and Slippy for the dialogue box.
 
 (c) 2 things that went right and why
 
+2 things that went right were implementing the dialogue boxes and implementing the health system. Cyrus did a fantastic job implementing the dialogue boxes with his code as in the game it looks like a real dialogue box and appears just like it does in the real game (of course it looks more modern though). The health system was also Cyrus as he got the color scheme of the health bar on point and every time the Arwing ship goes crashes into an object the screen shakes and the health bar goes down.  
 
 (d) 2 things that went wrong / what could be improved, and why
 
+2 things that went wrong were the player shooting and the enemy UI. What could be improved is to check each member's pull request before merging it with master in GitHub so no one ends up accidentally deleting each others stuff. Player shooting ended up being an issue because for some reason with each merge it kept breaking despite it working before. The enemy UI was just too complicated and stressful for us to do since that never worked when we tried to implement it in and we were running out of time. 
