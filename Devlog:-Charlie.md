@@ -118,6 +118,7 @@ have you done a Maya task? what was it? if now, what will it be?
 I have done a bunch of Maya tasks. Modeling the Arwing ship, Dragon Fighter, Bandit Fighter, 4 specific buildings, the smaller gates, the triangular gate, the gate with doors, mountains, trees, valleys, and smart bombs. I am going to model the rings, Garuda bot, and our group member Ben will help model the bridges. 
 
 **"Project Post-Mortem"**
+
 (a) describe the project concept and its scope
 
 The project concept is a modified version of StarFox 64 but with a more modern look to it. The game level we decided to create was Corneria where the player uses the Arwing ship to navigate and shoot at enemies. The catch is that the player must also dodge the buildings as they also decrease health. 
