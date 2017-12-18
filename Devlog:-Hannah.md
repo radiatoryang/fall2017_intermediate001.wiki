@@ -69,3 +69,20 @@ Example 3 is also a _look and feel_ prototype. I guess the look part could be th
 #### Nov. 21, 2017
 
 The project is going well so far. I just need to manage my time better to actually get things done. I need to remember to make pull requests when I finish things, but I'm always scared and have to do a lot of rechecking that I end up forgetting to send another pull request. A dev problem that happened was a merge conflict in GitKraken. I think I reset to some point and then tried to make a pull request, and Git was not happy with that. I ended having to look up a the official tutorial for solving conflicts. Showed me how to use the merge conflict tool. I have been assigned to program the camera movements, rotating them around the stadium and the like. My Maya assignments were to model and rig Snorlax and Vileplume. Haven't done the animations for them yet.
+
+## Devlog 15(?)
+#### Dec. 18, 2017
+ 
+(a) describe the project concept and its scope
+The project was to clone the original Pokemon Stadium game that was on the N64. Essentially, we wanted to port the game over to PC and make it a copy as exact as possible to the original. We decided to do only the battle stage (a single stage) from the game and not include the selection screen (to limit the amount of models needed).
+
+(b) describe your contributions to the project
+I modeled (did not animate) the Snorlax and Vileplume models. I drew the UI elements as well as implemented them and I aso drew whatever particle sprites needed to be drawn. I also created all the attack and hit particle effects for all the moves and coded the function for them to be called. While Chit did the voice acting for the announcer lines, I picked out the lines to use (they are actual lines from the original game), edited the audio a bit to make it more clear and added a little reverb for effect, and coded the function to call them. 
+
+(c) 2 things that went right and why
+1. The modeling wasn't too bad and I got them done fairly quickly. Well, I picked the easiest pokemon to model since all the parts were pretty much stretched spheres.
+2. It took some time, but I learned a lot about particle effects and how to get what I want with them. Granted, I don't know how to manipulate them with code like Jay, but I like how most of them turned out. It was drawing some of the sprites that took most of the time.
+
+(d) 2 things that went wrong / what could be improved, and why
+1. Maya animation is a pain if you don't know what you're doing, and I had no idea what I was doing. For a long while I couldn't figure out why the skeleton of my models kept unbinding themselves from the skin each time I reopened the file. It was only thanks to Vera that I realized I couldn't erase the history (one of the blue buttons on the task bar) because that undid all the animation and rigging I did. All the skin weights that I painted were gone, too. Any improvement would have to be on my own, and I will improve.
+2. GitKraken and GitHub are just plain horrors. I personally didn't have much of a problem with it and resolved conflicts without a hitch, but none of my teammates were using GitKraken and when I tried getting them to, all these problems would happen and it just made me feel endlessly bad that so much progress was lost because of my insistence. We ended up packaging and sending Unity packages instead, and honestly I thought it was an inconvenience, but it was safer than using Git. An improvement would be just getting to know Git better on our own before using it for such a big project.
