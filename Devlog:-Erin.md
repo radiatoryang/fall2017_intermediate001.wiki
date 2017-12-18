@@ -60,3 +60,7 @@ DevLog 31
 
 GoneHome
 I think this project is going great for me, I feel like I'm learning more about modeling and texture from my teammates. The problem I encountered is that the Zoom in script transition needs to be smoothed. I'm still working on fixing such problem. The other problem is that the github conflicts, I learned more about how to fix such problems and the better way of doing pull request.Yes, I have done a code task of the movement project. And I will be doing the animation and the setting up of the locker door. No, but I will be helping my teammates making more models and texture. There will be a list of things that need to be modeled.
+
+
+Final DevLog 
+(a) describe the project concept and its scope, (b) describe your contributions to the project, (c) 2 things that went right and why, (d) 2 things that went wrong / what could be improved, and why
