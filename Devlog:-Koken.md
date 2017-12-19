@@ -1,4 +1,22 @@
+# Post-Mortem
+Final Project Postmortem: at the end of the project, each group member must individually write a 300 word "project post-mortem"... (a) describe the project concept and its scope, (b) describe your contributions to the project, (c) 2 things that went right and why, (d) 2 things that went wrong / what could be improved, and why
+
+a)
+Our Mario 64 Recreation focuses on one level "Whomp's Fortress" and tries to recreate the gameplay of the specific level as well as get in touch with the core features of the original Mario 64 game. For the final version, we successfully created a complete gameplay for the level and create visual and audio elements that generally fit the original version of Mario 64.
+b) 
+I was responsible for the character control of Mario. I also modelled piranha plant and animated it, and made the coin collecting sound. Besides, I implemented the Mario animation created by Michael, implemented the piranha behavior created by Nick. I created and kept track of the group GitHub, and handled (one) weird git-problem (fortunately, besides regular yet harmless merging conflicts, we only encountered one serious GitHub problem and eventually fixed it!). 
+c)
+1. Overall movement function
+I am glad that my movement scrip works well together with particle/sound/animation created by my group members. We are really organized throughout and really utilized GitHub to efficiently work on same script and not mess up with the version. 
+2. Mario "Feel"
+The Mario feels good because the movement fits well with the animation and together recreate a Mario 64 control. Keep playing Mario 64 on emulator during the dev process really helps us to have a consistent understanding of the movement.
+d) 
+1. A more fluent/seamless animation with movement
+Sometimes animation and movement are not in the same pace/represent in a different way from original Mario. We didn't have time to tune/rework the animator or create in-between states to connect different animation. The logic of my movement script also makes it difficult to organize animation in an efficient way. I should pay more attention to the structure of my script
+2. A more precise level design
+We still have some minor level design that are not consistent with the original game. Because we don't necessarily have an opportunity to compare our game to the original game down to the details of jump height, jump distance, etc. I made the variables public, but we haven't got a chance to do precise tuning. The result is ok, but definitely improvable.
 # "The Door Problem"
+
 ## What's the main point of this post?
 The main point of this post is to show us the normal workflow in game development through an analogy of a "door problem". England shows us how this "door" is created from brainstorm and concept to execution and production. Starting from the very first phase in which the door is just a concept, England gives a list of questions to show how a game element is brought up in a typical game design process, including how the game interacts with people, how the game is visually designed, etc. Then, she illustrates how "the door problem" is solved in different departments of a team, gives a glimpse of the different roles in a game design process. England shows, especially for those who are not familiar with game design, how game design is divided into many procedures or even trivial decisions across a large range of positions.  
 ## Which job sounds the best/worst?
