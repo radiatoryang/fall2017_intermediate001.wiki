@@ -1,11 +1,11 @@
 # "Post-Mortem"
 Final Project Postmortem: at the end of the project, each group member must individually write a 300 word "project post-mortem"... (a) describe the project concept and its scope, (b) describe your contributions to the project, (c) 2 things that went right and why, (d) 2 things that went wrong / what could be improved, and why
 
-a)
+* a)
 Our Mario 64 Recreation focuses on one level "Whomp's Fortress" and tries to recreate the gameplay of the specific level as well as get in touch with the core features of the original Mario 64 game. For the final version, we successfully created a complete gameplay for the level and create visual and audio elements that generally fit the original version of Mario 64.
-b) 
+* b) 
 I was responsible for the character control of Mario. I also modelled piranha plant and animated it, and made the coin collecting sound. Besides, I implemented the Mario animation created by Michael, implemented the piranha behavior created by Nick. I created and kept track of the group GitHub, and handled (one) weird git-problem (fortunately, besides regular yet harmless merging conflicts, we only encountered one serious GitHub problem and eventually fixed it!). 
-c)
+* c)
 1. Overall movement function
 I am glad that my movement scrip works well together with particle/sound/animation created by my group members. We are really organized throughout and really utilized GitHub to efficiently work on same script and not mess up with the version. 
 2. Mario "Feel"
