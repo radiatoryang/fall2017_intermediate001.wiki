@@ -89,3 +89,25 @@ Yes. I made the UI Manager.
 * have you done a Maya task? what was it? if now, what will it be?
 
 I have been doing a lot of texturing/UV tasks.
+
+# Project Post-Mortem
+
+* (a) describe the project concept and its scope
+
+The project is to recreate Samantha's bedroom scene from Gone Home with the same game mechanics and in-game environment. We wanted to make the game as close to original as possible, but knowing that the room contains a large number of 3d assets, we decided to start with recreating the large and interactive furniture and leave the smaller assets to the very end. Mechanics-wise, as the game is mainly about exploration, we considered object interaction as the core of our game. Also because we are essentially just building one room out of an entire mansion, we wanted our cloned room to be its own game. So we took out the narration part of the original game and made the room purely a bedroom open for exploration. 
+
+* (b) describe your contributions to the project
+
+My job was mostly texturing the models. Gone home is an extremely visual-heavy game and a lot of the 3d assets require fairly complicated texturing (ex. doors, stereo, cassette tape, lamps, nail polish bottle, etc.) I had to go into Maya and edit the UVs of these models so that the textured materials can work well. My other task was to build the UI system including the pause menus and the pop-up text cues of object interaction.
+
+* (c) 2 things that went right and why
+
+Of all the textures I made I loved the eraser the most. The eraser was the first object that I tried to edit the UVs and it was hard at first trying to figure out how UV works. But once I got to know the basics of UV, it became much easier to attach the 2d image texture files onto the 3d models. I was happy to have the eraser nicely textured with 'SquishMaster' written on top. 
+
+The popping up animation of the ui texts was the other thing that I was proud of. It did not take too much time for me to create since Unity animation curves are pretty handy. But I liked the juiciness this simple animation added to the ui texts.
+
+* (d) 2 things that went wrong / what could be improved, and why
+
+Personally I really wish I could texture the stereo better. It was the most complicated object I've textured so far. What I did was taking screenshots of the stereo in the game and trying to wrap the image around the model. I reorganized the elements on the stereo in the screenshots to match the image with the UV map, yet the outcome was not as good as I expected. The image file was still distorted when I tried to attach it onto the model, so I had to edit the UV map point by point in order to make the texture look better. 
+
+Also we didn't have the time to build out the interaction with the tv where the player can turn the tv on and off. The tv also has the same functionality with the lamps as it lights up when turned on. We never really get a chance to think of put these interactive elements together and finish the interaction. I think part of the reason is that we were always caught up on the small bugs in our projects as we progress so we didn't actually have time to build something new.
