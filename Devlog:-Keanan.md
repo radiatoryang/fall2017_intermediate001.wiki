@@ -115,7 +115,7 @@ I have, I've coded all the object interactions including: player/object interact
 Have you done a Maya task? what was it? if not, what will it be?
 I have not done a maya task so far but we have plenty of models to make so I'll start taking up objects as soon as I finish the remaining object interaction functions. The soda cans could be a good place to start.
 
-Final Project Postmortem: at the end of the project, each group member must individually write a 300 word "project post-mortem"... (a) describe the project concept and its scope, (b) describe your contributions to the project, (c) 2 things that went right and why, (d) 2 things that went wrong / what could be improved, and why
+Final Project Postmortem:
 
 A. This project's concept was to take the game Gone Home and recreate it as close to the original as possible. We set ourselves up well with scope from the beginning, deciding to take on the room we decided was most crucial to the experience, your sister Sam's room. This meant designing the main controls and interactions with objects, and then creating the environment present in the game with recreated assets and audio.
 
