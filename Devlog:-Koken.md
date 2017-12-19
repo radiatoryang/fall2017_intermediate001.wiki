@@ -1,4 +1,4 @@
-# Post-Mortem
+#Post-Mortem
 Final Project Postmortem: at the end of the project, each group member must individually write a 300 word "project post-mortem"... (a) describe the project concept and its scope, (b) describe your contributions to the project, (c) 2 things that went right and why, (d) 2 things that went wrong / what could be improved, and why
 
 a)
