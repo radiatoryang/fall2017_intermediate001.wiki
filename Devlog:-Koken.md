@@ -10,7 +10,7 @@ I was responsible for the character control of Mario. I also modelled piranha pl
 I am glad that my movement scrip works well together with particle/sound/animation created by my group members. We are really organized throughout and really utilized GitHub to efficiently work on same script and not mess up with the version. 
 2. Mario "Feel"
 The Mario feels good because the movement fits well with the animation and together recreate a Mario 64 control. Keep playing Mario 64 on emulator during the dev process really helps us to have a consistent understanding of the movement.
-d) 
+* d) 
 1. A more fluent/seamless animation with movement
 Sometimes animation and movement are not in the same pace/represent in a different way from original Mario. We didn't have time to tune/rework the animator or create in-between states to connect different animation. The logic of my movement script also makes it difficult to organize animation in an efficient way. I should pay more attention to the structure of my script
 2. A more precise level design
