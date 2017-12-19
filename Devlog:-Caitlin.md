@@ -1,3 +1,11 @@
+12/18/17 - Gone Home Clone Post Mortem
+
+Our final project was to make a clone of the sister, Samantha’s, bedroom in Gone Home – we chose this specific room because we felt it was the most important to the story, and didn’t think it would be too much of a challenge, because the room itself isn’t the biggest. 
+My personal contribution was to make the majority of the 3-D Models, and to write the code for turning lights on and off.
+I think a lot of things went right with the project – our group stayed really organized, we all worked well together, we kept a running list of the most important things to get done, and I think we communicated really well. In general, I think it was really useful to attempt to clone again because, as much as I like to imagine I always think like a game designer, I really didn’t understand the scope and complexity of all the little things the developers would have to do in order to make something like Gone Home – and I’m glad that I now have this perspective.
+I wouldn’t say that anything went wrong per se, but I am disappointed that I kind of ran out of time to make a lot of the smaller items, and we didn’t really have time as a group to make a notable amount of 2D assets, like the pieces of readable paper laying around Samantha’s room. I guess our amount of success would kind of vary depending on your intent for the project. We definitely got an idea of the amount of work necessary to do something like this, and we did each do a lot of work in order to make our final product, even if it’s not an exact clone of the original game. I personally feel that we would learn the least from trying to replicate the 2D assets, so I’m content with the fact we didn’t really get to them. I might experiment with making things like that in the future, just for posterity, but I’m currently really happy with how much my 3D modeling, source control, and teamwork have improved. 
+
+
 11/21/17
 1. how is this project going for you? are you feeling like you want more to do, or do you feel overwhelmed?
 I feel a little overwhelmed by the sheer amount of models to make, but once all the code is done I'm sure everyone will pitch in and help with that.
