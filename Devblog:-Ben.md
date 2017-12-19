@@ -74,3 +74,12 @@ For this week I helped do a few things. There will be a lot more work coming fro
 
 Ben
 
+
+
+
+StarFox 64 Post-Mortem:
+
+
+
+Working on Starfox 64 has been quite a ride. I admit, there were some troublesome moments. We had to remove and refine a lot of elements. The end result, in my opinion, captures the feel of Starfox (Corneria specifically). This was a direction (feel over recreation) that we had to make towards the end. I believe that this was the best direction for us to go. To divide the roles specifically (though we all did a little of everything), I would place Cyrus as the programmer, Charlie as the modeler, Oscar as the level designer, and myself as the texture creator. To be more specific, I Textured everything (besides the crosshair and the dragon fighter enemy). I also modeled the current version of the Arwing as well as the existing floor tiles. I had to refine every model in Maya before texturing them in Substance Painter. My work essentially could be divided between Maya refinement and Substance Painter texturing. I took a night to try to crack Enemy AI movement (after Oscar tried) with little success in Mono-Develop. This work can be seen in the "New Enemy Movement" script. I also implemented a particle system that spawns whenever an enemy is destroyed. In terms of level design, I repositioned most of the buildings and enemies in the level. I gave the game a checkup a couple days ago and found that most of it was off-screen. I was also responsible for the proper tagging and collider assignment for every visible object. I also added fog :). That wraps up my contribution to the StarFox project. In conclusion, I believe the project went well. The game is "playable" and feels like "Star-Fox". A few things a wish went a bit better were group communication, task assignment, and pre-project planning. This project saw a lot of work being dumped on specific people at random moments. These random workload dumps lead to sleepless nights, passing out during class, and missing class (sleeping through alarms). We could've planned better to avoid these events. Some of these scenarios were also created by the random assumption of roles and tasks. We sometimes would individually take a crack at adding elements to the game without consulting the whole group, resulting in broken GitHub Merges. But, in the end, everything worked out. We finished the game on time. Everybody contributed. We made StarFox 64............sort of
+
