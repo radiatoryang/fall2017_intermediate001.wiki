@@ -1,5 +1,3 @@
-Class Slack: https://fall2017intermediate1.slack.com
-
 TO GET OTHER PEOPLE'S FILES / RESOLVE MERGE CONFLICTS:
 1. in GitKraken, right-click your remote ("origin" or "github"?) and click "Fetch [remote]"
 2. right-click on the remote master, and select "merge [remote]:master into local-[your-branch]" **(DO NOT CLICK "merge [your branch] into master")**
